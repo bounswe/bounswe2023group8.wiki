@@ -5,7 +5,7 @@ Welcome to the bounswe 2023 group 8 wiki!
 * Egemen Kaplan
 * Meriç Keskin
 * Ömer Faruk Çelik 
-* Bahri Alabey
+* [Bahri Alabey](https://github.com/alabeybahri)
 * [Enes Yıldız](https://github.com/enesYildiz69) 
 * İbrahim Furkan Özçelik 
 * Begüm Yivli 
