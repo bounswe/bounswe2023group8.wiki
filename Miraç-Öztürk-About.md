@@ -1,6 +1,6 @@
 Hello, it's Miraç.
 
-I'm computer engineering student at Boğaziçi University
+I'm computer engineering student at Boğaziçi University.
 
 Theological and philosophical issues are topics that I enjoy contemplating.
 
