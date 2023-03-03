@@ -1,5 +1,3 @@
-### Miraç Öztürk
-
 Hello, it's Miraç.
 
 I'm computer engineering student at Boğaziçi University
