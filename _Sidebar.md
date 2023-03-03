@@ -1,0 +1,13 @@
+## Team Members
+* Miraç Öztürk
+* Egemen Kaplan
+* Meriç Keskin
+* Ömer Faruk Çelik 
+* [Bahri Alabey](/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About)
+* [Enes Yıldız](/bounswe/bounswe2023group8/wiki/Enes-Yıldız-About) 
+* İbrahim Furkan Özçelik 
+* Begüm Yivli 
+* [Bahadır Gezer](/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-About)
+* Hasan Baki Küçükçakıroğlu 
+* Sude Konyalıoğlu 
+* [Orkun Mahir Kılıç](/bounswe/bounswe2023group8/wiki/Orkun-Mahir-Kılıç-About)
