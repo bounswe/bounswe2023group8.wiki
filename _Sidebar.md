@@ -2,7 +2,7 @@
 * Miraç Öztürk
 * Egemen Kaplan
 * Meriç Keskin
-* Ömer Faruk Çelik 
+* [Ömer Faruk Çelik](/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-About)
 * [Bahri Alabey](/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About)
 * [Enes Yıldız](/bounswe/bounswe2023group8/wiki/Enes-Yıldız-About) 
 * İbrahim Furkan Özçelik 
