@@ -6,7 +6,7 @@
 * [Bahri Alabey](/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About)
 * [Enes Yıldız](/bounswe/bounswe2023group8/wiki/Enes-Yıldız-About) 
 * İbrahim Furkan Özçelik 
-* Begüm Yivli 
+* [Begüm Yivli](/bounswe/bounswe2023group8/wiki/Begüm-Yivli-About)
 * [Bahadır Gezer](/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-About)
 * Hasan Baki Küçükçakıroğlu 
 * [Sude Konyalıoğlu](/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-About)
