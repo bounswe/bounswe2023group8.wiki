@@ -1,3 +1,4 @@
+# Web Aggregator 
 ## Team Members
 * Miraç Öztürk
 * Egemen Kaplan
@@ -11,3 +12,6 @@
 * Hasan Baki Küçükçakıroğlu 
 * [Sude Konyalıoğlu](/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-About)
 * [Orkun Mahir Kılıç](/bounswe/bounswe2023group8/wiki/Orkun-Mahir-Kılıç-About)
+
+## Research 
+[Repository Research](/bounswe/bounswe2023group8/wiki/Research)
