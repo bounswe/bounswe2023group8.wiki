@@ -24,7 +24,7 @@ pandas is a popular and powerful data analysis / manipulation library for Python
 
 ### Comments on the repo
 * I chose this repository because it has detailed and ordered documentation, consists of information about from installing the library to expert usage and I like using Pandas.
-*2800+ contributers developed this repository and it is updated regulary, so it is up-to-date.
+* 2800+ contributers developed this repository and it is updated regulary, so it is up-to-date.
 * Pandas-dev/pandas has issue tracker, so that developers suggest and discuss features.
 * The repository uses pull requests, so developers review each others work.
 
