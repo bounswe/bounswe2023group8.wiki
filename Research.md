@@ -12,7 +12,7 @@ styled-components is a library that eases the process of styling custom componen
 
 You can check the styled-components repo [here](https://github.com/styled-components/styled-components).
 
-- [Sude Konyalıoğlu](https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyal%C4%B1o%C4%9Flu-About)
+[Sude Konyalıoğlu](https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyal%C4%B1o%C4%9Flu-About)
 
 ***
 
@@ -30,7 +30,7 @@ pandas is a popular and powerful data analysis / manipulation library for Python
 
 You can check the Pandas repo [here](https://github.com/pandas-dev/pandas).
 
-- [Begüm Yivli](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-About)
+ [Begüm Yivli](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-About)
 
 ***
 
