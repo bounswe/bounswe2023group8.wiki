@@ -11,5 +11,5 @@ Welcome to the bounswe 2023 group 8 wiki!
 * Begüm Yivli 
 * [Bahadır Gezer](https://github.com/bahadirgezer)
 * Hasan Baki Küçükçakıroğlu 
-* Sude Konyalıoğlu 
+* [Sude Konyalıoğlu](https://github.com/sudek0)
 * [Orkun Mahir Kılıç](https://github.com/orkunkilic)
