@@ -13,3 +13,6 @@ Welcome to the bounswe 2023 group 8 wiki!
 * Hasan Baki Küçükçakıroğlu 
 * [Sude Konyalıoğlu](https://github.com/sudek0)
 * [Orkun Mahir Kılıç](https://github.com/orkunkilic)
+
+## Research
+* [Research](https://github.com/bounswe/bounswe2023group8/wiki/Research)
