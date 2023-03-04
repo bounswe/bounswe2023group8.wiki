@@ -7,7 +7,7 @@ Welcome to the bounswe 2023 group 8 wiki!
 * [Ömer Faruk Çelik](https://github.com/celikomerfaruk) 
 * [Bahri Alabey](https://github.com/alabeybahri)
 * [Enes Yıldız](https://github.com/enesYildiz69) 
-* İbrahim Furkan Özçelik 
+* [İbrahim Furkan Özçelik]((/bounswe/bounswe2023group8/wiki/Furkan-Ozcelik-About)) 
 * [Begüm Yivli](https://github.com/begumyivli)
 * [Bahadır Gezer](https://github.com/bahadirgezer)
 * Hasan Baki Küçükçakıroğlu 
