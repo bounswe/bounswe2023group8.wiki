@@ -34,6 +34,23 @@ You can check the Pandas repo [here](https://github.com/pandas-dev/pandas).
 
 ***
 
+# Subnet-EVM
+<img align="right" src="https://docs.avax.network/img/Avalanche_Horizontal_Red.svg" width="200" height="200">
 
+### About
+subnet-evm is a repository that provides a custom and modular implementation of the Ethereum Virtual Machine (EVM) on top of Avalanche's Subnet architecture.
+
+### Comments on the repo
+* The subnet-evm repository has roughly 30 contributors, and it has been active for almost 1 years. The project's README file provides useful information about the repository, including a description of the project and its goals, installation instructions, and a brief overview of the project's architecture.
+
+* The repository has a well-maintained issue tracker, with both open and closed issues. The issues cover a range of topics, including bug reports, feature requests, and questions. The project's maintainers are actively responding to and addressing the issues raised, indicating that the project is still being actively developed.
+
+* The repository has a relatively small number of pull requests (PRs) compared to the number of contributors. However, the PRs that have been submitted are generally of high quality and address significant issues or features. The PRs are also reviewed and merged quickly by the maintainers, indicating a well-organized development process.
+
+Overall, the subnet-evm repository is well-organized, well-documented, and actively maintained, indicating a healthy and robust project.
+
+You can check the repo [here](https://github.com/ava-labs/subnet-evm)
+
+[Orkun Mahir Kılıç](https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-K%C4%B1l%C4%B1%C3%A7-About)
 
 
