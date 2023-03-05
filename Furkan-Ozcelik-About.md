@@ -11,6 +11,6 @@ I am junior computer engineering student at Bogazici University. I've been worki
 * Golang
 
 # Contact Information
-[Mail](ibrmfrkn01@gmail.com)
-[Linkedin](linkedin.com/in/ibrahim-furkan-özçelik-4a52a1157/)
-[Github](https://github.com/FurkanOzcelik)
+* [Mail](ibrmfrkn01@gmail.com)
+* [Linkedin](linkedin.com/in/ibrahim-furkan-özçelik-4a52a1157/)
+* [Github](https://github.com/FurkanOzcelik)
