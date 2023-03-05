@@ -53,4 +53,23 @@ You can check the repo [here](https://github.com/ava-labs/subnet-evm)
 
 [Orkun Mahir Kılıç](https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-K%C4%B1l%C4%B1%C3%A7-About)
 
+***
+
+# Flutter
+<img align="right" src="https://storage.googleapis.com/cms-storage-bucket/847ae81f5430402216fd.svg" width="200" height="200">
+
+### About
+Flutter, the open-source framework by Google, empowers developers to create stunning, natively compiled, cross-platform applications for Android, iOS, Linux, macOS, Windows, Google Fuchsia, and the web using a single codebase.
+
+### Comments on the repo
+* I chose this repository because of its issue tracker system. By browsing through both closed and currently open issues, I can easily find solutions to the problems I encounter during my daily development processes. Additionally, the repository provides detailed issue triage reports by year.
+
+* It is a constantly evolving technology, with over 1,150 contributors and more than 80,000 issues, making it an up-to-date and robust solution for modern application development. Moreover, the organization offers frequently used packages that are maintained by the Flutter team themselves.
+
+* The documentation on their site is comprehensive and easily accessible, providing helpful guidance from installation to usage. It is linked from many places of repository.
+
+You can check the repo [here](https://github.com/flutter/flutter)
+
+[Ömer Faruk Çelik](https://github.com/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-About)
+
 
