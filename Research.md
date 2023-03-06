@@ -72,4 +72,18 @@ You can check the repo [here](https://github.com/flutter/flutter)
 
 [Ömer Faruk Çelik](https://github.com/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-About)
 
+***
 
+# Cognitive-Computational-Modelling-for-Spatio-Temporal-fMRI-in-Ventral-Temporal-Cortex
+<img align="right" 
+src="https://raw.githubusercontent.com/cankocagil/Cognitive-Computational-Modelling-for-Spatio-Temporal-fMRI-in-Ventral-Temporal-Cortex/main/images/explanatory/glass_brain_white.png" width="200" height="200">
+
+### About
+
+
+### Comments on the repo
+* I chose this repository because 
+
+You can check the repo [here](https://github.com/cankocagil/Cognitive-Computational-Modelling-for-Spatio-Temporal-fMRI-in-Ventral-Temporal-Cortex).
+
+ [Miraç Öztürk](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About)
