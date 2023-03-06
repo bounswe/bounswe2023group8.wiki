@@ -10,7 +10,7 @@ Welcome to the bounswe 2023 group 8 wiki!
 * [İbrahim Furkan Özçelik](https://github.com/FurkanOzcelik) 
 * [Begüm Yivli](https://github.com/begumyivli)
 * [Bahadır Gezer](https://github.com/bahadirgezer)
-* Hasan Baki Küçükçakıroğlu 
+* [Hasan Baki Küçükçakıroğlu](https://github.com/bakikucukcakiroglu)
 * [Sude Konyalıoğlu](https://github.com/sudek0)
 * [Orkun Mahir Kılıç](https://github.com/orkunkilic)
 
