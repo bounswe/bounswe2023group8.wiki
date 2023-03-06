@@ -79,10 +79,12 @@ You can check the repo [here](https://github.com/flutter/flutter)
 src="https://raw.githubusercontent.com/cankocagil/Cognitive-Computational-Modelling-for-Spatio-Temporal-fMRI-in-Ventral-Temporal-Cortex/main/images/explanatory/glass_brain_white.png" width="400" height="150">
 
 ### About
-
+It is a visual decoding of widespread ventral temporal cortical regions in humans. In order to interpret the visual stimuli viewed by a human subject, functional magnetic resonance imaging (fMRI) approaches are used to explore the functional architecture of the object vision pathway in the human brain.
 
 ### Comments on the repo
-* I chose this repository because 
+* I chose this repository because it shows a relatively alternative use of github.
+* This is a small repository.
+* I like the documentation, it is explanatory and also gives information on the research process.
 
 You can check the repo [here](https://github.com/cankocagil/Cognitive-Computational-Modelling-for-Spatio-Temporal-fMRI-in-Ventral-Temporal-Cortex).
 
