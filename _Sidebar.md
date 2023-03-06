@@ -9,7 +9,7 @@
 * [Ibrahim Furkan Ozcelik](/bounswe/bounswe2023group8/wiki/Furkan-Ozcelik-About)
 * [Begüm Yivli](/bounswe/bounswe2023group8/wiki/Begüm-Yivli-About)
 * [Bahadır Gezer](/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-About)
-* Hasan Baki Küçükçakıroğlu 
+* [Hasan Baki Küçükçakıroğlu](https://github.com/bakikucukcakiroglu)
 * [Sude Konyalıoğlu](/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-About)
 * [Orkun Mahir Kılıç](/bounswe/bounswe2023group8/wiki/Orkun-Mahir-Kılıç-About)
 
