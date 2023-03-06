@@ -95,17 +95,17 @@ You can check the repo [here](https://github.com/cankocagil/Cognitive-Computatio
 # React Hook Form
 
 ### About 
-React Hook Form is a lightweight library for managing forms in React. It uses uncontrolled components and hooks to provide a simple and efficient way to handle form data without relying on complex state management or class components.
+React Hook Form is a lightweight library for managing forms in React. Without relying on complicated state management, it offers a simple and effective way to handle form data through the use of uncontrolled components and hooks.
 
 ### Comments on the repo
 
-* React Hook Form is an excellent choice for developers looking for a simple and performant library to manage forms in React. The library is well-documented, with clear and concise explanations of its features and how to use them.
+* It's well documented and it has clear and concise explanations of its features.  
 
-* One of the key benefits of React Hook Form is its performance. By using uncontrolled components and minimizing the use of state, it reduces the amount of re-rendering required, leading to faster and smoother performance.
+* The repository has some explanation videos created by owners of the repository. 
 
-* The library also provides a range of useful features, such as validation, error handling, and easy integration with third-party components. Additionally, it has a vibrant and active community, with regular updates and contributions from developers all over the world.
+* The library offers a number of helpful features, including validation, error handling, and simple third-party component integration. These features are more than enough. 
 
-* Overall, React Hook Form is an excellent library that provides a simple and efficient way to manage forms in React. Its lightweight nature, clear documentation, and robust feature set make it a valuable tool for any React developer. You can check the repository [here]( https://github.com/react-hook-form/react-hook-form)
+In general, React Hook Form is a simple library that provides efficient way to manage forms in React. You can check the repository [here]( https://github.com/react-hook-form/react-hook-form)
 
 [Bahri Alabey](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About)
 
