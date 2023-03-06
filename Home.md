@@ -1,7 +1,7 @@
 Welcome to the bounswe 2023 group 8 wiki!
 
 ## Team Members
-* Miraç Öztürk
+* [Miraç Öztürk](https://github.com/ozturkMirac)
 * Egemen Kaplan
 * [Meriç Keskin](https://github.com/MericKeskin)
 * [Ömer Faruk Çelik](https://github.com/celikomerfaruk) 
