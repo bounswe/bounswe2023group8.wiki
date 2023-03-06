@@ -99,12 +99,12 @@ React Hook Form is a lightweight library for managing forms in React. It uses un
 
 ### Comments on the repo
 
-React Hook Form is an excellent choice for developers looking for a simple and performant library to manage forms in React. The library is well-documented, with clear and concise explanations of its features and how to use them.
+* React Hook Form is an excellent choice for developers looking for a simple and performant library to manage forms in React. The library is well-documented, with clear and concise explanations of its features and how to use them.
 
-One of the key benefits of React Hook Form is its performance. By using uncontrolled components and minimizing the use of state, it reduces the amount of re-rendering required, leading to faster and smoother performance.
+* One of the key benefits of React Hook Form is its performance. By using uncontrolled components and minimizing the use of state, it reduces the amount of re-rendering required, leading to faster and smoother performance.
 
-The library also provides a range of useful features, such as validation, error handling, and easy integration with third-party components. Additionally, it has a vibrant and active community, with regular updates and contributions from developers all over the world.
+* The library also provides a range of useful features, such as validation, error handling, and easy integration with third-party components. Additionally, it has a vibrant and active community, with regular updates and contributions from developers all over the world.
 
-Overall, React Hook Form is an excellent library that provides a simple and efficient way to manage forms in React. Its lightweight nature, clear documentation, and robust feature set make it a valuable tool for any React developer. You can check the repository [here]( https://github.com/react-hook-form/react-hook-form)
+* Overall, React Hook Form is an excellent library that provides a simple and efficient way to manage forms in React. Its lightweight nature, clear documentation, and robust feature set make it a valuable tool for any React developer. You can check the repository [here]( https://github.com/react-hook-form/react-hook-form)
 
 [Bahri Alabey](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About)
