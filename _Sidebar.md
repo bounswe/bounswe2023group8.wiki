@@ -2,7 +2,7 @@
 ## Team Members
 * Miraç Öztürk
 * [Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-About)
-* Meriç Keskin
+* [Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-About)
 * [Ömer Faruk Çelik](/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-About)
 * [Bahri Alabey](/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About)
 * [Enes Yıldız](/bounswe/bounswe2023group8/wiki/Enes-Yıldız-About) 
