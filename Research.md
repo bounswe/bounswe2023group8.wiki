@@ -127,3 +127,21 @@ Material-UI is a popular React UI framework that provides pre-built components w
 You can check the repo [here](https://github.com/mui/material-ui)
 
 [Ibrahim Furkan Ozcelik](https://github.com/bounswe/bounswe2023group8/wiki/Furkan-Ozcelik-About)
+
+***
+
+# The Algorithms
+<img align="right" src="https://avatars.githubusercontent.com/u/20487725?s=200&v=4" width="200" height="200">
+
+### About
+The Algorithms is one of the best GitHub repositories for learning data structures and algorithms using different languages. Goal of the repository is to document helpful and interesting algorithms using code. It is an open-source community; thus, anyone can contribute.
+
+### Comments on the repo
+* The reason behind my chose of this repo is that it is really useful and practical. There were so many times that I searched for how algorithms implemented in a language and wasted lots of time browsing around among disorganized information in the Internet. This repo documents those information and make it easier to reach a clear result.
+* It is brilliant that it is an open-source repo. The fact that anyone can contribute to it makes it easier to gather algorithms, thinking it is a quite wide topic. The open-source feature also keeps the system self-checked and prevents from bad use and wrong information.
+* All the algorithms and data structures present here are explained very easily.
+* The repo also has a [website](https://the-algorithms.com/) for even easier access.
+
+You can check the repo [here](https://github.com/TheAlgorithms).
+
+[Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-About)
