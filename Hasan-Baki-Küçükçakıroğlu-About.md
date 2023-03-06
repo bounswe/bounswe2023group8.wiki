@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>About Me</title>
+        <title> About Me</title>
     </head>
     <body>
         <a href="https://www.linkedin.com/in/hasan-baki-k-b6a69ba0/">
