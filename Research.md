@@ -108,3 +108,22 @@ React Hook Form is a lightweight library for managing forms in React. It uses un
 * Overall, React Hook Form is an excellent library that provides a simple and efficient way to manage forms in React. Its lightweight nature, clear documentation, and robust feature set make it a valuable tool for any React developer. You can check the repository [here]( https://github.com/react-hook-form/react-hook-form)
 
 [Bahri Alabey](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About)
+
+***
+
+# Material UI
+<img align="right" src="https://avatars2.githubusercontent.com/u/33663932?v=4" width="200" height="200">
+
+### About
+Material-UI is a popular React UI framework that provides pre-built components with a modern and sleek design based on Google's Material Design guidelines.
+
+### Comments on the repo
+* I chose this repo because it has a beginner friendly readme to help newcomers to easily start working on it.
+* This library is widely used and it has nearly 3k contributors.
+* There are too many pull requests and they are mostly closed, handled. And labeling is really good on pull requests.
+* Same applies for issues. There are many ongoing issues but there are much more closed issues. Labeling is also good on issues
+
+
+You can check the repo [here](https://github.com/mui/material-ui)
+
+[Ibrahim Furkan Ozcelik](https://github.com/bounswe/bounswe2023group8/wiki/Furkan-Ozcelik-About)
