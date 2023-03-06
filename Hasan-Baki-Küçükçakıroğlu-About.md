@@ -1,8 +1,5 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <title> About Me</title>
-    </head>
     <body>
         <a href="https://www.linkedin.com/in/hasan-baki-k-b6a69ba0/">
 	    <img src="https://img.shields.io/badge/LinkedIn--_.svg?style=social&logo=linkedin" alt="LinkedIn" />
