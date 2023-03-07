@@ -1,7 +1,7 @@
 # Web Aggregator 
 ## Who we are  
 * [Miraç Öztürk](https://github.com/ozturkMirac)
-* Egemen Kaplan
+* [Egemen Kaplan](https://github.com/EgemenKaplan)
 * [Meriç Keskin](https://github.com/MericKeskin)
 * [Ömer Faruk Çelik](https://github.com/celikomerfaruk) 
 * [Bahri Alabey](https://github.com/alabeybahri)
