@@ -202,6 +202,7 @@ _prepared by [Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounsw
 
 ### What is Selenium?
 Selenium is basically a collection of tools that helps its user to automate any type of action on a browser. It can be used with most popular web development languages like JS, Python and it works on most widely used browsers out there. Its most common use is automation of testing but since it can simulate any type of user action on a browser, it can also work as a scraping tool. 
+
 I chose this repo because I think Selenium is a powerful tool for any web developer to have under their belt if they want to improve their efficiency and quality of work.
 
 ### Comments on the repo
