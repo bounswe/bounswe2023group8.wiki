@@ -1,17 +1,17 @@
 # Web Aggregator 
 ## Who we are  
-* [Miraç Öztürk](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About)
-* [Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-About)
-* [Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-About)
-* [Ömer Faruk Çelik](/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-About)
-* [Bahri Alabey](/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About)
-* [Enes Yıldız](/bounswe/bounswe2023group8/wiki/Enes-Yıldız-About) 
-* [Ibrahim Furkan Ozcelik](/bounswe/bounswe2023group8/wiki/Furkan-Ozcelik-About)
-* [Begüm Yivli](/bounswe/bounswe2023group8/wiki/Begüm-Yivli-About)
-* [Bahadır Gezer](/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-About)
-* [Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About)
-* [Sude Konyalıoğlu](/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-About)
-* [Orkun Mahir Kılıç](/bounswe/bounswe2023group8/wiki/Orkun-Mahir-Kılıç-About)
+* [Miraç Öztürk](https://github.com/ozturkMirac)
+* Egemen Kaplan
+* [Meriç Keskin](https://github.com/MericKeskin)
+* [Ömer Faruk Çelik](https://github.com/celikomerfaruk) 
+* [Bahri Alabey](https://github.com/alabeybahri)
+* [Enes Yıldız](https://github.com/enesYildiz69) 
+* [İbrahim Furkan Özçelik](https://github.com/FurkanOzcelik) 
+* [Begüm Yivli](https://github.com/begumyivli)
+* [Bahadır Gezer](https://github.com/bahadirgezer)
+* [Hasan Baki Küçükçakıroğlu](https://github.com/bakikucukcakiroglu)
+* [Sude Konyalıoğlu](https://github.com/sudek0)
+* [Orkun Mahir Kılıç](https://github.com/orkunkilic)
 
 ## Research 
 [Repository Research](/bounswe/bounswe2023group8/wiki/Research)
