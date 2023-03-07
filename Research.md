@@ -174,23 +174,22 @@ You can check out the spring security repository [here](https://github.com/sprin
 
 <hr>
 
-<h1> Redux </h1>
-<img src="https://camo.githubusercontent.com/f28b5bc7822f1b7bb28a96d8d09e7d79169248fc/687474703a2f2f692e696d6775722e636f6d2f4a65567164514d2e706e67" align="right" width="200">
-<h3>What is Redux?</h3>
-    <p>Redux is a predictable state container for JavaScript applications. It is a library that provides a way to manage application state in a more structured and organized manner. Redux is commonly used with React, but it can be used with other JavaScript frameworks as well. 
-    </p>
+# Redux
+<img src="https://camo.githubusercontent.com/f28b5bc7822f1b7bb28a96d8d09e7d79169248fc/687474703a2f2f692e696d6775722e636f6d2f4a65567164514d2e706e67" align="right" width="200" height="200>
+### What is Redux?
 
-<h3> Comments on the repo </h3>
-    <ul>
-    <li>Redux is a powerful state management library that can be very useful for applications with a lot of shared state and actions. As mentioned earlier, it provides a centralized place for managing the state of an application, making it easier to reason about the state of the application and to make changes without affecting other parts of the code.</li>
+Redux is a predictable state container for JavaScript applications. It is a library that provides a way to manage application state in a more structured and organized manner. Redux is commonly used with React, but it can be used with other JavaScript frameworks as well. 
 
-    <li>In my experience, using Redux has been a game-changer for managing the state of our application at work. We have a large shared state tree that can be difficult to manage without a structured system in place. If we were to rely on passing state between components through props, it would become very difficult to keep track of everything as the number of components grows.</li>
+### Comments on the repo
+    
+* Redux is a powerful state management library that can be very useful for applications with a lot of shared state and actions. As mentioned earlier, it provides a centralized place for managing the state of an application, making it easier to reason about the state of the application and to make changes without affecting other parts of the code.
 
-    <li>However, it's important to note that Redux can add unnecessary complexity to smaller applications or applications with simple state management needs. Additionally, it may require more boilerplate code than other state management solutions, which can be a turnoff for some developers. Finally, it may be challenging for developers who are not familiar with functional programming concepts to learn and understand Redux.</li>
+* In my experience, using Redux has been a game-changer for managing the state of our application at work. We have a large shared state tree that can be difficult to manage without a structured system in place. If we were to rely on passing state between components through props, it would become very difficult to keep track of everything as the number of components grows.
 
-    <li>Overall, if you have a large shared state tree in your application, or if you need a structured system for managing your application state, Redux is definitely worth considering. Just keep in mind the advantages and disadvantages and make an informed decision based on your project's requirements.</li>
-    </ul>
- 
-You can check the repo <a href="https://github.com/reduxjs/redux">here</a>
+* However, it's important to note that Redux can add unnecessary complexity to smaller applications or applications with simple state management needs. Additionally, it may require more boilerplate code than other state management solutions, which can be a turnoff for some developers. Finally, it may be challenging for developers who are not familiar with functional programming concepts to learn and understand Redux.
 
+* Overall, if you have a large shared state tree in your application, or if you need a structured system for managing your application state, Redux is definitely worth considering. Just keep in mind the advantages and disadvantages and make an informed decision based on your project's requirements.
 
+You can check the repo [here](https://github.com/reduxjs/redux)
+
+[Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About)
