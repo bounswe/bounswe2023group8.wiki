@@ -13,5 +13,5 @@
 * [Sude Konyalıoğlu](https://github.com/sudek0)
 * [Orkun Mahir Kılıç](https://github.com/orkunkilic)
 
-## Research 
+## Researches
 [Repository Research](/bounswe/bounswe2023group8/wiki/Research)
