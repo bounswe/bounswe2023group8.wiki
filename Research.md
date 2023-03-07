@@ -175,7 +175,7 @@ You can check out the spring security repository [here](https://github.com/sprin
 <hr>
 
 # Redux
-<img src="https://camo.githubusercontent.com/f28b5bc7822f1b7bb28a96d8d09e7d79169248fc/687474703a2f2f692e696d6775722e636f6d2f4a65567164514d2e706e67" align="right" width="200" height="200>
+<img src="https://github.com/reduxjs/redux/blob/master/logo/logo.png?raw=true" align="right" width="200" height="200">
 ### What is Redux?
 
 Redux is a predictable state container for JavaScript applications. It is a library that provides a way to manage application state in a more structured and organized manner. Redux is commonly used with React, but it can be used with other JavaScript frameworks as well. 
