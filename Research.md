@@ -194,3 +194,25 @@ Redux is a predictable state container for JavaScript applications. It is a libr
 You can check the repo [here](https://github.com/reduxjs/redux)
 
 _prepared by [Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About)_
+
+<hr>
+
+# Selenium
+<img src="https://selenium.dev/images/selenium_logo_square_green.png" align="right" width="200" height="200">
+
+### What is Selenium?
+Selenium is basically a collection of tools that helps its user to automate any type of action on a browser. It can be used with most popular web development languages like JS, Python and it works on most widely used browsers out there. Its most common use is automation of testing but since it can simulate any type of user action on a browser, it can also work as a scraping tool. 
+I chose this repo because I think Selenium is a powerful tool for any web developer to have under their belt if they want to improve their efficiency and quality of work.
+
+### Comments on the repo
+    
+* They included an entire section under [CONTRIBUTING.md](https://github.com/SeleniumHQ/selenium/blob/trunk/CONTRIBUTING.md) that explains how anyone can contribute to this project by creating documentation, requesting features, bug reports, coding etc. Each part has detailed information and even step by step guides to help any new-coming contributors. I think this is a valuable section that helps expand the project even further. 
+
+* There is a large variety of combinations of OS and browsers available and this repo helps its users with installation for each one. Because of this variety, they also created 65 labels for their issues, each one addressing a different setup and it helps navigating through the issues easier.
+
+* There isn’t an exact documentation in the repository itself. probably because it is quite a large project. Instead, there are various links of API documentation for each programming language that is available to Selenium and a link to narrative user-friendly documentation that makes the learning curve much less steep than it is.
+
+You can check the repo [here](https://github.com/SeleniumHQ/selenium)
+
+[Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-About)
+
