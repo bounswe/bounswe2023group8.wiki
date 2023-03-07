@@ -193,4 +193,4 @@ Redux is a predictable state container for JavaScript applications. It is a libr
 
 You can check the repo [here](https://github.com/reduxjs/redux)
 
-[Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About)
+_prepared by [Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About)_
