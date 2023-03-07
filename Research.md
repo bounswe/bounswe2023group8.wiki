@@ -145,3 +145,31 @@ The Algorithms is one of the best GitHub repositories for learning data structur
 You can check the repo [here](https://github.com/TheAlgorithms).
 
 [Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-About)
+
+***
+
+# Spring Security 
+
+<img align="right" src="https://avatars.githubusercontent.com/u/317776?s=200&v=4" width="200" height="200">
+
+### About
+
+Spring Security is a powerful and highly customizable security framework that is widely used in Java web applications. It provides authentication and authorization mechanisms to secure web applications and services. The framework is completely open-source. 
+
+I chose this repository because it is one of the projects I utilize frequently. 
+
+### Comments on the repo
+
+* Spring projects has a very active community of developers, contributors, and users. So, the framework is constantly updated with new features, bug fixes, and security patches. These can be seen from the number of stars, forks, contributors, and open issues on the repository. 
+
+* This repository is also very well documented, with guides, tutorials, and API documentation. The documentation covers all aspects, including configuration, usage, and customization. This makes it easy to get started, albeit the steep learning curve. 
+
+* Even though the project is very well maintained, and has frequent releases, there is a lack of a clear migration path from one version to the next. Right now there is a scramble to migrate in the spring community after the release of spring boot 3 and spring security 6. 
+
+* There is a wiki for the repository, and it does have a lot of useful easily consumed information like contribution guidelines, but the wiki tab still lacks in content. This is partly due to the external website spring uses to host its references and documentation. 
+
+You can check out the spring security repository [here](https://github.com/spring-projects/spring-security).
+
+[Bahadır Gezer ](/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-About)
+
+
