@@ -1,4 +1,10 @@
-Welcome to the bounswe 2023 group 8 wiki!
+# Web Aggregator 
+
+Welcome to the bounswe 2023 group 8 wiki! 
+
+## What is our project about? 
+
+There are resources across the web that are distributed across multiple websites in different forms. This application would present a collaborative platform for identifying, gathering, and utilizing this information along with features that provide users a mechanism for providing meta information (fact, out of date, etc.). The point is that the people gather relevant information, add information to it, and the system helps to search, group, process the data in interesting/useful ways.
 
 ## Who We Are
 * [Miraç Öztürk](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About)
