@@ -31,6 +31,9 @@
 
   - [Template x](#meeting-1)
   - [Template for research](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-research)
+  - [Template for personal information](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-Personal-Information)
+
+
 </details>
 
 <details>
