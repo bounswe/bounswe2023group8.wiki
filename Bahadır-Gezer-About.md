@@ -11,6 +11,7 @@ I'm a junior computer engineering student at Boğaziçi University. I've been a 
 * Spring 
 * Python 
 * SQL
+* LaTeX
 
 ## Contact Information 
 * [Mail](mailto:bahadirgezerbg@gmail.com)
