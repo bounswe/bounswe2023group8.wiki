@@ -122,6 +122,7 @@ Material-UI is a popular React UI framework that provides pre-built components w
 * This library is widely used and it has nearly 3k contributors.
 * There are too many pull requests and they are mostly closed, handled. And labeling is really good on pull requests.
 * Same applies for issues. There are many ongoing issues but there are much more closed issues. Labeling is also good on issues
+* I didn't like the fact that this repository has some issues that haven't been close for almost 8 years. It seems they have worked on these issues and merged some features but it could be better to have those issues split into parts instead of having it for 8 years.
 
 
 You can check the repo [here](https://github.com/mui/material-ui)
