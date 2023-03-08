@@ -30,7 +30,7 @@
   <summary>Templates</summary>
 
   - [Template x](#meeting-1)
-  - [Template y](#meeting-2)
+  - [Template for research](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-research)
 </details>
 
 <details>
