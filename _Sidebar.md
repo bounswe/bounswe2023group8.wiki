@@ -11,7 +11,7 @@
   - [Ömer Faruk Çelik](/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-About)
   - [Bahri Alabey](/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About)
   - [Enes Yıldız](/bounswe/bounswe2023group8/wiki/Enes-Yıldız-About) 
-  - [Ibrahim Furkan Ozcelik](/bounswe/bounswe2023group8/wiki/Furkan-Ozcelik-About)
+  - [Ibrahim Furkan Ozcelik](/bounswe/bounswe2023group8/wiki/Ibrahim-Furkan-Ozcelik-About)
   - [Begüm Yivli](/bounswe/bounswe2023group8/wiki/Begüm-Yivli-About)
   - [Bahadır Gezer](/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-About)
   - [Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About)
