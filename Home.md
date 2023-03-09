@@ -20,5 +20,5 @@ There are resources across the web that are distributed across multiple websites
 * [Sude Konyalıoğlu](/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-About)
 * [Orkun Mahir Kılıç](/bounswe/bounswe2023group8/wiki/Orkun-Mahir-Kılıç-About)
 
-## Research
-* [Research](https://github.com/bounswe/bounswe2023group8/wiki/Research)
+## Researches
+* [Repository Research](https://github.com/bounswe/bounswe2023group8/wiki/Research)
