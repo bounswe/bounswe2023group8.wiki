@@ -218,3 +218,20 @@ You can check the repo [here](https://github.com/SeleniumHQ/selenium)
 
 [Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-About)
 
+***
+
+# Linux
+<img align="right" src="https://www.kernel.org/theme/images/logos/tux.png" width="200" height="200">
+
+### About
+Linux is an open-source operating system kernel that is widely used in servers, desktops, smartphones, and embedded devices. It was created in 1991 by Linus Torvalds as a free and open-source alternative to proprietary operating systems like Unix. Since then, Linux has grown to become one of the most popular and widely used operating systems in the world.
+
+### Comments on the repo
+* The Linux kernel is open source and free to use, which has contributed to its widespread adoption and popularity.
+* The kernel is highly customizable and can be modified to suit the specific needs of different users and organizations.
+* The development process can sometimes be slow and bureaucratic, with many different stakeholders and competing interests to consider.
+* The size and complexity of the codebase can make it challenging for new developers to contribute to the project.
+
+You can check the repo [here](https://github.com/torvalds/linux/).
+
+ [Enes Yıldız](https://github.com/bounswe/bounswe2023group8/wiki/Enes-Yıldız-About)
