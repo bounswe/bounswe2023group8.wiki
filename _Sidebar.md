@@ -29,7 +29,7 @@
 <details>
   <summary>Templates</summary>
 
-  - [Template x](#meeting-1)
+  - [Template x](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-Meetings)
   - [Template for research](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-research)
   - [Template for personal information](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-Personal-Information)
 
