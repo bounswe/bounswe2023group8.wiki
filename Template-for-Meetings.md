@@ -39,3 +39,8 @@
 | Action        | Assignee      | Deadline      | Issue
 | ------------- | ------------- | ------------- | ------------- |
 | Content  | Name  | Date  | #  |
+
+***
+
+### Resources
+1. 
