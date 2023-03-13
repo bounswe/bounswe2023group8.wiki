@@ -169,6 +169,8 @@ I chose this repository because it is one of the projects I utilize frequently.
 
 * There is a wiki for the repository, and it does have a lot of useful easily consumed information like contribution guidelines, but the wiki tab still lacks in content. This is partly due to the external website spring uses to host its references and documentation. 
 
+* I especially liked the `in: ` tags, it separates the different parts of the project in a comprehensive manner. 
+
 You can check out the spring security repository [here](https://github.com/spring-projects/spring-security).
 
 [Bahadır Gezer ](/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-About)
