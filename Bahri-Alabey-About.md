@@ -1,5 +1,6 @@
 # Bahri Alabey
 
+<img align="right" src="https://i.ibb.co/NLtJ3Qx/1660289344765.jpg" width="200" height="200">
 Hello, it's Bahri Alabey. I'm junior computer engineering student at Boğaziçi University, also proud member of this group. 
 
 ## About
@@ -17,3 +18,4 @@ Most important feature about me is that I'm very enthusiastic about learning.
 * [Mail](mailto:alabeybb@gmail.com)
 * [Linkedin](https://www.linkedin.com/in/alabeybahri)
 * [Github](https://github.com/alabeybahri)
+
