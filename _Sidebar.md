@@ -3,7 +3,7 @@
 [:house: Home](https://github.com/bounswe/bounswe2023group8/wiki) 
 
 <details>
-  <summary>Team Members</summary>
+  <summary>👥 Team Members</summary>
 
   - [Miraç Öztürk](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About)
   - [Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-About)
@@ -20,14 +20,14 @@
 </details>
 
 <details>
-  <summary>Meetings</summary>
+  <summary>📋 Meetings</summary>
 
   - [Meeting 1](https://github.com/bounswe/bounswe2023group8/wiki/Meeting-%231)
   - [Meeting 2](https://github.com/bounswe/bounswe2023group8/wiki/Meeting-%232)
 </details>
 
 <details>
-  <summary>Templates</summary>
+  <summary>📑 Templates</summary>
 
   - [Template for meetings](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-Meetings)
   - [Template for research](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-research)
@@ -37,7 +37,7 @@
 </details>
 
 <details>
-  <summary>Researches</summary>
+  <summary>🔬 Researches</summary>
 
   - [Repository Research](/bounswe/bounswe2023group8/wiki/Research)
 </details>
