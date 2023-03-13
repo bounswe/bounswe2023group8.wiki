@@ -1,30 +1,21 @@
-<!DOCTYPE html>
-<html>
-    <body>
-        <a href="https://www.linkedin.com/in/hasan-baki-k-b6a69ba0/">
-	    <img src="https://img.shields.io/badge/LinkedIn--_.svg?style=social&logo=linkedin" alt="LinkedIn" />
-	</a>
-	<a href="https://twitter.com/hasanbakiii">
-            <img src="https://img.shields.io/badge/Twitter--_.svg?style=social&logo=twitter" alt="Twitter" />
-	</a>
-	<h1>About Me</h1>
-	    <p>Hello! I'm a senior computer engineering student with a passion for software development. Over the past two years, I've been working as an intern software engineer and have gained experience with a variety of technologies.</p>
-	<h2>Skills</h2>
-	    <ul>
-	        <li>React</li>
-	        <li>JavaScript</li>
-	        <li>CSS</li>
-	        <li>HTML</li>
-	        <li>C++</li>
-	        <li>Node.js</li>
-	        <li>Java</li>
-	    </ul>
-	<h2>Experience</h2>
-        <ul>
-	    <li>Student assistant for algorithms and data structures course (CMPE250)</li>
-	    <li>Intern software engineer for 2 years (Dogus Technology, Trailblu)</li>
-	    <li>Erasmus exchange program at KIT for one semester</li>
-        </ul>
-        <p>Thanks for stopping by! Feel free to reach out to me on LinkedIn or Twitter if you have any questions or just want to chat.</p>
-    </body>
-</html>
+# Hasan Baki Küçükçakıroğlu
+
+<img align="right" src="https://i.ibb.co/tpxhvdL/78-D0-ED0-E-061-E-4-E1-D-AE50-84140-B4945-D1.jpg" width="200" height="200">
+Hello, I'm Hasan Baki Kucukcakiroglu, a senior computer engineering student and -happily- a member of this software development group project.
+
+## About
+Over the last years, parallel to my studies, I've been working for a Saas start-up as a software developer. Through this time, I've gained experience with a variety of technologies and acquired so many personal skills. I also worked as student assistant for algorithms and data structures course (CMPE250) at Bogazici University. 
+
+
+## Skills
+* React
+* JavaScript
+* CSS
+* C++
+* Node.js
+* Java
+
+## Contact Information 
+* [Mail](mailto:baki.kucukcakiroglu@gmail.com)
+* [Linkedin](https://www.linkedin.com/in/hasan-baki-k-b6a69ba0/)
+* [Github](https://github.com/bakikucukcakiroglu)
