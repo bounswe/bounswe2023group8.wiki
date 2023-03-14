@@ -2,7 +2,7 @@
 
 [:house: Home](https://github.com/bounswe/bounswe2023group8/wiki) 
 
-<details>
+<details open>
   <summary>👥 Team Members</summary>
 
   - [Miraç Öztürk](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About)
@@ -19,7 +19,13 @@
   - [Orkun Mahir Kılıç](/bounswe/bounswe2023group8/wiki/Orkun-Mahir-Kılıç-About)
 </details>
 
-<details>
+<details open>
+  <summary>🗄️ Project</summary>
+
+  - [Requirements Draft](https://github.com/bounswe/bounswe2023group8/wiki/Requirements-Draft) 
+</details> 
+
+<details open>
   <summary>📅 Meetings</summary>
 
   - [Meeting 1](https://github.com/bounswe/bounswe2023group8/wiki/Meeting-%231)
@@ -28,7 +34,7 @@
 
 </details>
 
-<details>
+<details open>
   <summary>📑 Templates</summary>
 
   - [Template for meetings](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-Meetings)
@@ -38,7 +44,7 @@
 
 </details>
 
-<details>
+<details open>
   <summary>🔬 Researches</summary>
 
   - [Repository Research](/bounswe/bounswe2023group8/wiki/Research)
