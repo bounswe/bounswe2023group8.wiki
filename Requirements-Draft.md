@@ -36,7 +36,7 @@
     2. Messaging
     3. Reporting
         1. Users must be able to report inappropriate content.
-5. Content / Interactions Between the Users and Platform(Forum)
+5. Content / Interactions Between the Users and Platform (Forum)
     1. Post
         1. Posts should contain relevant metadata.
             1. Source of this post
@@ -60,20 +60,20 @@
         3. Users should be able to click on metadata tags to be led to a page that consists of recent/trending/top posts with the same tag.
         4. The platform should integrate with Wikidata to retrieve semantic labels.
     3. Interest Area
-        1. Users should be able to create interest areas(IA).
+        1. Users should be able to create interest areas (IA).
         2. An IA can be a collection of other IA’s on the platform
         3. IA can consist of posts that have metadata tags that they are interested in.
-            1. Q: When an IA is created with certain tags, should it have every single post on the platform that has these tags?
-            2. Q: Are tags on IAs just a sign of what the IA is about?
-        4. Q: IA could consist of posts created by several other users they are interested in 
-        5. Q: Should interest areas contain only posts?
-        6. Q: Can IAs be a collection of specific tags?( Show any post on the platform that has specific tags)
+            1. **Q: When an IA is created with certain tags, should it have every single post on the platform that has these tags?**
+            2. **Q: Are tags on IAs just a sign of what the IA is about?**
+        4. **Q: IA could consist of posts created by several other users they are interested in**
+        5. **Q: Should interest areas contain only posts?**
+        6. **Q: Can IAs be a collection of specific tags?( Show any post on the platform that has specific tags)**
         7. Users should be able to follow/bookmark IAs on the platform.
         8. Users should be able to join IAs created.
             1. Public IA: Open to everyone.
             2. Private IA: Completely closed to everyone else.
             3. Invite-Only IA: Join by invitation 
-                1. Q: Can other users send requests to join a private/invite-only IA?
+                1. **Q: Can other users send requests to join a private/invite-only IA?**
         8. Users should have roles assigned to them within the IAs they join.
             1. Owner/Curator - Read, Write, Moderate other users
             2. Content Creator (Author?) - W
@@ -95,8 +95,8 @@
 1. Annotations: Users should be able to annotate different models, and annotations should comply with the W3C Web Annotation Data Model.
 
 2. Reporting and moderation:
-    1.  Users must be able to report inappropriate content.
-    2.  Admins must be able to moderate reported content.
+    1. Users must be able to report inappropriate content.
+    2. Admins must be able to moderate reported content.
     3. Admins must be able to remove users or posts that violate the platform's rules.
 
 <h2>Non-Functional</h2>
@@ -120,7 +120,7 @@
     2. Adult content with invitation only and age restricted access
     3. Criminally bad stuff
 
-Q: Integration:
+**Q: Integration:**
 1. The platform must integrate with Wikidata to retrieve semantic labels.
 2. The platform must integrate with the W3C Geolocation API to implement location-related information. Location tagging details and how will it work within the application? - “The platform will use W3C Geolocation API  standard for implementing location-related information.”
 3. The platform must implement the W3C Web Annotation Data Model to annotate different models.
