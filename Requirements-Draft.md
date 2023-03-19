@@ -102,19 +102,19 @@
 <h2>Non-Functional</h2>
 
 1. Platforms 
-    1. Android
-    2. Web
+    1. Android (Frontend)
+    2. Web (Frontend)
+    3. API
 2. Supported Languages
     1. English
     2. Turkish
 3. Security
-    1. All sensitive data should be encrypted.
+    1. All sensitive data (passwords etc.) should be encrypted.
 4. Privacy
-    1. Users must be able to control their privacy settings, such as making their profiles and posts private or public.
+    1. Users must be able to control their privacy settings, such as making their profiles, posts, and interest areas private or public.
 5. Ethical Considerations
-    1. Sensitive content cannot be a part of the system
-    2. The platform must protect personal information and contact information,adherence to copyrights, and licensing considerations, according to GDPR/KVKK rules.
-
+    1. Sensitive content cannot be a part of the system.
+    2. The platform must protect personal information and contact information, adherence to copyrights, and licensing considerations, according to GDPR/KVKK rules.
 6. Content should not be limited to certain fields. Any field goes except…
     1. No gore
     2. Adult content with invitation only and age restricted access
