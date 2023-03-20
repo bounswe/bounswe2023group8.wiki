@@ -61,9 +61,9 @@
             1. Source of this post (necessary)
             2. Date of publishment (optional)
         ```diff
-            + c. What are the related entities/tags? (At least 1 necessary)
-            + d. Where was the post created? (optional)
-            + e. Is it fact-checked?
+        +     c. What are the related entities/tags? (At least 1 necessary)
+        +     d. Where was the post created? (optional)
+        +     e. Is it fact-checked?
         
         - 3. Posts should contain relevant tags.
         ! See 5.i.b
