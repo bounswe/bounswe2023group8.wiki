@@ -6,6 +6,8 @@
   <summary>🗄️ Project</summary>
 
   - [Requirements Draft](https://github.com/bounswe/bounswe2023group8/wiki/Requirements-Draft) 
+  - [Requirements](https://github.com/bounswe/bounswe2023group8/wiki/Requirements) 
+
 </details> 
 
 <details open>
