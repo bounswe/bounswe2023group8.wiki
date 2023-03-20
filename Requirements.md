@@ -16,12 +16,22 @@
       * 1.1.2.5 Link their accounts to social media profiles.
       * 1.1.2.6 Provide their birthdates for content access control.
 
-   * <h4>1.1.3 Example User Requirements</h4>
+   * <h4>1.1.3 The system shall support the following user types:</h4>
 
-      * 1.1.3.1 Example User Requirements 
-      * 1.1.3.2 Example User Requirements 
-      * 1.1.3.3 Example User Requirements 
-      * 1.1.3.4 Example User Requirements 
+      * 1.1.3.1 Guest: Visitors without a verified account.
+      * 1.1.3.2  Member: Verified users with different authorization levels, who shall be able to:
+         * Sign up, sign in, and update their profiles.
+         * Create, edit, and delete their own posts.
+         * Follow, bookmark, and unfollow interest areas and other users.
+         * Create and manage personal lists.
+      * 1.1.3.3 System Administrator: Site administrative users, who shall be able to:
+         * Manage users and their posts.
+
+   * <h4>1.1.4 The system shall enable user interactions such as:</h4>
+
+      * 1.1.4.1 Following other users on the platform.
+      * 1.1.4.2 Messaging.
+      * 1.1.4.3 Reporting inappropriate content.
    </details>
    <details><summary><h3>1.2 System Requirements</h3></summary>
 
