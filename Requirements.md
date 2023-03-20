@@ -92,26 +92,24 @@
    </details>
    <details><summary><h3>1.2 System Requirements</h3></summary>
 
-   * <h4>1.2.1 Example System Requirements</h4>
+   * <h4>1.2.1 Annotations</h4>
 
-      * 1.2.1.1 Example User Requirements 
-      * 1.2.1.2 Example User Requirements 
-      * 1.2.1.3 Example User Requirements 
-      * 1.2.1.4 Example User Requirements 
+      * 1.2.1.1 Users shall be able to annotate different models within the system.
+      * 1.2.1.2 Annotations shall comply with the W3C Web Annotation Data Model.
 
-   * <h4>1.2.2 Example User Requirements</h4>
+   * <h4>1.2.2 Reporting and Moderation</h4>
 
-      * 1.2.2.1 Example User Requirements 
-      * 1.2.2.2 Example User Requirements 
-      * 1.2.2.3 Example User Requirements 
-      * 1.2.2.4 Example User Requirements 
+      * 1.2.2.1 Users shall be able to report inappropriate content to the system.
+      * 1.2.2.2 Admins shall have access to a dashboard to review reported content.
+      * 1.2.2.3 Admins shall be able to take action on reported content, such as deleting the content or warning the user who posted it.
+      * 1.2.2.4 Admins shall be able to remove users or posts that violate the platform's rules.
 
-   * <h4>1.2.3 Example User Requirements</h4>
+   * <h4>1.2.3 Account Deletion</h4>
 
-      * 1.2.3.1 Example User Requirements 
-      * 1.2.3.2 Example User Requirements 
-      * 1.2.3.3 Example User Requirements 
-      * 1.2.3.4 Example User Requirements 
+      * 1.2.3.1 System shall allow users to delete their accounts.
+      * 1.2.3.2 When a user's account is deleted, all account information including the username, password, and email address shall be deleted from the database.
+      * 1.2.3.3 All private IAs created by deleted account shall be deleted along with the posts created in them.
+      * 1.2.3.4 Public posts, comments, invite-only IAs, and public IAs created by deleted account shall remain visible on the platform.
    </details>
 
 ## 2. Non-Functional Requirements
