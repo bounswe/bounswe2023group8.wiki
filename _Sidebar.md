@@ -24,9 +24,11 @@
 <details open>
   <summary>📑 Templates</summary>
 
-  - [Template for meetings](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-Meetings)
-  - [Template for research](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-research)
-  - [Template for personal information](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-Personal-Information)
+  - [Meetings Template](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-Meetings)
+  - [Research Template](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-research)
+  - [Personal Information Template](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-Personal-Information)
+  - [Requirements Template](https://github.com/bounswe/bounswe2023group8/wiki/Requirements-Template)
+
 
 
 </details>
