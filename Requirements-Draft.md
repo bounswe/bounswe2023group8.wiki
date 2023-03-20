@@ -8,6 +8,10 @@
     1. Users must register on the platform to create an account.
         1. Register with an email account.
         2. Register with a social media account.
+        ```diff
+        + c. There shall not be more than one account created with the same email address.
+        + d. Users shall enter birth year during account creation and this information shall be immutable after this process.
+        ```
     2. Login
     3. Logout
     4. Forgot Password
@@ -16,12 +20,22 @@
     2. Delete account
     3. Update account information
         1. Change password
-        2. Change username
+        ```diff
+        - b. Change username
+        + b. Users cannot change their username
+        ```
         3. Change email address
     4. User should be able to link his/her account with a social media account.
-    5. Users should state a birthdate for content access requirements.
+    ```diff
+    - v. Users should state a birthdate for content access requirements.
+    ! See item 1.i.d above.
+    ```
 3. User Types
     1. Guest - Outside visitors without a verified account
+        ```diff
+        + a. Guests shall be able to view public content on the platform.
+        + b. Guests shall not be able to create any content, comment or reaction on the platform.
+        ```
     2. Member - Users with an account, and different auth levels
         1. Users must be able to sign up, sign in, and update their profiles.
         2. Users must be able to create, edit and delete their own posts.
@@ -38,17 +52,22 @@
         1. Users must be able to report inappropriate content.
 5. Content / Interactions Between the Users and Platform (Forum)
     1. Post
-        1. Posts should contain relevant metadata.
+        ```diff
+        + a. A post's main body shall consist of only a main non-empty link, that is the target of this post,
+        + and an optional text for the creator to comment on this target link.
+        + The link can lead to many types of contents; web page, image, audio, video.
+        ```
+        2. Posts should contain relevant metadata.
             1. Source of this post
             2. Date of publishment
             3. What is it about?
-        2. Posts should contain relevant tags.
-        3. Users should be able to find relevant posts to current posts by its tag.
-        4. Users should be able to join interest areas in which they can find posts on a specific topic.
-        5. Users should be able to comment on posts.
-        6. Users should be able to upvote/downvote posts.
-        7. Users can also enter meta-information such as “who created the original resource,” “when it is created,” “where it is created,” “related entities,” and whether the resource is indeed fact-checked (i.e., not fake news).Q:  Clarification needed
-        8. Posts should have “Actions” tied to them. Actions will be separate entities that describe the purpose of the post rather than its topic.
+        3. Posts should contain relevant tags.
+        4. Users should be able to find relevant posts to current posts by its tag.
+        5. Users should be able to join interest areas in which they can find posts on a specific topic.
+        6. Users should be able to comment on posts.
+        7. Users should be able to upvote/downvote posts.
+        8. Users can also enter meta-information such as “who created the original resource,” “when it is created,” “where it is created,” “related entities,” and whether the resource is indeed fact-checked (i.e., not fake news).Q:  Clarification needed
+        9. Posts should have “Actions” tied to them. Actions will be separate entities that describe the purpose of the post rather than its topic.
             1. Documentation
             2. Learning
             3. Research
@@ -73,7 +92,10 @@
             1. Public IA: Open to everyone.
             2. Private IA: Completely closed to everyone else.
             3. Invite-Only IA: Join by invitation 
-                1. **Q: Can other users send requests to join a private/invite-only IA?**
+                ```diff
+                - 1. **Q: Can other users send requests to join a private/invite-only IA?**
+                + a. Other users shall be able to request access to invite-only IAs.
+                ```
         8. Users should have roles assigned to them within the IAs they join.
             1. Owner/Curator - Read, Write, Moderate other users
             2. Content Creator (Author?) - W
@@ -99,6 +121,12 @@
     2. Admins must be able to moderate reported content.
     3. Admins must be able to remove users or posts that violate the platform's rules.
 
+```diff
++ 3. When a user's account is deleted, data and content related to this user account shall behave in the following ways:
++     a. All account information(username, password, email address etc.) shall be deleted from the database.
++     b. All private IAs created by this account shall be deleted along with the posts created in them.
++     c. Every other public posts, comments, invite-only IAs and public IAs created by this account shall stay visible on the platform. 
+```
 <h2>Non-Functional</h2>
 
 1. Platforms 
