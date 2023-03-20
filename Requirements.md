@@ -24,7 +24,8 @@
       * 1.1.3.4 Example User Requirements 
    </details>
    <details><summary><h3>1.2 System Requirements</h3></summary>
-    * <h4>1.2.1 Example System Requirements</h4>
+
+   * <h4>1.2.1 Example System Requirements</h4>
 
       * 1.2.1.1 Example User Requirements 
       * 1.2.1.2 Example User Requirements 
