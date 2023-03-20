@@ -13,7 +13,7 @@
 
       * 1.1.1.1 Users shall be able to register using an email or social media account.
       * 1.1.1.2 Users shall not create more than one account with the same email address. The attempt to do so shall give them a warning.
-      * 1.1.1.3 Users shall provide a birth year during account creation, which will be required for specific content access later on. This information is not immutable after account creation.
+      * 1.1.1.3 Users shall provide a birth year during account creation, which will be required for specific content access later on. This information is immutable after account creation.
       * 1.1.1.4 Users shall be able to login, logout, and reset their passwords.
 
    * <h4>1.1.2 Account Management</h4>
