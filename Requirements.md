@@ -1,3 +1,10 @@
+## Glossary
+   * IA: Interest Area
+   * API: Application Programming Interface
+   * GDPR: General Data Protection Regulation
+   * KVKK: Turkish Personal Data Protection Law
+   * W3C: World Wide Web Consortium
+
 
 ## 1. Functional Requirements
    <details><summary><h3>1.1 User Requirements</h3></summary>
@@ -92,7 +99,8 @@
       * 1.2.3.3 Example User Requirements 
       * 1.2.3.4 Example User Requirements 
    </details>
- <h2> 2. Non-Functional Requirements</h2>
+
+## 2. Non-Functional Requirements
 
 
 
