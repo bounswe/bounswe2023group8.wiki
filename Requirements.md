@@ -12,20 +12,24 @@
    * <h4>1.1.1 Registration and Login </h4>
 
       * 1.1.1.1 Users shall be able to register using an email or social media account.
-      * 1.1.1.2 Users shall be able to login, logout, and reset their passwords.
+      * 1.1.1.2 Users shall not create more than one account with the same email address. The attempt to do so shall give them a warning.
+      * 1.1.1.3 Users shall provide a birth year during account creation, which will be required for specific content access later on. This information is not immutable after account creation.
+      * 1.1.1.4 Users shall be able to login, logout, and reset their passwords.
 
    * <h4>1.1.2 Account Management</h4>
 
       * 1.1.2.1 Users shall be able to verify their email addresses.
       * 1.1.2.2 Users shall be able to delete their accounts.
       * 1.1.2.3 Users shall be able to update account information.
-      * 1.1.2.4 Users shall be able to change passwords, usernames, and email addresses.
-      * 1.1.2.5 Users shall be able to link their accounts to social media profiles.
-      * 1.1.2.6 Users shall provide their birthdates for content access control.
+      * 1.1.2.4 Users shall be able to change passwords, and email addresses.
+      * 1.1.2.5 Users shall not be able to change their username. 
+      * 1.1.2.6 Users shall be able to link their accounts to social media profiles.
 
    * <h4>1.1.3 User Types</h4>
 
       * 1.1.3.1 Guest: Visitors without a verified account.
+         * Guests shall be able to view public content on the platform.
+         * Guests shall not be able to create any content, comment or reaction on the platform.
       * 1.1.3.2  Member: Verified users with different authorization levels, who shall be able to:
          * Sign up, sign in, and update their profiles.
          * Create, edit, and delete their own posts.
@@ -43,12 +47,19 @@
    * <h4>1.1.5 Content / Interactions Between the Users and Platform</h4>
    
       * 1.1.5.1 Posts that shall:
-         * 1.1.5.1.1 Contain relevant metadata, such as source, date of publication, and topic.
-         * 1.1.5.1.2 Utilize a tagging system.
-         * 1.1.5.1.3 Be discoverable based on their tags.
-         * 1.1.5.1.4 Allow users to join interest areas related to specific topics.
-         * 1.1.5.1.5 Enable commenting, upvoting, and downvoting.
-         * 1.1.5.1.6 Accept meta-information, such as creator, creation date, location, related entities, and fact-checking status.
+         * 1.1.5.1.1 Have main bodies that consist of only a main non-empty link, that is the target of the post in question, and an optional text for the creator to comment on this target link. The link shall be able to lead to many types of content; web page, image, audio, video.
+         * 1.1.5.1.2 Utilize a tagging system.         
+         * 1.1.5.1.3 Contain input for necessary relevant metadata: 
+             * At least one related entity in accordance with the utilized tagging system. More is optional.
+             * Source
+             * Creator - Either a person(author, photographer etc.) or an entity in accordance with the utilized tagging system.
+         * 1.1.5.1.3 Contain input for optional relevant metadata:
+             * Location
+             * Creation and publication date
+             * Fact-checking status
+         * 1.1.5.1.4 Be discoverable based on their tags.
+         * 1.1.5.1.5 Allow users to join interest areas related to specific topics.
+         * 1.1.5.1.6 Enable commenting, upvoting, and downvoting.
          * 1.1.5.1.7 Specify actions (e.g., documentation, learning, research, news) tied to their purpose.
 
       * 1.1.5.2 Tags that shall:
@@ -58,10 +69,13 @@
          * 1.1.5.2.4 Integrate with Wikidata to retrieve semantic labels.
 
       * 1.1.5.3 Interest Areas (IAs) that shall:
-         * 1.1.5.3.1 Be created and nested by users.
-         * 1.1.5.3.2 Organize content based on metadata tags.
-         * 1.1.5.3.3 Allow users to follow, bookmark, join, and manage their roles within IAs.
-         * 1.1.5.3.4 Offer various access levels (public, private, invite-only).
+         * 1.1.5.3.1 Be created and nested by users. (Nested by creating an IA that consists of a set of other IAs)
+         * 1.1.5.3.2 Consist of posts created by their users or posts created within their nested IAs.
+         * 1.1.5.3.3 Obtain at least one tag during their creation. IA tags only show the topic scope of an IA.
+             * Users shall be able to alter the tags of an IA later.
+         * 1.1.5.3.4 Allow users to follow, bookmark, join, and manage their roles within IAs.
+         * 1.1.5.3.5 Offer various access levels (public, private, invite-only).
+             * Users shall be able to request access to invite-only IAs.
 
       * 1.1.5.4 A home page that shall:
          * 1.1.5.4.1 Display recent posts from followed interest areas and users.
