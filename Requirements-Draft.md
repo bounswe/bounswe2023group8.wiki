@@ -58,16 +58,25 @@
         + The link can lead to many types of contents; web page, image, audio, video.
         ```
         2. Posts should contain relevant metadata.
-            1. Source of this post
-            2. Date of publishment
-            3. What is it about?
-        3. Posts should contain relevant tags.
-        4. Users should be able to find relevant posts to current posts by its tag.
-        5. Users should be able to join interest areas in which they can find posts on a specific topic.
-        6. Users should be able to comment on posts.
-        7. Users should be able to upvote/downvote posts.
-        8. Users can also enter meta-information such as “who created the original resource,” “when it is created,” “where it is created,” “related entities,” and whether the resource is indeed fact-checked (i.e., not fake news).Q:  Clarification needed
-        9. Posts should have “Actions” tied to them. Actions will be separate entities that describe the purpose of the post rather than its topic.
+            1. Source of this post (necessary)
+            2. Date of publishment (optional)
+        ```diff
+            + c. What are the related entities/tags? (At least 1 necessary)
+            + d. Where was the post created? (optional)
+            + e. Is it fact-checked?
+        
+        - 3. Posts should contain relevant tags.
+        ! See 5.i.b
+        ```
+        3. Users should be able to find relevant posts to current posts by its tag.
+        4. Users should be able to join interest areas in which they can find posts on a specific topic.
+        5. Users should be able to comment on posts.
+        6. Users should be able to upvote/downvote posts.
+        ```diff
+        - 7. Users can also enter meta-information such as “who created the original resource,” “when it is created,” “where it is created,” “related entities,” and whether the resource is indeed fact-checked (i.e., not fake news).Q:  Clarification needed
+        ! See 5.i.b
+        ```
+        7. Posts should have “Actions” tied to them. Actions will be separate entities that describe the purpose of the post rather than its topic.
             1. Documentation
             2. Learning
             3. Research
@@ -80,20 +89,26 @@
         4. The platform should integrate with Wikidata to retrieve semantic labels.
     3. Interest Area
         1. Users should be able to create interest areas (IA).
-        2. An IA can be a collection of other IA’s on the platform
-        3. IA can consist of posts that have metadata tags that they are interested in.
-            1. **Q: When an IA is created with certain tags, should it have every single post on the platform that has these tags?**
-            2. **Q: Are tags on IAs just a sign of what the IA is about?**
-        4. **Q: IA could consist of posts created by several other users they are interested in**
-        5. **Q: Should interest areas contain only posts?**
-        6. **Q: Can IAs be a collection of specific tags?( Show any post on the platform that has specific tags)**
-        7. Users should be able to follow/bookmark IAs on the platform.
-        8. Users should be able to join IAs created.
+        ```diff
+        + b. Users shall be able to add tags to IAs in order to show what each IA's scope of topic is.
+        +     a. Tags shall not have any actual control over allowed posts inside IAs.
+          c. An IA can be a collection of other IAs on the platform
+        + d. IAs shall only contain posts created by authorized users or posts created within the IAs that they follow.
+        + e. Users shall be able to find related IAs by interacting with the tags that an IA has.
+        - 3. IA can consist of posts that have metadata tags that they are interested in.
+        -    1. **Q: When an IA is created with certain tags, should it have every single post on the platform that has these tags?**
+        -    2. **Q: Are tags on IAs just a sign of what the IA is about?**
+        - 4. **Q: IA could consist of posts created by several other users they are interested in**
+        - 5. **Q: Should interest areas contain only posts?**
+        - 6. **Q: Can IAs be a collection of specific tags?( Show any post on the platform that has specific tags)**
+        ```
+        6. Users should be able to follow/bookmark IAs on the platform.
+        7. Users should be able to join IAs created.
             1. Public IA: Open to everyone.
             2. Private IA: Completely closed to everyone else.
             3. Invite-Only IA: Join by invitation 
                 ```diff
-                - 1. **Q: Can other users send requests to join a private/invite-only IA?**
+                - a. **Q: Can other users send requests to join a private/invite-only IA?**
                 + a. Other users shall be able to request access to invite-only IAs.
                 ```
         8. Users should have roles assigned to them within the IAs they join.
