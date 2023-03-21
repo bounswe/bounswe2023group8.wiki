@@ -112,8 +112,8 @@
       * 1.2.3.4 Public posts, comments, invite-only IAs, and public IAs created by deleted account shall remain visible on the platform.
    </details>
 
-## 2. Non-Functional Requirements
-   
+<details><summary><h2> 2. Non-Functional Requirements</h2></summary>
+
    * <h4>2.1 Platforms </h4>
 
       * 2.1.1 Application shall be available for Web and Android platforms.
