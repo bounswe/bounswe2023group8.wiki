@@ -113,10 +113,30 @@
    </details>
 
 ## 2. Non-Functional Requirements
+   
+   * <h4>2.1 Available Platforms </h4>
 
+      * 2.1.1 Application shall be available for Web and Android platforms.
+      * 2.1.2 Application shall receive data from APIs.
 
+   * <h4>2.2 Supported Languages </h4>
 
+      * 2.2.1 Application shall support English and Turkish languages.
 
+   * <h4>2.3 Security </h4>
 
+      * 2.3.1 User authorization information shall be encrypted.
 
+   * <h4>2.4 Privacy </h4>
 
+      * 2.4.1 Users shall have control on their own privacy settings such as profiles, posts and IAs shall have public, private and invite-only options.
+
+   * <h4>2.5 Ethical Considerations </h4>
+
+      * 2.5.1 Application should not contain sensitive content.
+      * 2.5.2 The platform shall protect personal information and contact information, adherence to copyrights, and licensing considerations; according to GDPR/KVKK rules.
+
+   * <h4>2.6 Restricted Content </h4>
+
+      * 2.6.1 Adult content should have age restrictions.
+      * 2.6.2 Application shall not contain criminal content and gore.
