@@ -58,7 +58,7 @@
 </details>
 
 
-#Miscellaneous 
+# Miscellaneous 
 <details>
 <summary>Profile Page</summary>
 <img width="954" alt="profile" src="https://user-images.githubusercontent.com/70794329/226536746-e2eb31ce-2658-4dc3-9620-b44566bcb8f7.png">
