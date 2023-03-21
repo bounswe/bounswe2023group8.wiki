@@ -112,7 +112,7 @@
       * 1.2.3.4 Public posts, comments, invite-only IAs, and public IAs created by deleted account shall remain visible on the platform.
    </details>
 
-<details><summary><h2> 2. Non-Functional Requirements</h2></summary>
+## 2. Non-Functional Requirements
 
    * <h4>2.1 Platforms </h4>
 
