@@ -114,7 +114,7 @@
 
 ## 2. Non-Functional Requirements
    
-   * <h4>2.1 Available Platforms </h4>
+   * <h4>2.1 Platforms </h4>
 
       * 2.1.1 Application shall be available for Web and Android platforms.
       * 2.1.2 Application shall receive data from APIs.
