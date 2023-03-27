@@ -7,7 +7,7 @@
 
 
 ## 1. Functional Requirements
-   <details><summary><h3>1.1 User Requirements</h3></summary>
+   <details open ><summary><h3>1.1 User Requirements</h3></summary>
 
    * <h4>1.1.1 Registration and Login </h4>
 
@@ -63,7 +63,7 @@
          * f) Manage roles of other users of their own interest areas. 
       
    </details>
-   <details><summary><h3>1.2 System Requirements</h3></summary>
+   <details open ><summary><h3>1.2 System Requirements</h3></summary>
 
    * <h4>1.2.1 Content</h4>
 
