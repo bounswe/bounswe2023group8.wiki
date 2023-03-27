@@ -33,7 +33,7 @@
       Users shall be able to interact with the system as one of the followings:
       * a) Guest: Visitors without a verified account.
       * b) Member: Verified users with different authorization levels.
-      * c) System Administrator: Site administrative users.
+      * c) System Administrator: Site administrative users which have access to account management dashboard. 
     
    * <h4>1.1.4 User-to-User Interactions</h4>
 
@@ -170,18 +170,3 @@
 
       * 2.6.1 Adult content should have age restrictions.
       * 2.6.2 Application shall not contain criminal content and gore.
-
-
-
-  * 1.1.3.1 Guest: Visitors without a verified account.
-         * Guests shall be able to view public content on the platform.
-         * Guests shall not be able to create any content, comment or reaction on the platform.
-      * 1.1.3.2  Member: Verified users with different authorization levels, who shall be able to:
-         * Sign up, sign in, and update their profiles.
-         * Create, edit, and delete their own posts.
-         * Follow, bookmark, and unfollow interest areas and other users.
-         * Create and manage personal lists.
-      * 1.1.3.3 System Administrator: Site administrative users, who shall be able to:
-         * Manage users and their posts.
-
-
