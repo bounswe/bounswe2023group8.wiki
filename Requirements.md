@@ -142,7 +142,6 @@
       * 2.1.2 Application shall receive data from APIs.
       *  2.1.3 The web version of the application shall be compatible with commonly used web browsers, including Google Chrome, Mozilla Firefox, and Safari.
       * 2.1.4 The Android version of the application shall be compatible with Android 5.0 and higher.
-      * 2.1.5 The application shall be optimized for performance and usability on both web and mobile platforms.
 
    * <h4>2.2 Supported Languages </h4>
 
@@ -163,7 +162,7 @@
 
       * 2.5.1 Application should not contain sensitive content.
       * 2.5.2 The platform shall protect personal information and contact information, adherence to copyrights, and licensing considerations; according to GDPR/KVKK rules.
-      * 2.5.3 The application shall implement content moderation features, including user reporting and review of reported content, to ensure that all content is appropriate and aligns with the platform's community guidelines.
+      * 2.5.3 The application shall have a concrete "Community Guidelines" to bring Members and System Administrators on the same page in terms of appropriate content and behavior allowed on the platform.
 
    * <h4>2.6 Restricted Content </h4>
 
