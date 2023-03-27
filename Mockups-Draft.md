@@ -4,7 +4,7 @@
 
 
 ## DRAFTS
-## Home and Main
+### Home and Main
 <details>
 <summary>Home Page</summary>
 <img width="1174" alt="home" src="https://user-images.githubusercontent.com/70794329/226534797-40be89d4-9c1b-49b2-8535-2e80c8aa9087.png">
@@ -26,7 +26,7 @@
 </details>
 
 
-## Registration Flow
+### Registration Flow
 <details>
 <summary>Login</summary>
 <img width="1160" alt="login" src="https://user-images.githubusercontent.com/70794329/226535536-9f111aa4-b6b5-4f28-a816-114fbc57e7e5.png">
@@ -38,7 +38,7 @@
 </details>
 
 
-## Interest Area
+### Interest Area
 <details>
 <summary>Interest Area Page</summary>
 <img width="1080" alt="interest-area" src="https://user-images.githubusercontent.com/70794329/226535200-f9892d00-7609-4298-88d0-e54fc473d70c.png">
@@ -50,7 +50,7 @@
 </details> 
 
 
-# Post 
+### Post 
 <details>
 <summary>Post</summary>
 <img width="1080" alt="post" src="https://user-images.githubusercontent.com/70794329/226536512-e4a3345b-8960-475e-971f-d07eebd65e7a.png">
@@ -62,7 +62,7 @@
 </details>
 
 
-# Miscellaneous 
+### Miscellaneous 
 <details>
 <summary>Profile Page</summary>
 <img width="954" alt="profile" src="https://user-images.githubusercontent.com/70794329/226536746-e2eb31ce-2658-4dc3-9620-b44566bcb8f7.png">
@@ -79,7 +79,7 @@
 </details>
 
 
-# Popup Notifications
+### Popup Notifications
 <details>
 <summary>User Message Notification</summary>
 <img width="1080" alt="message" src="https://user-images.githubusercontent.com/70794329/226535609-28def74b-602c-438a-9711-7f00f4cbfd4a.png">
