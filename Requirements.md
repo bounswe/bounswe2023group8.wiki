@@ -19,14 +19,13 @@
          * b) logout.
          * c) reset their passwords.
 
-   * <h4>1.1.2 Account Management</h4>
+   * <h4>1.1.2 Account</h4>
 
-      * 1.1.2.1 Users shall verify their email addresses before they interact with the platform, viewing public content excluded.
-      * 1.1.2.2 Users shall be able to delete their accounts.
-      * 1.1.2.3 Users shall be able to update some of the account information.
+      * 1.1.2.1 Users shall be able to delete their accounts.
+      * 1.1.2.2 Users shall be able to update some of the account information.
          * a) Users shall be able to change passwords, and email addresses.
          * b) Users shall not be able to change their username and birthday.
-      * 1.1.2.4 Users shall be able to link their accounts to social media profiles.
+      * 1.1.2.3 Users shall be able to link their accounts to social media profiles.
 
    * <h4>1.1.3 User Types</h4>
 
