@@ -7,7 +7,7 @@
 
   - [Requirements Draft](https://github.com/bounswe/bounswe2023group8/wiki/Requirements-Draft) 
   - [Requirements](https://github.com/bounswe/bounswe2023group8/wiki/Requirements) 
-  - [Mockups](https://github.com/bounswe/bounswe2023group8/wiki/Mockups-Draft)
+  - [Mockups](https://github.com/bounswe/bounswe2023group8/wiki/Mockups)
 
 </details> 
 
