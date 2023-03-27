@@ -1,6 +1,6 @@
 # Web Aggregator Mockups 
 
-Figma File for our real mockups: hhttps://www.figma.com/file/4cbCQzzqZlZw2WI0fn5QZX/cmpe352-mock-up-team-library?node-id=811%3A2&t=VNj4HfBwgd4csfiU-1
+[Click here to display Mockups on Figma](https://www.figma.com/file/4cbCQzzqZlZw2WI0fn5QZX/cmpe352-mock-up-team-library?node-id=811%3A2&t=0otatdBubStogSeL-1)  
 
 
 ## DRAFTS
