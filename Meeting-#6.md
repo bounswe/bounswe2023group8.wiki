@@ -3,7 +3,7 @@
 ### Meeting Details
 **Date:** 28/03/23
 
-**Duration:** 20.00- 20.x
+**Duration:** 20.00- 20.42
 
 **Note Taker:** Miraç Öztürk
 
