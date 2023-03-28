@@ -12,11 +12,11 @@
 ### Attendees
 - [x] Bahadır Gezer
 - [x] Bahri Alabey
-- [] Begüm Yivli
+- [ ] Begüm Yivli
 - [x] Egemen Kaplan
-- [] Enes Yıldız
+- [ ] Enes Yıldız
 - [x] Hasan Baki Küçükçakıroğlu
-- [] İbrahim Furkan Özçelik
+- [ ] İbrahim Furkan Özçelik
 - [x] Meriç Keskin
 - [x] Miraç Öztürk
 - [x] Orkun Mahir Kılıç
