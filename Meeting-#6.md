@@ -1,4 +1,4 @@
-# Meeting #6
+# Meeting #
 
 ### Meeting Details
 **Date:** 28/03/23
