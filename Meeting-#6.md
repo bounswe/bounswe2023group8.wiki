@@ -1,27 +1,27 @@
 # Meeting #
 
 ### Meeting Details
-**Date:** 21/03/23
+**Date:** 28/03/23
 
-**Duration:** 22.00- 22.32
+**Duration:** 20.00- 20.x
 
-**Note Taker:** Enes Yıldız
+**Note Taker:** Miraç Öztürk
 
 ***
 
 ### Attendees
 - [ ] Bahadır Gezer
-- [x] Bahri Alabey
+- [] Bahri Alabey
 - [ ] Begüm Yivli
-- [x] Egemen Kaplan
-- [x] Enes Yıldız
-- [x] Hasan Baki Küçükçakıroğlu
+- [] Egemen Kaplan
+- [] Enes Yıldız
+- [] Hasan Baki Küçükçakıroğlu
 - [ ] İbrahim Furkan Özçelik
-- [x] Meriç Keskin
-- [x] Miraç Öztürk
-- [x] Orkun Mahir Kılıç
-- [x] Ömer Faruk Çelik
-- [x] Sude Konyalıoğlu
+- [] Meriç Keskin
+- [] Miraç Öztürk
+- [] Orkun Mahir Kılıç
+- [] Ömer Faruk Çelik
+- [] Sude Konyalıoğlu
 
 ***
 
@@ -41,7 +41,7 @@
 ### Action Items
 | Action        | Assignee      | Deadline      | Issue
 | ------------- | ------------- | ------------- | ------------- |
-| Writing Fifth Meeting Notes | Enes Yıldız | 21.03.2023 | [#35](https://github.com/bounswe/bounswe2023group8/issues/44)  |
+| Writing Fifth Meeting Notes | Miraç Öztürk | 28.03.2023 | [#35](https://github.com/bounswe/bounswe2023group8/issues/44)  |
 
 ***
 
