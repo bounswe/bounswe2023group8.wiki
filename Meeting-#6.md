@@ -10,18 +10,18 @@
 ***
 
 ### Attendees
-- [ ] Bahadır Gezer
-- [] Bahri Alabey
-- [ ] Begüm Yivli
-- [] Egemen Kaplan
+- [x] Bahadır Gezer
+- [x] Bahri Alabey
+- [] Begüm Yivli
+- [x] Egemen Kaplan
 - [] Enes Yıldız
-- [] Hasan Baki Küçükçakıroğlu
-- [ ] İbrahim Furkan Özçelik
-- [] Meriç Keskin
-- [] Miraç Öztürk
-- [] Orkun Mahir Kılıç
-- [] Ömer Faruk Çelik
-- [] Sude Konyalıoğlu
+- [x] Hasan Baki Küçükçakıroğlu
+- [] İbrahim Furkan Özçelik
+- [x] Meriç Keskin
+- [x] Miraç Öztürk
+- [x] Orkun Mahir Kılıç
+- [x] Ömer Faruk Çelik
+- [x] Sude Konyalıoğlu
 
 ***
 
