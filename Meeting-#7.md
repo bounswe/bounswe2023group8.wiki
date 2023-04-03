@@ -40,7 +40,7 @@
 | Action        | Assignee      | Deadline      | Issue
 | ------------- | ------------- | ------------- | ------------- |
 | Meeting 7 Notes | Egemen Kaplan  | 07.04.23  | [#49](https://github.com/bounswe/bounswe2023group8/issues/49)  |
-| Fix Requirements according to TA feedback | Egemen Kaplan | 07.04.23  | #  |
+| Fix Requirements according to TA feedback | Egemen Kaplan | 07.04.23  | [#50](https://github.com/bounswe/bounswe2023group8/issues/50) |
 | Fix Mockups according to TA feedback | First creator of each Mockup | 07.04.23  | #  |
 | Create the Use Case Diagrams | TBD | 07.04.23  | #  |
 | Create the Class Diagrams | TBD | 07.04.23  | #  |
