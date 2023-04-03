@@ -32,7 +32,7 @@
 ***
 
 ### Discussions
-1. 
+1. None
 
 ***
 
@@ -40,12 +40,13 @@
 | Action        | Assignee      | Deadline      | Issue
 | ------------- | ------------- | ------------- | ------------- |
 | Meeting 7 Notes | Egemen Kaplan  | 07.04.23  | #  |
-| Fix Requirements according to TA feedback | Egemen Kaplan  | 07.04.23  | #  |
-| Fix Mockups according to TA feedback | First creator of each Mockup  | 07.04.23  | #  |
+| Fix Requirements according to TA feedback | Egemen Kaplan | 07.04.23  | #  |
+| Fix Mockups according to TA feedback | First creator of each Mockup | 07.04.23  | #  |
 | Create the Use Case Diagrams |  | 07.04.23  | #  |
-| Create the Class Diagrams  | 07.04.23  | #  |
+| Create the Class Diagrams |  | 07.04.23  | #  |
+| Create Class Diagrams |  | 07.04.23  | #  |
 
 ***
 
 ### Resources
-1. 
+1. None
