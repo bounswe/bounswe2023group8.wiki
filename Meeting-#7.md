@@ -44,7 +44,7 @@
 | Fix Mockups according to TA feedback | First creator of each Mockup | 07.04.23  | #  |
 | Create the Use Case Diagrams | TBD | 07.04.23  | #  |
 | Create the Class Diagrams | TBD | 07.04.23  | #  |
-| Create Class Diagrams | TBD | 07.04.23  | #  |
+| Create the Sequence Diagrams | TBD | 07.04.23  | #  |
 
 ***
 
