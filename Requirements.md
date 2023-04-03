@@ -5,15 +5,26 @@
    * KVKK: Turkish Personal Data Protection Law
    * W3C: World Wide Web Consortium
 
+### Content Types
+   * **Post**: Main entities that users create when they want to save links. 
+   * **Interest Area(IA)**: Main container of posts on the platform. Users create IAs in order to categorize their posts and share them with other users on the platform should they desire.
+
+You can find more details about these under item "1.2.1 Content"
+
+### User Types
+   * **Guest**: Visitors without a verified account. They can only explore public IAs on the platform.
+   * **Registered User**: Verified users with different authorization levels. They will be referred to as "Users" throughout this document.
+   * **System Administrator**: Site administrative users which have access to account management dashboard. 
+
 
 ## 1. Functional Requirements
    <details open ><summary><h3>1.1 User Requirements</h3></summary>
 
    * <h4>1.1.1 Registration and Login </h4>
 
-      * 1.1.1.1 Users shall be able to register using: 
-         * a) an email and password.
-         * b) a social media account.
+      * 1.1.1.1 Guests : 
+         * a) shall be able to register using an email and password.
+         * b) should be able to register using a social media account.
       * 1.1.1.2 Users shall be able to:
          * a) login. 
          * b) logout.
@@ -26,33 +37,26 @@
          * a) Users shall be able to change passwords, and email addresses.
          * b) Users shall not be able to change their username and birthday.
       * 1.1.2.3 Users shall be able to link their accounts to social media profiles.
-
-   * <h4>1.1.3 User Types</h4>
-
-      Users shall be able to interact with the system as one of the followings:
-      * a) Guest: Visitors without a verified account.
-      * b) Member: Verified users with different authorization levels.
-      * c) System Administrator: Site administrative users which have access to account management dashboard. 
     
-   * <h4>1.1.4 User-to-User Interactions</h4>
+   * <h4>1.1.3 User-to-User Interactions</h4>
 
       Users shall be able to:
-      * 1.1.4.1 follow other users on the platform.
-      * 1.1.4.2 send direct message to other users.
-      * 1.1.4.3 vote on other users based on their merits.(Reputation system.)
+      * 1.1.3.1 follow other users on the platform.
+      * 1.1.3.2 send direct message to other users.
+      * 1.1.3.3 vote on other users based on their merits or misbehaviours(Reputation system.)
 
-   * <h4>1.1.5 User-to-Platform Interactions</h4>
+   * <h4>1.1.4 User-to-Platform Interactions</h4>
 
       Users shall be able to interact with the platform via:
 
-      * 1.1.5.1 Posts:
+      * 1.1.4.1 Posts:
          * a) Creating posts.
          * b) Commenting on posts.
          * c) Down/Upvoting a post.
          * d) Reporting inappropriate content.
          * e) Annotate posts.
 
-      * 1.1.5.2 Interest areas:
+      * 1.1.4.2 Interest areas:
          * a) Creating interest areas.
          * b) Following interest areas.
          * c) Join interest areas.
