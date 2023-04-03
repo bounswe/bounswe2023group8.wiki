@@ -1,4 +1,4 @@
-# Meeting 7 #
+# Meeting #
 
 ### Meeting Details
 **Date:** 03/04/23
