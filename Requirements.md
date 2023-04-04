@@ -43,8 +43,9 @@ You can find more details about these under item "1.2.1 Content"
    * <h4>1.1.3 User-to-User Interactions</h4>
 
       Users shall be able to:
-      * 1.1.3.1 Follow other users on the platform.
-      * 1.1.3.2 Vote on other users based on their merits. (See "1.2.3.2 Reputation system")
+      * 1.1.3.1 View other users profiles' and see their publicly viewable data such as their public posts(posts they created in public IAs), names of their public and invite-only IAs, users that they follow and tags that they are interested in.
+      * 1.1.3.2 Follow other users on the platform.
+      * 1.1.3.3 Vote on other users based on their merits. (See "1.2.3.2 Reputation system")
 
    * <h4>1.1.4 User-to-Platform Interactions</h4>
 
@@ -65,7 +66,7 @@ You can find more details about these under item "1.2.1 Content"
             * Users shall be able to request to join an invite-only interest area.
          * 1.1.4.2.4 Creating posts in interest areas. 
          * 1.1.4.2.5 Suggesting additional tags to IAs created by other users.
-         * 1.1.4.2.6 Bookmarking interest areas.
+         * 1.1.4.2.6 Following interest areas.
          * 1.1.4.2.7 Reporting inappropriate IAs to System Administrators.
          * 1.1.4.2.8 Managing roles of other users in their own interest areas. Every role in the role hierarchy below shall have the permissions of all the roles below itself:
             * Owner: Only the owner of the IA shall have this role. Only an owner shall be able to manage roles of other users within that IA.
