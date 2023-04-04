@@ -16,7 +16,7 @@
 - [ ] Ömer Faruk Çelik
 - [x] Bahri Alabey
 - [x] Enes Yıldız
-- [ ] İbrahim Furkan Özçelik
+- [x] İbrahim Furkan Özçelik
 - [x] Begüm Yivli
 - [x] Bahadır Gezer
 - [x] Hasan Baki Küçükçakıroğlu
