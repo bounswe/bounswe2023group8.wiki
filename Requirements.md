@@ -31,20 +31,19 @@ You can find more details about these under item "1.2.1 Content"
          * 1.1.1.2.3 Reset their passwords.
 
    * <h4>1.1.2 Account</h4>
-
-      * 1.1.2.1 Users shall be able to delete their accounts.
-      * 1.1.2.2 Users shall be able to update some of the account information.
-         * 1.1.2.2.1 Users shall be able to change passwords, and email addresses.
-         * 1.1.2.2.2 Users shall not be able to change their username and birthday.
-      * 1.1.2.3 Users should be able to link their accounts to social media profiles.
-      * 1.1.2.4 Users shall have control over their own privacy settings such that profiles, posts and IAs may have public, private and invite-only options.
+      * 1.1.2.1 Guests shall verify their account via SMS or email before they can be considered as users.
+      * 1.1.2.2 Users shall be able to delete their accounts.
+      * 1.1.2.3 Users shall be able to update some of the account information.
+         * 1.1.2.3.1 Users shall be able to change passwords, phone numbers and email addresses.
+         * 1.1.2.3.2 Users shall not be able to change their username and birthday.
+      * 1.1.2.4 Users should be able to link their accounts to social media profiles.
+      * 1.1.2.5 Users shall have control over their own privacy settings such that profiles, posts and IAs may have public, private and invite-only options.
     
    * <h4>1.1.3 User-to-User Interactions</h4>
 
       Users shall be able to:
       * 1.1.3.1 Follow other users on the platform.
-      * 1.1.3.2 Send direct message to other users.
-      * 1.1.3.3 Vote on/give points to other users based on their merits or misbehaviours. (See "1.2.3.2 Reputation system")
+      * 1.1.3.2 Vote on other users based on their merits. (See "1.2.3.2 Reputation system")
 
    * <h4>1.1.4 User-to-Platform Interactions</h4>
 
@@ -156,7 +155,7 @@ You can find more details about these under item "1.2.1 Content"
          
    * <h4>1.2.5 Account Management</h4>
 
-      * 1.2.5.1 When a user's account is deleted, all account information including the username, password, and email address shall be deleted from the database.
+      * 1.2.5.1 When a user's account is deleted, all account information including the username, password, phone number and email address shall be deleted from the database.
       * 1.2.5.2 All private IAs created by deleted account shall be deleted along with the posts created in them.
       * 1.2.5.3 Public posts, comments, invite-only IAs, and public IAs created by deleted account shall remain visible on the platform.
       * 1.2.5.4 The system shall not allow creating more than one account with the same email address. The attempt to do so shall prompt a warning.
