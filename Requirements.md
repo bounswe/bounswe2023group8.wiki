@@ -31,6 +31,7 @@ You can find more details about these under item "1.2.1 Content"
          * 1.1.1.2.3 Reset their passwords.
 
    * <h4>1.1.2 Account</h4>
+
       * 1.1.2.1 Guests shall verify their account via SMS or email before they can be considered as users.
       * 1.1.2.2 Users shall be able to delete their accounts.
       * 1.1.2.3 Users shall be able to update some of the account information.
