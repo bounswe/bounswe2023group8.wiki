@@ -36,7 +36,7 @@ You can find more details about these under item "1.2.1 Content"
       * 1.1.2.2 Users shall be able to update some of the account information.
          * 1.1.2.2.1 Users shall be able to change passwords, and email addresses.
          * 1.1.2.2.2 Users shall not be able to change their username and birthday.
-      * 1.1.2.3 Users shall be able to link their accounts to social media profiles.
+      * 1.1.2.3 Users should be able to link their accounts to social media profiles.
       * 1.1.2.4 Users shall have control over their own privacy settings such that profiles, posts and IAs may have public, private and invite-only options.
     
    * <h4>1.1.3 User-to-User Interactions</h4>
