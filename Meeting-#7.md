@@ -43,7 +43,7 @@
 | Fix Requirements according to TA feedback | Egemen Kaplan | 07.04.23  | [#50](https://github.com/bounswe/bounswe2023group8/issues/50) |
 | Fix Mockups according to TA feedback | First creator of each Mockup | 07.04.23  | [#51](https://github.com/bounswe/bounswe2023group8/issues/51) |
 | Create the Use Case Diagrams | Bahadır Gezer, Begüm Yivli, Hasan Baki Küçükçakıroğlu, İbrahim Furkan Özçelik, Meriç Keskin, Sude Konaylıoğlu | 07.04.23  | [#52](https://github.com/bounswe/bounswe2023group8/issues/52) |
-| Create the Class Diagrams | Bahri Alabey, Enes Yıldız, Miraç Öztürk, Orkun Mahir Kılıç, Ömer Faruk Çelik | 07.04.23  | #  |
+| Create the Class Diagrams | Bahri Alabey, Enes Yıldız, Miraç Öztürk, Orkun Mahir Kılıç, Ömer Faruk Çelik | 07.04.23  | [#53](https://github.com/bounswe/bounswe2023group8/issues/53)  |
 | Create the Sequence Diagrams | TBD | 07.04.23  | #  |
 
 ***
