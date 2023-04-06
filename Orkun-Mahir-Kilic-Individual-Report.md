@@ -1,6 +1,6 @@
 # Orkun Mahir Kılıç Individual Contribution Report
 
-## Member: Orkun Mahir Kilic, SWE2023, Group 8.
+## Member: Orkun Mahir Kilic, SWE2023, Group 8
 I am Orkun. I am contributing Group 8 during this semester, on the project "Web Aggregator".
 
 ## Responsibilites
