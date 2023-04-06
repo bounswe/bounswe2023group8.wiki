@@ -43,6 +43,12 @@
   - [Repository Research](/bounswe/bounswe2023group8/wiki/Research)
 </details>
 
+<details open>
+  <summary>👤 Individual Contribution Report</summary>
+
+  - [Orkun Mahir Kilic](/bounswe/bounswe2023group8/wiki/Orkun-Mahir-Kilic-Individual-Report)
+</details>
+
 
 <details open>
   <summary>👥 Team Members</summary>
