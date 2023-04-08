@@ -7,9 +7,8 @@
 
   - [Requirements Draft](https://github.com/bounswe/bounswe2023group8/wiki/Requirements-Draft) 
   - [Requirements](https://github.com/bounswe/bounswe2023group8/wiki/Requirements) 
-  - [Mockups](https://github.com/bounswe/bounswe2023group8/wiki/Mockups)
-  - [Use Case Diagram](https://www.figma.com/file/SlDeAXly2P1jDTQl2Ug7C7/Use-Cases?node-id=0-1&t=kjAPovJyzPLaBbAT-0)
-  - [Class Diagram](https://www.figma.com/file/hhLR65ua66AFVUpo3QdBb0/Class-Diagrams?t=kjAPovJyzPLaBbAT-0)
+
+
 
 </details> 
 
