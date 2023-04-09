@@ -53,11 +53,12 @@ You can find more details about these under item "1.2.1 Content"
 
       * 1.1.4.1 Posts: (See "1.2.1.1 Posts")
          * 1.1.4.1.1 Creating a post by providing a title, a main link that this post refers to, a description, tags defined by [Wikidata](https://www.wikidata.org/), original source of the provided link, publication date, geolocation of the subject in accordance with [W3C Recommendation standards](https://www.w3.org/TR/geolocation/), fact-checking status, and purpose of the post.
-         * 1.1.4.1.2 Commenting on a post.
-         * 1.1.4.1.3 Down/Upvoting a post.
-         * 1.1.4.1.4 Reporting inappropriate posts to IA moderators. (See "1.1.4.2.8" for more info in Moderators)
-         * 1.1.4.1.5 Annotating their own posts in order to give more detailed information about certain parts of these posts (See "1.2.1.4 Annotations")
-         * 1.1.4.1.6 Suggesting additional tags to posts created by other users.
+         * 1.1.4.1.2 Editing fields of a post.
+         * 1.1.4.1.3 Commenting on a post.
+         * 1.1.4.1.4 Down/Upvoting a post.
+         * 1.1.4.1.5 Reporting inappropriate posts to IA moderators. (See "1.1.4.2.8" for more info in Moderators)
+         * 1.1.4.1.6 Annotating their own posts in order to give more detailed information about certain parts of these posts (See "1.2.1.4 Annotations")
+         * 1.1.4.1.7 Suggesting additional tags to posts created by other users.
 
       * 1.1.4.2 Interest Areas: (See "1.2.1.2 Interest Areas")
          * 1.1.4.2.1 Creating an interest area by providing a title, tags defined by [Wikidata](https://www.wikidata.org/) to describe the focus of the IA, the IA's access levels (See item "1.2.1.2.5" about access levels), and the set of IAs that the new IA will consist of in case the new IA is a collection of other IAs.
