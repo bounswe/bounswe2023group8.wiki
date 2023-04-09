@@ -38,4 +38,13 @@
 14. Created Individual Contribution Report- [Issue #79](https://github.com/bounswe/bounswe2023group8/issues/79)
 15. Attended weekly meetings and additional meetings held when necessary
 16. Enhanced View Interest Area Web Page
+17. Researched on Figma and its tools to create mockups
+18. I fully attended all PS's.
 
+## Management related significant issues:
+1. Created Meetings Template- [Issue #16](https://github.com/bounswe/bounswe2023group8/issues/16)
+2. Created Mockup Drafts with Sude and Bahadır- [Issue #37](https://github.com/bounswe/bounswe2023group8/issues/37)
+3. Designed a use case diagram with a few teammates, all the work for creating this diagram is evenly shared between sub-group members and we discussed about what we will do. Also, I updated some parts later when I did a revision- [Issue #52](https://github.com/bounswe/bounswe2023group8/issues/52)
+
+## Additional information:
+I attended all classes and PS sections. Also, I think I contributed to group organization and meeting organization. Thanks :)
