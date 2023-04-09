@@ -52,7 +52,7 @@
 </details>
 
 <details open>
-  <summary>👤 Individual Contribution Report</summary>
+  <summary>👤 Individual Contribution Reports</summary>
 
 - [Bahri Alabey](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-Individual-Contribution-Report)
 - [Ömer Faruk Çelik](https://github.com/bounswe/bounswe2023group8/wiki/%C3%96mer-Faruk-%C3%87elik-Individual-Contribution-Report)
