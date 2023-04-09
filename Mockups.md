@@ -55,3 +55,52 @@
 <summary>Settings Page</summary>
 <img width="952" alt="Ekran Resmi 2023-04-09 23 52 02" src="https://user-images.githubusercontent.com/88006241/230796012-4a30cd20-e3f3-43e9-b823-84e12ebf4ace.png">
 </details>
+
+## MOBILE PAGES
+### Registration Flow
+<details>
+<summary>OAUTH</summary>
+<img width="653" alt="Ekran Resmi 2023-04-09 23 55 10" src="https://user-images.githubusercontent.com/88006241/230796122-a6ef15bf-1ec0-40b1-8205-05019150df4b.png">
+</details>
+
+### Home and Main
+<details>
+<summary>Timeline</summary>
+<img width="526" alt="Ekran Resmi 2023-04-09 23 55 52" src="https://user-images.githubusercontent.com/88006241/230796152-f333f7cf-96a4-4999-8758-2ec2c1eba3a6.png">
+</details>
+
+<details>
+<summary>Search</summary>
+<img width="526" alt="Ekran Resmi 2023-04-09 23 56 12" src="https://user-images.githubusercontent.com/88006241/230796160-0f1e4446-7c6b-41c2-b1ae-2e36c13f042a.png">
+</details>
+
+
+### Interest Area
+<details>
+<summary>Interest Area Page</summary>
+<img width="526" alt="Ekran Resmi 2023-04-09 23 58 01" src="https://user-images.githubusercontent.com/88006241/230796224-38c24781-1eb5-43a5-836e-931c28701b1f.png">
+</details>
+
+<details>
+<summary>Create and Edit Interest Area Page</summary>
+<img width="526" alt="Ekran Resmi 2023-04-09 23 58 21" src="https://user-images.githubusercontent.com/88006241/230796233-e492c4c7-bfc2-4a0b-8968-8a4a03a634bd.png">
+</details> 
+
+
+### Post 
+<details>
+<summary>Post</summary>
+<img width="526" alt="Ekran Resmi 2023-04-09 23 58 42" src="https://user-images.githubusercontent.com/88006241/230796248-37e404ea-20f7-4644-a3d1-cf766d785a55.png">
+</details>
+
+<details>
+<summary>Create and Edit Post</summary>
+<img width="526" alt="Ekran Resmi 2023-04-09 23 59 26" src="https://user-images.githubusercontent.com/88006241/230796276-6861164b-5791-4122-89f5-5c83d2009de8.png">
+</details>
+
+### Miscellaneous
+
+<details>
+<summary>Settings Page</summary>
+<img width="526" alt="Ekran Resmi 2023-04-10 00 00 16" src="https://user-images.githubusercontent.com/88006241/230796311-036a37ca-b9e6-4ca5-9c12-0779a907cb01.png">
+</details>
