@@ -3,89 +3,55 @@
 [Click here to display Mockups on Figma](https://www.figma.com/file/4cbCQzzqZlZw2WI0fn5QZX/cmpe352-mock-up-team-library?node-id=811%3A2&t=0otatdBubStogSeL-1)  
 
 
-## DRAFTS
-### Home and Main
-<details>
-<summary>Home Page</summary>
-<img width="1174" alt="home" src="https://user-images.githubusercontent.com/70794329/226534797-40be89d4-9c1b-49b2-8535-2e80c8aa9087.png">
-</details>
-
-<details>
-<summary>Explore Page - Member</summary>
-<img width="958" alt="home-member" src="https://user-images.githubusercontent.com/70794329/226534456-657d4b5a-4323-436c-baf1-5d9f0d299b27.png">
-</details>
-
-<details>
-<summary>Explore Page - Visitor</summary>
-<img width="961" alt="explore-visitor" src="https://user-images.githubusercontent.com/70794329/226534692-0afc36c3-71fa-4948-beff-1431b4eae197.png">
-</details>
-
-<details>
-<summary>Search Page - Visitor</summary>
-<img width="946" alt="search-visitor" src="https://user-images.githubusercontent.com/70794329/226536822-70fe9555-0c54-4795-acc4-65c59aacf556.png">
-</details>
-
-
+## WEB PAGES
 ### Registration Flow
 <details>
-<summary>Login</summary>
-<img width="1160" alt="login" src="https://user-images.githubusercontent.com/70794329/226535536-9f111aa4-b6b5-4f28-a816-114fbc57e7e5.png">
+<summary>OAUTH</summary>
+<img width="1100" alt="Ekran Resmi 2023-04-09 23 37 31" src="https://user-images.githubusercontent.com/88006241/230795299-4228fafa-8bd2-40e5-b786-37f5f919b5cc.png">
+</details>
+
+### Home and Main
+<details>
+<summary>Timeline</summary>
+<img width="952" alt="Ekran Resmi 2023-04-09 23 39 52" src="https://user-images.githubusercontent.com/88006241/230795450-02ef7187-2e7d-48a3-b1fb-5b6f7025f33e.png">
 </details>
 
 <details>
-<summary>Signup Page</summary>
-<img width="1182" alt="signup" src="https://user-images.githubusercontent.com/70794329/226539476-f11f5a15-200e-406d-a0fc-2cb31890a229.png">
+<summary>Search</summary>
+<img width="952" alt="Ekran Resmi 2023-04-09 23 40 47" src="https://user-images.githubusercontent.com/88006241/230795494-1ca97b0c-830a-4e90-b041-9f6f95172b04.png">
 </details>
 
 
 ### Interest Area
 <details>
 <summary>Interest Area Page</summary>
-<img width="1080" alt="interest-area" src="https://user-images.githubusercontent.com/70794329/226535200-f9892d00-7609-4298-88d0-e54fc473d70c.png">
+<img width="952" alt="Ekran Resmi 2023-04-09 23 47 17" src="https://user-images.githubusercontent.com/88006241/230795808-79a9400d-9790-43a3-aeea-28fa7b7d92d3.png">
 </details>
 
 <details>
-<summary>Create New Interest Area Page</summary>
-<img width="1080" alt="new-interest-area" src="https://user-images.githubusercontent.com/70794329/226535804-69d2581f-8571-45d7-81d5-a71145a78642.png">
+<summary>Create and Edit Interest Area Page</summary>
+<img width="952" alt="Ekran Resmi 2023-04-09 23 49 03" src="https://user-images.githubusercontent.com/88006241/230795875-d0830e54-f40a-4645-9c7d-69534dd68a0d.png">
 </details> 
 
 
 ### Post 
 <details>
 <summary>Post</summary>
-<img width="1080" alt="post" src="https://user-images.githubusercontent.com/70794329/226536512-e4a3345b-8960-475e-971f-d07eebd65e7a.png">
+<img width="952" alt="Ekran Resmi 2023-04-09 23 50 03" src="https://user-images.githubusercontent.com/88006241/230795925-50883c30-d26c-4f8e-b46b-6d5e3a0dd39b.png">
 </details>
 
 <details>
-<summary>Create New Post</summary>
-<img width="1080" alt="new-post" src="https://user-images.githubusercontent.com/70794329/226536146-b8cf8ea1-6a3f-44c1-b6ec-abfd5df75883.png">
+<summary>Create and Edit Post</summary>
+<img width="952" alt="Ekran Resmi 2023-04-09 23 51 13" src="https://user-images.githubusercontent.com/88006241/230795969-8a9e057f-6a89-4c47-bc5d-6d82aab94c1a.png">
 </details>
-
 
 ### Miscellaneous 
 <details>
-<summary>Profile Page</summary>
-<img width="954" alt="profile" src="https://user-images.githubusercontent.com/70794329/226536746-e2eb31ce-2658-4dc3-9620-b44566bcb8f7.png">
+<summary>Profile</summary>
+<img width="952" alt="Ekran Resmi 2023-04-09 23 42 53" src="https://user-images.githubusercontent.com/88006241/230795555-99469e9f-2eb0-471d-bfeb-65aadfdbebd7.png">
 </details>
 
 <details>
-<summary>Settings Page - Member</summary>
-<img width="1080" alt="settings" src="https://user-images.githubusercontent.com/70794329/226539463-8f736ca1-c8ba-468f-b1e1-2ac133c0171b.png">
-</details>
-
-<details>
-<summary>Settings Page - Visitor</summary>
-<img width="958" alt="settings-visitor" src="https://user-images.githubusercontent.com/70794329/226539445-862f8da6-065d-4894-a435-758a460948f2.png">
-</details>
-
-
-### Popup Notifications
-<details>
-<summary>User Message Notification</summary>
-<img width="1080" alt="message" src="https://user-images.githubusercontent.com/70794329/226535609-28def74b-602c-438a-9711-7f00f4cbfd4a.png">
-</details>
-
-<details>
-<summary>System Notification</summary>
-<img width="1080" alt="notification" src="https://user-images.githubusercontent.com/70794329/226536344-06f17882-a9ea-409b-a6ff-1e8d98c8f0d5.png">
+<summary>Settings Page</summary>
+<img width="952" alt="Ekran Resmi 2023-04-09 23 52 02" src="https://user-images.githubusercontent.com/88006241/230796012-4a30cd20-e3f3-43e9-b823-84e12ebf4ace.png">
 </details>
