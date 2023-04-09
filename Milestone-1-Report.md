@@ -217,11 +217,13 @@ You can see our use case diagram below.
 </details>
 
 <details><summary><h3>Software Design: Class Diagram</h3></summary>
-The class diagram showcases the system's structure by listing all relevant classes, their attributes, and methods, as well as illustrating the connections and interactions between them. This representation offers a more in-depth view of the system's functionalities compared to use-case and sequence diagrams. Our class diagram features three distinct relationship arrows: Generalization, Aggregation, and Composition.
+The class diagram highlights the system's architecture by enumerating all pertinent classes, their attributes, and methods, as well as illustrating the links and interactions among them. This representation provides a more comprehensive perspective on the system's functionalities in comparison to use-case and sequence diagrams. Our class diagram incorporates four distinct relationship types: Bidirectional Association, Unidirectional Association, Composition Association, and Association Class.
 
-Generalization arrows are used to represent the inheritance relationship, indicating that a child class inherits attributes and methods from a parent class while potentially adding its own unique functionality. Aggregation arrows demonstrate a connection between two classes that is less strong than direct association, allowing the child class to function independently from the parent element. Composition relationships depict links where the contained object only exists concurrently with the container class, signifying a stronger connection compared to aggregation. By employing these relationship arrows, the class diagram effectively captures the relationships and organization of classes within the system.
+Bidirectional Association arrows represent a two-way relationship between classes, indicating that both classes are aware of each other and can interact with one another. Unidirectional Association arrows, on the other hand, denote a one-way relationship, meaning one class is aware of and can interact with the other, while the other class is not aware of the first class. Composition Association arrows depict a strong connection where the contained object only exists concurrently with the container class. Lastly, the Association Class is a unique relationship that illustrates an association between two classes, while also being a class itself, possessing its own attributes and methods.
 
-TODO: add images or github link
+By utilizing these relationship types, the class diagram effectively captures the relationships and organization of classes within the system.
+
+<img width="1000" alt="Class Diagrams" src="https://user-images.githubusercontent.com/29154729/230791355-d2d0d366-47e4-4db5-87ee-4bd229f8ac1f.png">
 </details>
 
 
