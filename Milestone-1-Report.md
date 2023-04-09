@@ -208,8 +208,12 @@ You can find more details about these under item "1.2.1 Content"
 
 </details>
 
-<details><summary><h3>Software Design: Clas Diagram</h3></summary>
+<details><summary><h3>Software Design: Class Diagram</h3></summary>
+The class diagram showcases the system's structure by listing all relevant classes, their attributes, and methods, as well as illustrating the connections and interactions between them. This representation offers a more in-depth view of the system's functionalities compared to use-case and sequence diagrams. Our class diagram features three distinct relationship arrows: Generalization, Aggregation, and Composition.
 
+Generalization arrows are used to represent the inheritance relationship, indicating that a child class inherits attributes and methods from a parent class while potentially adding its own unique functionality. Aggregation arrows demonstrate a connection between two classes that is less strong than direct association, allowing the child class to function independently from the parent element. Composition relationships depict links where the contained object only exists concurrently with the container class, signifying a stronger connection compared to aggregation. By employing these relationship arrows, the class diagram effectively captures the relationships and organization of classes within the system.
+
+TODO: add images or github link
 </details>
 
 
