@@ -5,7 +5,7 @@
 <details open>
   <summary>🗄️ Project</summary>
 
-  - [**Milestone 1 Report❗** ](https://github.com/bounswe/bounswe2023group8/wiki/Requirements) 
+  - [**Milestone 1 Report❗** ](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report) 
   - [Requirements Draft](https://github.com/bounswe/bounswe2023group8/wiki/Requirements-Draft) 
   - [Requirements](https://github.com/bounswe/bounswe2023group8/wiki/Requirements) 
 
