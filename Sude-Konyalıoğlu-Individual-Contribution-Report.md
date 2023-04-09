@@ -7,7 +7,7 @@ I am Sude. I am contributing Group 8 during this semester, on the project "Web A
 I had personal assignments such as [research](https://github.com/bounswe/bounswe2023group8/wiki/Research#styled-components) and my [personal wiki page](https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyal%C4%B1o%C4%9Flu-About). As a group, since the beginnig we divided tasks into parts to ensure everyone contributes. So, no one had a main responsibility but the tasks I made biggest contribution are mock-up pages and use case diagrams. I determined pages we need to do mock-ups for and with 2 of my team mates, Begüm and Bahadır, drew mock-up drafts. Asigned everyone in mock up team to create pages and created the first 2 pages on Figma for everyone to be able to follow the same design in their mock up pages. I also worked on use case diagrams with my 5 team mates in an in-person meeting. 6 of us all worked collaboratively on use case diagrams.     
 
 ## Main Contributions
-- [Creating Mockups for Mobile and Web](../issues/37): Created my part of the web and mobile mock ups and made the assignment of the remaining pages.
+- [Creating Mockups for Mobile and Web](../issues/37): Created my part of the web and mobile mock ups, which are Opening Page, Home Page, Explore Page, Search Page-Member, Search Page-Visitor and made the assignment of the remaining pages.
 - [Sequence Diagram](../issues/56): Created sequence diagrams with other teammates on an in-person meeting.
 - [Use Case Diagram](../issues/52): Created use case diagrams with other teammates on an in-person meeting.
 - [Milestone Report - Evaluation of the Deliverables - Software design documents in UML: Use Case](../issues/77): Added an evaluation text for Use Cases of the project.
