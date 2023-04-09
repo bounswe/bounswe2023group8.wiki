@@ -4,21 +4,21 @@
 
 ## Responsibilities
 * Regular responsibilities that are assigned to me: 
-1. Attending weekly meetings and additional meetings held when necessary
+  1. Attending weekly meetings and additional meetings held when necessary
 * Other responsibilities:
-1. Creating About Me Page
-2. Researching about one favourite GitHub repository and documenting about it
-3. Creating Meetings Template
-4. Taking Second Meeting Notes
-5. Creating Mockup Drafts with Sude and Bahadır
-6. Creating Web Settings Page for visitor and member on Figma
-7. Creating Mobile Settings Page for visitor and member on Figma
-8. Designing a use case diagram with a few teammates
-9. Designing sequence diagram with a few teammates
-10. Preparing requirements drafts with other teammates
-11. Adding Web and Mobile Mockups to Wiki Page
-12. Editing Wiki Home Page according to new pages
-13. Creating Individual Contribution Report
+  1. Creating About Me Page
+  2. Researching about one favourite GitHub repository and documenting about it
+  3. Creating Meetings Template
+  4. Taking Second Meeting Notes
+  5. Creating Mockup Drafts with Sude and Bahadır
+  6. Creating Web Settings Page for visitor and member on Figma
+  7. Creating Mobile Settings Page for visitor and member on Figma
+  8. Designing a use case diagram with a few teammates
+  9. Designing sequence diagram with a few teammates
+  10. Preparing requirements drafts with other teammates
+  11. Adding Web and Mobile Mockups to Wiki Page
+  12. Editing Wiki Home Page according to new pages
+  13. Creating Individual Contribution Report
 
 ## Main Contributions:
 
