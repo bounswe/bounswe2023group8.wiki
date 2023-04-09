@@ -5,8 +5,7 @@ I am Miraç.
 I am contributing Group 8 during this semester, on the project "Web Aggregator".
 
 ## Responsibilites
-In all our previous work, we splitted task equally without a main responsible. 
-However, personally, I am trying to keep track my issues and assignments, and trying to deliver those on time. 
+In our past projects, we followed a fair approach of dividing tasks equally among the team members without assigning a specific leader or primary responsible person. However, in my personal capacity, I have taken the initiative to stay accountable for my own tasks and responsibilities by keeping track of my progress and ensuring timely delivery of my assignments.
 Until now, besides my personal assignments like [Research](https://github.com/bounswe/bounswe2023group8/wiki/Research) and [Personal Wiki](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About#mira%C3%A7-%C3%B6zt%C3%BCrk).
 
 ## Main Contributions
@@ -19,7 +18,6 @@ Until now, besides my personal assignments like [Research](https://github.com/bo
 
 
 ## Management Related Significant Issues
-I haven't contributed much to the management, as we are not proposing a leader or responsible for anything. Overall, I tried to join weekly and dedicated online meetings and accepted, rejected, or proposed new ideas.
-I comleted the tasks assigned to me on time.
+Although there was no designated leader or specific responsibilities assigned, I still made an effort to participate in regular online meetings and actively share, evaluate and suggest new ideas. While I may not have played a significant role in the management aspect, I ensured that I fulfilled all the tasks given to me within the agreed timeline.
 
 
