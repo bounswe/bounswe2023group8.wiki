@@ -11,7 +11,7 @@
   - [Mockups](https://github.com/bounswe/bounswe2023group8/wiki/Mockups) 
   - [Use Case Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Use-Case-Diagrams)
   - [Class Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Class-Diagrams)
-  - [Sequence Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Sequence-Diagrams)
+  - [Sequence Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Sequence-Diagram)
 
 
 
