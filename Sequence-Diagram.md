@@ -1,6 +1,6 @@
 We adopted a meticulous approach to the creation of sequence diagrams, ensuring that they were meticulously designed to capture every relevant detail. We also collaboratively shared and assigned tasks among ourselves to ensure that the workload was evenly distributed. In order to facilitate better communication between team members, we made it a point to have regular in-person meetings in addition to virtual discussions. Additionally, we ensured that there was a strong correlation between the class diagrams and the sequence diagrams, taking into account how changes to one diagram could affect the other. Overall, our focus was on creating a comprehensive and cohesive set of diagrams that would accurately represent our system's functionalities and interactions.
 
-Figma Link For Sequence Diagram: (https://www.figma.com/file/W9AyOlGrUhcS1MW4OR9U0n/Sequence-Diagrams?node-id=0-1&t=MTcPK5QkK6FpALd5-0)
+[Click here to see the sequence diagrams on Figma](https://www.figma.com/file/W9AyOlGrUhcS1MW4OR9U0n/Sequence-Diagrams?node-id=0-1&t=MTcPK5QkK6FpALd5-0)
 
 ![Screenshot (28)](https://user-images.githubusercontent.com/123721259/230771402-61620341-5376-4b98-bffc-b679c17fbcc0.png)
 ![Screenshot (29)](https://user-images.githubusercontent.com/123721259/230771409-5efc6ce0-93b9-4648-bec4-33cded81720a.png)
