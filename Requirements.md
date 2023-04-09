@@ -62,14 +62,15 @@ You can find more details about these under item "1.2.1 Content"
 
       * 1.1.4.2 Interest Areas: (See "1.2.1.2 Interest Areas")
          * 1.1.4.2.1 Creating an interest area by providing a title, tags defined by [Wikidata](https://www.wikidata.org/) to describe the focus of the IA, the IA's access levels (See item "1.2.1.2.5" about access levels), and the set of IAs that the new IA will consist of in case the new IA is a collection of other IAs.
-         * 1.1.4.2.2 Following interest areas.
-         * 1.1.4.2.3 Joining invite-only interest areas. (See item "1.2.1.2.5" about access levels)
+         * 1.1.4.2.2 Editing fields of interest area.
+         * 1.1.4.2.3 Following interest areas.
+         * 1.1.4.2.4 Joining invite-only interest areas. (See item "1.2.1.2.5" about access levels)
             * Users shall be able to request to join an invite-only interest area.
-         * 1.1.4.2.4 Creating posts in interest areas. 
-         * 1.1.4.2.5 Suggesting additional tags to IAs created by other users.
-         * 1.1.4.2.6 Following interest areas.
-         * 1.1.4.2.7 Reporting inappropriate IAs to System Administrators.
-         * 1.1.4.2.8 Managing roles of other users in their own interest areas. Every role in the role hierarchy below shall have the permissions of all the roles below itself:
+         * 1.1.4.2.5 Creating posts in interest areas. 
+         * 1.1.4.2.6 Suggesting additional tags to IAs created by other users.
+         * 1.1.4.2.7 Following interest areas.
+         * 1.1.4.2.8 Reporting inappropriate IAs to System Administrators.
+         * 1.1.4.2.9 Managing roles of other users in their own interest areas. Every role in the role hierarchy below shall have the permissions of all the roles below itself:
             * Owner: Only the owner of the IA shall have this role. Only an owner shall be able to manage roles of other users within that IA.
             * Moderator: Moderators shall moderate the content and the behavior of the users within an IA. They shall have access to the moderator dashboard which grants certain abilities within that particular IA, explained more in detail under item "1.2.4.1"
             * Creator: Creators in an IA shall be able to create new posts within that IA.
