@@ -208,14 +208,6 @@ You can find more details about these under item "1.2.1 Content"
 
 <details><summary><h2>Mock-ups</h2></summary>
 
-Mock-ups of the project are the static representation of the product. They show users and stakeholders how it will look and how it will be used. There are design patterns for every essential page such as logos, icons, fonts, colors and other components that will be used generically throughout the product.
-
-In our project, we used Figma to design the visual impression of the application. There are three main pages in the file that separates assets of the whole product, web designs and mobile designs.
-
-In the Assets page, there are components that are used and may be used again over the whole product. Those components are generic, meaning they may be used by copying to pages and changes on the main component affects all copies, but changes on instances stay discrete. 
-
-In the Web and Mobile pages, we grouped the scenes as OAuth as authorization, Timeline, Search, Profile, Post, Interest Area and Settings. For both web and mobile there are different page designs for member and visitor users. Furthermore, the pop-up views are designed as scenes too, if needed.
-
 You can see our mock-ups below.
 
 ***
@@ -354,11 +346,9 @@ You can see our mock-ups below.
 
 <details><summary><h2>Software Design: Use Case Diagram</h2></summary>
 
-The use-case diagram provides a visual representation of the ways in which different types of users interact with our system to complete specific tasks. The diagram highlights four user categories: registered users, guests, moderators and admins, and shows the different paths each group can take to perform particular actions. To illustrate the organization of our system's functionalities, we use three arrows. The "include" arrow connects the base use case to the common portion use case, indicating that the behavior of the included use case is part of the base use case. The "extend" arrow, as the name implies, extends the base use case and adds more features to the system which are actions that are not always used. Lastly, solid arrow connects users with base use cases they can perform. Overall, our use-case diagram serves as a valuable resource for any user to understand the actions required to utilize our application's services.
+You can see our use case diagram below.
 
 ***
-
-You can see our use case diagram below.
 
 <img width="3933" alt="Use Cases" src="https://user-images.githubusercontent.com/110811440/230789028-4996b000-f469-45b6-858e-9067c992d223.png">
 
@@ -367,12 +357,6 @@ You can see our use case diagram below.
 </details>
 
 <details><summary><h2>Software Design: Class Diagram</h2></summary>
-
-The class diagram highlights the system's architecture by enumerating all pertinent classes, their attributes, and methods, as well as illustrating the links and interactions among them. This representation provides a more comprehensive perspective on the system's functionalities in comparison to use-case and sequence diagrams. Our class diagram incorporates four distinct relationship types: Bidirectional Association, Unidirectional Association, Composition Association, and Association Class.
-
-Bidirectional Association arrows represent a two-way relationship between classes, indicating that both classes are aware of each other and can interact with one another. Unidirectional Association arrows, on the other hand, denote a one-way relationship, meaning one class is aware of and can interact with the other, while the other class is not aware of the first class. Composition Association arrows depict a strong connection where the contained object only exists concurrently with the container class. Lastly, the Association Class is a unique relationship that illustrates an association between two classes, while also being a class itself, possessing its own attributes and methods.
-
-By utilizing these relationship types, the class diagram effectively captures the relationships and organization of classes within the system.
 
 You can see our class diagrams below.
 
@@ -385,8 +369,6 @@ You can see our class diagrams below.
 </details>
 
 <details><summary><h2>Sequence Diagram</h2></summary>
-
-We adopted a meticulous approach to the creation of sequence diagrams, ensuring that they were meticulously designed to capture every relevant detail. We also collaboratively shared and assigned tasks among ourselves to ensure that the workload was evenly distributed. In order to facilitate better communication between team members, we made it a point to have regular in-person meetings in addition to virtual discussions. Additionally, we ensured that there was a strong correlation between the class diagrams and the sequence diagrams, taking into account how changes to one diagram could affect the other. Overall, our focus was on creating a comprehensive and cohesive set of diagrams that would accurately represent our system's functionalities and interactions.
 
 You can see our sequence diagrams below.
 
@@ -590,7 +572,14 @@ We used Zoom for our online meeting platform. As a group it is not very easy to 
 
 </details>
 
+<details open><summary><h4>4.5 WhatsApp</h4></summary>
+
+
+
+</details>
+
 <details open><summary><h4>4.6 Google Docs</h4></summary></details>
+
 
 
 </details>
