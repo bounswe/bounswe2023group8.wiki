@@ -615,11 +615,7 @@ While working on this report, we simultaneously developed the project plan and R
 
 <details open><summary><h4>3.8 RAM (responsibility assignment matrix)</h4></summary>
 
-The responsibility assignment matrix displays how tasks are allocated among individuals, indicating their respective roles as either a leader, contributor, or reviewer. <br>
-lead: Heavy contributor. Helping others as the work is being done.There can be more than one Leads<br>
-contributor: Normal contributor. Makes physical changes to the item at hand<br>
-reviewer: Only reviews the work, makes suggestions.<br>
-Individual Work: Participated in tasks that require separate individual work<br>
+The Responsibility Assignment Matrix is a table where all team members add their responsibilities with specific contribution levels. After determining the tasks and creating the table, it was shared with all group members. All members evaluated their tasks by discussing them among themselves, and as a result of this evaluation, everyone's work was revealed. Thanks to this table, all group members had the opportunity to assess the responsibilities they would take on for future tasks by seeing how they contributed to different parts of the project.
 
 </details>
 
