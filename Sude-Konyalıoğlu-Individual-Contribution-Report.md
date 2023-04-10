@@ -19,3 +19,6 @@ I had personal assignments such as [research](https://github.com/bounswe/bounswe
 
 ## Management Related Significant Issues
 While we were working on  creating mock up pages, I listed needed pages and assigned our members to creating pages in a fair manner and gave feedback to their work until we finalized our mock ups. I also joined all of our meetings, online and in-person. Since we don't have a leader in our group, like our other members, I also helped moderating our meetings and arranging work assignments. I also helped finding an environment that we can work on collaboratively while doing use-case diagrams.
+
+## Additional information:
+I attended all of our classes and team meetings and helped our team to work without any conflicts. Thanks :)
