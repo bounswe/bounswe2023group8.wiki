@@ -495,7 +495,16 @@ The Project section contains Requirements, Milestone 1 report, Use Case Diagrams
 
 Furthermore, the Individual Contribution Reports section features a dedicated report page for each group member. Here, every member documents their accomplishments, maintaining transparency and accountability within the team.
 </details>
-<details open><summary><h4>3.2 Software Requirement Specification</h4></summary></details>
+<details open><summary><h4>3.2 Software Requirement Specification</h4></summary>
+
+Eliciting the Software Requirements Specifications(SRS) is the first step to any good project planning that revolves around the product itself. Thus, our SRS had to specify all the necessary and desirable(but optional) features of our product and define the key terms used within itself in order to describe the product better. 
+
+We had a meeting with our customers as soon as possible after it was certain that we would be creating this product for them. During this meeting, we tried to ask our customers as many questions as possible in order to understand what they truly expect from this product. After this meeting with the customers, we gathered as a team and prepared the first draft of our SRS. We divided them under 3 main categories: User Requirements, Functional System Requirements and Non-Functional System Requirements. User requirements define all the possible actions a user shall or shall be able to take while using our product while Functional System Requirements define actions that the product’s systems shall or shall be able to take. Non-Functional System Requirements define the criterias the system should fulfill during its activities.
+
+After our first draft, we had another meeting with our customers to clear out any confusions about the requirements and get a clearer picture of the entire product. We refined our SRS after this meeting and sent them to our customer -as a file this time-  for one final review and applied the necessary changes after this review.
+
+In the end, we refined our SRS to the point where it might need changes only when we decide to put a new feature in it or take an existing feature out of it. Naturally, a software program is an evolving entity and it will continuously change both before and after its publication. SRS shall always keep track of all these changes and we will continue to apply them during the lifetime of our product.
+</details>
 <details open><summary><h4>3.3 Mockups</h4></summary>
 Mock-ups of the project are the static representation of the product. They show users and stakeholders how it will look and how it will be used. There are design patterns for every essential page such as logos, icons, fonts, colors and other components that will be used generically throughout the product.
 
