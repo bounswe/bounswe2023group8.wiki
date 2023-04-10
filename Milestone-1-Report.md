@@ -540,7 +540,7 @@ Our team recognized that although sequence diagrams could not cover all conceiva
 In addition to our careful approach to creating sequence diagrams, we recognized the importance of effective communication among team members. To facilitate better communication, we made it a point to have regular in person meetings in addition to virtual discussions. By doing so, we were able to discuss any questions or concerns that arose, ensuring that everyone was on the same page and that the project was progressing smoothly. Overall, our team’s approach to the creation of sequence diagrams was thorough and collaborative, leading to the development of a comprehensive set of diagrams that accurately represented our system’s functionalities and interactions.
 </details>
 
-<details open><summary><h4>3.7 Project Plan</h4></summary></details>
+<details open><summary><h4>3.7 Project Plan</h4></summary>
 
 While working on this report, we simultaneously developed the project plan and RAM sections. We began by compiling a list of all the tasks that had been completed by the group, and then proceeded to create an excel sheet for RAM. Each member filled in their column based on their previous responsibilities. To create the project plan, we used also excel. We expanded upon the RAM by adding more detailed information about each task’s author and its timeline (start and end dates). In the end it included all completed tasks until the end of milestone deadline. The final version of the project plan is available in the wiki.
 </details>
