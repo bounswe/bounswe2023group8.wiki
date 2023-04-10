@@ -407,6 +407,28 @@ You can see our sequence diagrams below.
 </details>
 
 <details><summary><h2>Milestone Report</h2></summary>
+<h3 align="center">CMPE352 - Introduction to Software Engineering<h3> 
+<h4 align="center">Group 8 - Web Info Aggregator<h4>
+
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahad%C4%B1r-Gezer-About">Bahadır Gezer</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
+[Begüm Yivli](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-About)<br>
+[Sude Konyalıoğlu](https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyal%C4%B1o%C4%9Flu-About)<br>
+[Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-About)<br>
+[Enes Yıldız](https://github.com/bounswe/bounswe2023group8/wiki/Enes-Y%C4%B1ld%C4%B1z-About)<br>
+[Furkan Özçelik](https://github.com/bounswe/bounswe2023group8/wiki/Ibrahim-Furkan-Ozcelik-About) (Communicator)<br>
+[Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About)<br>
+[Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-About)<br>
+[Miraç Öztürk](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About)<br>
+[Ömer Faruk Çelik](https://github.com/bounswe/bounswe2023group8/wiki/%C3%96mer-Faruk-%C3%87elik-About)<br>
+[Orkun Kılıç](https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-K%C4%B1l%C4%B1%C3%A7-About)<br>
 
 <details><summary><h3>Executive Summary</h3></summary>
 
@@ -444,7 +466,22 @@ In summary, the Web Info Aggregator project is a groundbreaking initiative that 
 </details>
 
 <details><summary><h3>List and Status of Deliverables</h3></summary>
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-658ef430-7fff-8f58-df0b-bbbcc8821bc8"><div dir="ltr" style="margin-left:0pt;" align="left">
 
+Deliverable | Status
+-- | --
+Project Repository | Delivered / Complete
+Software Requirement Specification | Delivered / Complete
+Mockups | Delivered / Complete
+Software design documents in UML: Use Case | Delivered / Complete
+Software design documents in UML: Class | Delivered / Complete
+Software design documents in UML: Sequence | Delivered / Complete
+Project plan | Delivered / Complete
+RAM (responsibility assignment matrix) | Delivered / Complete
+Communication plan | Delivered / Complete
+Milestone Report | Delivered / Complete
+
+</div></b>
 </details>
 
 <details><summary><h3>Evaluation of Deliverables</h3></summary>
@@ -482,4 +519,4 @@ In summary, the Web Info Aggregator project is a groundbreaking initiative that 
 <details><summary><h3>Individual Contribution Reports</h3></summary>
 
 </details>
-</details>
+
