@@ -19,6 +19,8 @@
   11. Adding Web and Mobile Mockups to Wiki Page
   12. Editing Wiki Home Page according to new pages
   13. Creating Individual Contribution Report
+  14. Filling RAM with my contributions
+  15. Filling Project Plan with my contributions
 
 ## Main Contributions:
 
@@ -39,7 +41,9 @@
 15. Attended weekly meetings and additional meetings held when necessary
 16. Enhanced View Interest Area Web Page
 17. Researched on Figma and its tools to create mockups
-18. I fully attended all PS's.
+18. Filled RAM with my contributions
+19. Filled Project Plan with my contributions
+20. I fully attended all PS's
 
 ## Management related significant issues:
 1. Created Meetings Template- [Issue #16](https://github.com/bounswe/bounswe2023group8/issues/16)
