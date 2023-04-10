@@ -433,8 +433,7 @@ You can see our communication plan below.
 ***
 
 | Subject  | Participators | Channel | Time |
-| -------------
- | ------------- |------------- |------------- |
+| ------------- | ------------- |------------- |------------- |
 | Discussing about weekly tasks under related channel  | All | Slack | Anytime |
 | For questions and feedbacks from TA/Lecturer  | All | Discord | Anytime |
 | Weekly Meeting  | All | Zoom | 19:00 - 23:00 Tuesday |
