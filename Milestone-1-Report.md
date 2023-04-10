@@ -214,65 +214,67 @@ In the Web and Mobile pages, we grouped the scenes as OAuth as authorization, Ti
 
 <details><summary><h3>Web </h3></summary>
 
+
+
 ### Opening Page
-![Opening Page](https://user-images.githubusercontent.com/61244299/230884115-751bc678-bc04-4c23-a4eb-22b0e9f30539.png)
+![Opening Page](https://user-images.githubusercontent.com/61244299/230888231-1a36a747-f5a8-4375-a028-9b99a9785b36.png)
 
 ### Opening Page - Log In
-![Opening Page - Log In](https://user-images.githubusercontent.com/61244299/230884063-744b0880-603d-4e09-8b73-5950fd6d8492.png)
+![Opening Page - Log In](https://user-images.githubusercontent.com/61244299/230888227-599979fc-2322-4267-914e-50cabc49db52.png)
 
 ### Opening Page - Sign Up
-![Opening Page - Sign Up](https://user-images.githubusercontent.com/61244299/230884085-95eaa06b-0f58-434c-bb35-7b670a7495d6.png)
+![Opening Page - Sign Up](https://user-images.githubusercontent.com/61244299/230889402-97eafc17-f16d-471b-bb04-8500b7860683.png)
 
 ### Home Page
-![Home Page](https://user-images.githubusercontent.com/61244299/230884014-39a43501-f4dd-4856-9465-b7c5ccb1055d.png)
+![Home Page](https://user-images.githubusercontent.com/61244299/230888223-2daa09e1-3e30-4291-8d41-3aa3de5d2d8d.png)
 
 ### Explore Page
-![Explore Page](https://user-images.githubusercontent.com/61244299/230884004-d230bcd2-507f-4b6e-8923-f7789f0b3597.png)
+![Explore Page](https://user-images.githubusercontent.com/61244299/230888221-8e74f0d7-2781-4ade-9753-3022cbe6c8b1.png)
 
 ### Profile Page 
-![Profile Page ](https://user-images.githubusercontent.com/61244299/230884263-b81f0644-2434-467a-b1c6-d552722f4a54.png)
+![Profile Page ](https://user-images.githubusercontent.com/61244299/230888239-8e101468-e5ef-498c-ba72-839aeaccf879.png)
 
-###Profile Page - Followers
-![Profile Page - Followers](https://user-images.githubusercontent.com/61244299/230884223-8f2590ac-d8b5-466e-b680-93a8cba92098.png)
+### Profile Page - Followers
+![Profile Page - Followers](https://user-images.githubusercontent.com/61244299/230888236-83002099-b91a-45e4-8061-b1369ae401a5.png)
 
 ### Profile Page - Following
-![Profile Page - Following](https://user-images.githubusercontent.com/61244299/230884248-db439ddd-419b-4ed6-9279-8c35748cd0fa.png)
+![Profile Page - Following](https://user-images.githubusercontent.com/61244299/230888238-8e075d18-acb8-4a55-ba4a-b7896b58b6f9.png)
 
 ### Post - Member
-![Post - Member](https://user-images.githubusercontent.com/61244299/230884187-6d621c3c-453d-467a-9276-08718012ec76.png)
+![Post - Member](https://user-images.githubusercontent.com/61244299/230888232-25ff8219-1a00-4619-8304-e40a6d195741.png)
 
 ### Post - Visitor
-![Post - Visitor](https://user-images.githubusercontent.com/61244299/230884211-523d93af-7dac-4130-af6c-54fea101554a.png)
+![Post - Visitor](https://user-images.githubusercontent.com/61244299/230888233-aeeefbdd-47b5-4c45-8995-be8a0f312217.png)
 
 ### Create Post
-![Create Post](https://user-images.githubusercontent.com/61244299/230883926-e8d07d49-55ba-44e9-9729-50db8c0f5fc5.png)
+![Create Post ](https://user-images.githubusercontent.com/61244299/230888215-73db0ba6-78f6-4aa9-a636-3bba07b9f87d.png)
 
 ### Edit Post 
-![Edit Post ](https://user-images.githubusercontent.com/61244299/230883990-4d422094-3365-4aa8-b125-15e307c9e18b.png)
+![Edit Post ](https://user-images.githubusercontent.com/61244299/230888846-9be0ebad-98ec-48af-aa84-290339db56a9.png)
 
 ### Interest Area - Member
-![Interest Area - Member](https://user-images.githubusercontent.com/61244299/230884029-0e64f019-7687-4d2c-80e7-ba9a4c61f100.png)
+![Interest Area - Member](https://user-images.githubusercontent.com/61244299/230888225-71653850-8c6b-43f9-bf0b-1b62b18a1d42.png)
 
 ### Interest Area - Visitor
-![Interest Area - Visitor](https://user-images.githubusercontent.com/61244299/230884040-e9fff7b4-c0f3-4719-8385-6e7455a49e3f.png)
+![Interest Area - Visitor](https://user-images.githubusercontent.com/61244299/230888226-408cbecd-9bc4-4a3f-a67a-66860d7251aa.png)
 
 ### Create Interest Area
-![Create Interest Area ](https://user-images.githubusercontent.com/61244299/230883432-245dd6e2-604d-43b8-a890-6b05adbbd6e4.png)
+![Create Interest Area ](https://user-images.githubusercontent.com/61244299/230888211-37d7ba2a-a3fa-414b-a0b8-b59f14edb126.png)
 
 ### Edit Interest Area
-![Edit Interest Area ](https://user-images.githubusercontent.com/61244299/230883948-42ad2ad8-c296-4588-8f7b-783137176517.png)
+![Edit Interest Area ](https://user-images.githubusercontent.com/61244299/230888217-bb3f15ab-99ac-4e6e-9a11-39f4e4cd5dfd.png)
 
 ### Search Page - Member
-![Search Page - Member](https://user-images.githubusercontent.com/61244299/230884283-5c2ed510-3f9b-49d9-9d9b-159239a2e647.png)
+![Search Page - Member](https://user-images.githubusercontent.com/61244299/230888241-c4c351ae-bfd9-40db-9493-564861adb900.png)
 
 ### Search Page - Visitor
-![Search Page - Visitor](https://user-images.githubusercontent.com/61244299/230884305-16b3f891-0052-4aa6-a4c2-898f84eca3bb.png)
+![Search Page - Visitor](https://user-images.githubusercontent.com/61244299/230888242-f229abe4-29ff-40b4-a682-ea066d1f1e18.png)
 
 ### Settings Page - Member
-![Settings Page - Member ](https://user-images.githubusercontent.com/61244299/230884324-2dedf5ff-a5f6-4ab1-9c70-ad9483a5f45a.png)
+![Settings Page - Member ](https://user-images.githubusercontent.com/61244299/230888243-0d4f7173-a77b-4b56-bcd7-c891f77388a4.png)
 
 ### Settings Page - Visitor
-![Settings Page - Visitor ](https://user-images.githubusercontent.com/61244299/230884340-a84c005b-24c0-475a-a06b-34dacd66c9ed.png)
+![Settings Page - Visitor ](https://user-images.githubusercontent.com/61244299/230888245-9a9b4fec-3198-4c3a-bc7c-ffc9bfd03ce4.png)
 
 
 
