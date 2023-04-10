@@ -79,12 +79,14 @@ You can check the repo [here](https://github.com/flutter/flutter)
 src="https://raw.githubusercontent.com/cankocagil/Cognitive-Computational-Modelling-for-Spatio-Temporal-fMRI-in-Ventral-Temporal-Cortex/main/images/explanatory/glass_brain_white.png" width="400" height="150">
 
 ### About
-It is a visual decoding of widespread ventral temporal cortical regions in humans. In order to interpret the visual stimuli viewed by a human subject, functional magnetic resonance imaging (fMRI) approaches are used to explore the functional architecture of the object vision pathway in the human brain.
+This repository contains code and data related to Cognitive-Computational Modelling for Spatio-Temporal fMRI in Ventral Temporal Cortex. The repository provides a detailed overview of the project, including the data, code, and documentation. The project aims to model the neural activity in the ventral temporal cortex using a combination of computational and cognitive models.
 
 ### Comments on the repo
-* I chose this repository because it shows a relatively alternative use of github.
-* This is a small repository.
-* I like the documentation, it is explanatory and also gives information on the research process.
+* Comprehensive documentation: The repository provides detailed documentation, including explanations of the data, code, and methods used in the project. This makes it easy for others to understand the project and replicate the results.
+* Open-source code: The repository provides open-source code that allows others to replicate the results or build on the work. The code is well-documented and easy to follow, which is useful for researchers who want to extend the work.
+* Novel research: The project presents an interesting and novel approach to understanding the neural activity in the ventral temporal cortex. The use of computational and cognitive models provides a unique perspective on the neural activity and can contribute to our understanding of the brain.
+* Limited data: The repository provides a limited amount of data, which may not be sufficient for others to replicate the results. A larger dataset would be useful for researchers who want to extend the work.
+* Limited use cases: The code and models presented in the repository are specific to the project and may not be easily adaptable to other use cases. This limits the potential for others to build on the work.
 
 You can check the repo [here](https://github.com/cankocagil/Cognitive-Computational-Modelling-for-Spatio-Temporal-fMRI-in-Ventral-Temporal-Cortex).
 
