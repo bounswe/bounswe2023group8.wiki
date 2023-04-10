@@ -60,47 +60,51 @@
 ### Registration Flow
 <details>
 <summary>OAUTH</summary>
-<img width="653" alt="Ekran Resmi 2023-04-09 23 55 10" src="https://user-images.githubusercontent.com/88006241/230796122-a6ef15bf-1ec0-40b1-8205-05019150df4b.png">
+<img width="750" alt="Ekran Resmi 2023-04-10 13 04 10" src="https://user-images.githubusercontent.com/88006241/230880797-ecc96590-878c-4c9d-8894-6bd283d95245.png">
 </details>
 
 ### Home and Main
 <details>
 <summary>Timeline</summary>
-<img width="526" alt="Ekran Resmi 2023-04-09 23 55 52" src="https://user-images.githubusercontent.com/88006241/230796152-f333f7cf-96a4-4999-8758-2ec2c1eba3a6.png">
+<img width="581" alt="Ekran Resmi 2023-04-10 13 03 41" src="https://user-images.githubusercontent.com/88006241/230880716-6a7a48a6-8b30-4bb0-b8b4-84613b4c8288.png">
 </details>
 
 <details>
 <summary>Search</summary>
-<img width="526" alt="Ekran Resmi 2023-04-09 23 56 12" src="https://user-images.githubusercontent.com/88006241/230796160-0f1e4446-7c6b-41c2-b1ae-2e36c13f042a.png">
+<img width="581" alt="Ekran Resmi 2023-04-10 13 03 03" src="https://user-images.githubusercontent.com/88006241/230880617-8c6ccb91-4d58-4860-b599-97ccbec076d5.png">
 </details>
 
 
 ### Interest Area
 <details>
 <summary>Interest Area Page</summary>
-<img width="526" alt="Ekran Resmi 2023-04-09 23 58 01" src="https://user-images.githubusercontent.com/88006241/230796224-38c24781-1eb5-43a5-836e-931c28701b1f.png">
+<img width="581" alt="Ekran Resmi 2023-04-10 13 01 53" src="https://user-images.githubusercontent.com/88006241/230880433-f986edd9-f81a-4697-a38b-c32030172545.png">
 </details>
 
 <details>
 <summary>Create and Edit Interest Area Page</summary>
-<img width="526" alt="Ekran Resmi 2023-04-09 23 58 21" src="https://user-images.githubusercontent.com/88006241/230796233-e492c4c7-bfc2-4a0b-8968-8a4a03a634bd.png">
+<img width="581" alt="Ekran Resmi 2023-04-10 13 02 12" src="https://user-images.githubusercontent.com/88006241/230880485-fc6037a7-35ff-4f35-a4e0-a7bd878e0e04.png">
 </details> 
 
 
 ### Post 
 <details>
 <summary>Post</summary>
-<img width="526" alt="Ekran Resmi 2023-04-09 23 58 42" src="https://user-images.githubusercontent.com/88006241/230796248-37e404ea-20f7-4644-a3d1-cf766d785a55.png">
+<img width="584" alt="Ekran Resmi 2023-04-10 13 01 00" src="https://user-images.githubusercontent.com/88006241/230880286-095544ee-66c3-4705-817f-ead61d0c9768.png">
 </details>
 
 <details>
 <summary>Create and Edit Post</summary>
-<img width="526" alt="Ekran Resmi 2023-04-09 23 59 26" src="https://user-images.githubusercontent.com/88006241/230796276-6861164b-5791-4122-89f5-5c83d2009de8.png">
+<img width="584" alt="Ekran Resmi 2023-04-10 13 01 19" src="https://user-images.githubusercontent.com/88006241/230880356-cae37487-42d9-4001-b24e-88f00f428cf0.png">
 </details>
 
 ### Miscellaneous
+<details>
+<summary>Profile Page</summary>
+<img width="877" alt="Ekran Resmi 2023-04-10 12 59 50" src="https://user-images.githubusercontent.com/88006241/230880105-c53ffb19-222b-4433-a61c-7edf151e52d5.png">
+</details>
 
 <details>
 <summary>Settings Page</summary>
-<img width="526" alt="Ekran Resmi 2023-04-10 00 00 16" src="https://user-images.githubusercontent.com/88006241/230796311-036a37ca-b9e6-4ca5-9c12-0779a907cb01.png">
+<img width="581" alt="Ekran Resmi 2023-04-10 13 00 40" src="https://user-images.githubusercontent.com/88006241/230880223-bb131145-ff36-4b9d-b9ef-765e9b7d6129.png">
 </details>
