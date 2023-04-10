@@ -433,28 +433,28 @@ Milestone Report
 3. Evaluation of Deliverables	
    * 1. Project Repository	
    * 2. Software Requirement Specification	
-3.3  Mockups	
-3.4 Software design documents in UML: Use Case	
-3.5 Software design documents in UML: Class Diagram	
-3.6 Software design documents in UML: Sequence	
-3.7 Project plan	
-3.8 RAM (responsibility assignment matrix)	
-3.9 Communication plan	
-3.10 Milestone Report	
+   * 3. Mockups	
+   * 4. Software design documents in UML: Use Case	
+   * 5. Software design documents in UML: Class Diagram	
+   * 6. Software design documents in UML: Sequence	
+   * 7. Project plan	
+   * 8. RAM (responsibility assignment matrix)	
+   * 9. Communication plan	
+   * 10. Milestone Report	
 4. Evaluation of Tools and Processes	
-4.1 GitHub	
-4.2 Figma	
-4.3 Slack	
-4.4 Zoom	
-4.5 Whatsapp	
-4.6 Google Docs	
+   * 1. GitHub	
+   * 2. Figma	
+   * 3. Slack	
+   * 4. Zoom	
+   * 5. Whatsapp	
+   * 6. Google Docs	
 5. Individual Contribution Reports	
 
 </details>
 
-<details><summary><h3>1. Executive Summary</h3></summary>
+<details open><summary><h3>1. Executive Summary</h3></summary>
 
-<summary><h4>1.1 Introduction</h4></summary>
+<details open><summary><h4>1.1 Introduction</h4></summary>
 
 The Web Info Aggregator project is an innovative solution designed to streamline the process of gathering and utilizing information from various online resources. As the internet continues to expand, valuable data is often scattered across multiple websites and presented in disparate forms. This project aims to tackle this challenge by providing a comprehensive, user-friendly platform that enables seamless collaboration among users in their quest for relevant information.
 
@@ -463,8 +463,8 @@ The primary objective of Web Info Aggregator is to empower users to contribute m
 To facilitate this collaborative process, Web Info Aggregator incorporates a range of features designed to enhance user experience and streamline information discovery. From advanced search capabilities to intuitive data grouping and processing tools, the platform is meticulously crafted to cater to the diverse needs of its users.
 
 In summary, the Web Info Aggregator project is a groundbreaking initiative that seeks to revolutionize the way users interact with and process online information. By fostering collaboration and harnessing the power of collective intelligence, this platform is poised to become an indispensable tool for individuals and organizations alike, as they strive to navigate the complex and ever-expanding digital landscape.
-
-<summary><h4>1.2 Status</h4></summary>
+</details>
+<details open><summary><h4>1.2 Status</h4></summary>
 
 From the inception of the project, we established a GitHub repository for continuous enhancement and communication throughout its development. Each team member created and updated the wiki page weekly. We then developed a homepage to consolidate all project-related information and links.
 
@@ -473,10 +473,10 @@ Our team agreed upon a communication strategy, appointed a spokesperson(Furkan),
 To verify these requirements, we prepared questions for our client and scheduled a meeting. We developed mockup scenarios to better illustrate our project and demonstrate its potential in specific situations. We also developed Class, Use-Case, and Sequence Diagrams to facilitate future improvements and outline our project's trajectory.
 
 We initiated our diagram creation process with a Use-Case diagram based on the requirements, followed by the Class and Sequence diagrams. During this process, we held numerous meetings to review and plan tasks. We also created a Responsibility Assignment Matrix (RAM) and a project plan as part of our Milestone-1 report. Each team member filled out the RAM table according to their completed work and documented their individual contributions for the Milestone-1 report.
-
+</details>
 </details>
 
-<details><summary><h3>2. List and Status of Deliverables</h3></summary>
+<details open><summary><h3>2. List and Status of Deliverables</h3></summary>
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-658ef430-7fff-8f58-df0b-bbbcc8821bc8"><div dir="ltr" style="margin-left:0pt;" align="left">
 
@@ -497,9 +497,9 @@ Milestone Report | Delivered / Complete
 
 </details>
 
-<details><summary><h3>3. Evaluation of Deliverables</h3></summary>
+<details open><summary><h3>3. Evaluation of Deliverables</h3></summary>
 
-<summary><h4>3.1 Project Repository</h4></summary>
+<details open><summary><h4>3.1 Project Repository</h4></summary>
 
 As we collaborate on the Web Info Aggregator project, our team of 12 uses the bounswe2023group8 GitHub repository as our primary workspace. This repository greets users with a README.md file, which includes an introduction, a list of team members, and a summary of our action plan. Additionally, the repository contains directories for issue templates and deliverables.
 
@@ -512,28 +512,33 @@ In our bounswe2023group8 GitHub repository, we also maintain a wiki page that se
 The Project section contains Requirements, Milestone 1 report, Use Case Diagrams, Sequence Diagrams, and Class Diagrams. The Templates section includes templates for recurring wiki pages, ensuring a consistent structure throughout the group's documentation. In the Researches section, we compile research on open-source repositories to gain a solid understanding of best practices for managing a repo. The Team Members section contains About Me pages of every group member. It allows visitors to know us briefly. 
 
 Furthermore, the Individual Contribution Reports section features a dedicated report page for each group member. Here, every member documents their accomplishments, maintaining transparency and accountability within the team.
-
-<summary><h4>3.2 Software Requirement Specification</h4></summary>
-<summary><h4>3.3 Mockups</h4></summary>
+</details>
+<details open><summary><h4>3.2 Software Requirement Specification</h4></summary></details>
+<details open><summary><h4>3.3 Mockups</h4></summary>
 Mock-ups of the project are the static representation of the product. They show users and stakeholders how it will look and how it will be used. There are design patterns for every essential page such as logos, icons, fonts, colors and other components that will be used generically throughout the product.
 
 In our project, we used Figma to design the visual impression of the application. There are three main pages in the file that separates assets of the whole product, web designs and mobile designs.
 
 In the Assets page, there are components that are used and may be used again over the whole product. Those components are generic, meaning they may be used by copying to pages and changes on the main component affects all copies, but changes on instances stay discrete. 
 
-In the Web and Mobile pages, we grouped the scenes as OAuth as authorization, Timeline, Search, Profile, Post, Interest Area and Settings. For both web and mobile there are different page designs for member and visitor users. Furthermore, the pop-up views are designed as scenes too, if needed.
+In the Web and Mobile pages, we grouped the scenes as OAuth as authorization, Timeline, Search, Profile, Post, Interest Area and Settings. For both web and mobile there are different page designs for member and visitor users. Furthermore, the pop-up views are designed as scenes too, if needed. 
+</details>
 
-<summary><h4>3.4 Software design documents in UML: Use Case</h4></summary>
+<details open><summary><h4>3.4 Software design documents in UML: Use Case</h4></summary>
 
 The use-case diagram provides a visual representation of the ways in which different types of users interact with our system to complete specific tasks. The diagram highlights four user categories: registered users, guests, moderators and admins, and shows the different paths each group can take to perform particular actions. To illustrate the organization of our system's functionalities, we use three arrows. The "includes" arrow connects the base use case to the common portion use case, indicating that the behavior of the included use case is part of the base use case. The "extends" arrow, as the name implies, extends the base use case and adds more features to the system which are actions that are not always used. Lastly, solid arrow connects users with base use cases they can perform. Overall, our use-case diagram serves as a valuable resource for any user to understand the actions required to utilize our application's services.
 
-<summary><h4>3.5 Software design documents in UML: Class Diagram</h4></summary>
+</details>
+
+<details open><summary><h4>3.5 Software design documents in UML: Class Diagram</h4></summary>
 
 The class diagram highlights the system's architecture by enumerating all pertinent classes, their attributes, and methods, as well as illustrating the links and interactions among them. This representation provides a more comprehensive perspective on the system's functionalities in comparison to use-case and sequence diagrams. Our class diagram incorporates four distinct relationship types: Bidirectional Association, Unidirectional Association, Composition Association, and Association Class.
 Bidirectional Association arrows represent a two-way relationship between classes, indicating that both classes are aware of each other and can interact with one another. Unidirectional Association arrows, on the other hand, denote a one-way relationship, meaning one class is aware of and can interact with the other, while the other class is not aware of the first class. Composition Association arrows depict a strong connection where the contained object only exists concurrently with the container class. Lastly, the Association Class is a unique relationship that illustrates an association between two classes, while also being a class itself, possessing its own attributes and methods.
 By utilizing these relationship types, the class diagram effectively captures the relationships and organization of classes within the system.
 
-<summary><h4>3.6 Software design documents in UML: Sequence</h4></summary>
+</details>
+
+<details open><summary><h4>3.6 Software design documents in UML: Sequence</h4></summary>
 
 Our team approached the creation of sequence diagrams with a great deal of care and attention to detail. We recognized the importance of creating diagrams that would capture every relevant aspect of the system, and to achieve this, we ensured that our approach was meticulous. We worked collaboratively, sharing tasks and responsibilities among team members to ensure that the workload was evenly distributed. Our aim was to create a cohesive and comprehensive set of diagrams that would accurately represent the functionalities and interactions of our system.
 
@@ -542,11 +547,11 @@ To accomplish this, we used sequence diagrams to explain how objects interact fo
 Our team recognized that although sequence diagrams could not cover all conceivable use cases, the 7 groups and 24 in total sequence diagrams we created covered the most important ones. To maintain consistency, we designed these sequence diagrams in line with the class diagram and the use case diagram.
 
 In addition to our careful approach to creating sequence diagrams, we recognized the importance of effective communication among team members. To facilitate better communication, we made it a point to have regular in person meetings in addition to virtual discussions. By doing so, we were able to discuss any questions or concerns that arose, ensuring that everyone was on the same page and that the project was progressing smoothly. Overall, our team’s approach to the creation of sequence diagrams was thorough and collaborative, leading to the development of a comprehensive set of diagrams that accurately represented our system’s functionalities and interactions.
+</details>
 
-
-<summary><h4>3.7 Project Plan</h4></summary>
-<summary><h4>3.8 RAM (responsibility assignment matrix)</h4></summary>
-<summary><h4>3.9 Communication plan</h4></summary>
+<details open><summary><h4>3.7 Project Plan</h4></summary></details>
+<details open><summary><h4>3.8 RAM (responsibility assignment matrix)</h4></summary></details>
+<details open><summary><h4>3.9 Communication plan</h4></summary>
 
 Our team utilized different communication channels throughout the project.
 We used Discord since there is a discord channel for this class. Initially our group Communicator (Ibrahim Furkan Ozcelik) contacted our TA Alper Ahmetoglu through email or discord but after a while our communication sometimes happened through group8 on discord since other than scheduling meetings we had questions and need for feedback.
@@ -558,36 +563,39 @@ We also used Whatsapp to communicate but we used it only to handle questions/nee
 You can see table provided in [link](https://github.com/bounswe/bounswe2023group8/wiki/Communication-Plan).
 
 <img width="614" alt="Screenshot 2023-04-10 at 16 32 39" src="https://user-images.githubusercontent.com/73395803/230910979-3d29a6b5-c03f-491b-afaa-772eb28c1283.png">
-
-<summary><h4>3.10 Milestone Report</h4></summary>
+</details>
+<details open><summary><h4>3.10 Milestone Report</h4></summary></details>
 
 
 </details>
 
-<details><summary><h3>4. Evaluation of Tools and Processes</h3></summary>
-
-<summary><h4>4.1 GitHub</h4></summary>
+<details open><summary><h3>4. Evaluation of Tools and Processes</h3></summary>
+<details open><summary><h4>4.1 GitHub</h4></summary>
 
 We use GitHub for version control and collaboration. It serves as a collection displaying all the work done, including information about our team,our research and most importantly what we are working on. Also all project progress and deliverables are located in our repository. For documentation we mostly used the Wiki page which we collected and organized every minor of our project improvements. Other than that we often used Issues to organize our work by sharing tasks, see if any task has not been assigned to anyone or see if we are struggling on a specific task. We mostly discussed group meetings or sometimes individual meetings but sometimes we also used Issues since it also provides commenting, contributing to another person’s issue. Up until now Github is extremely useful for documentation and issue tracking.
-
-<summary><h4>4.2 Figma</h4></summary>
+</details>
+<details open><summary><h4>4.2 Figma</h4></summary>
 
 We used Figma for our designs. First we used it for Mockups, after that we really liked Figma’s features and decided to use it for diagrams as well. Initially it was hard to get used to the grouping, framing features of Figma but after we got used to it, it made us faster. Figma allows users to edit designs simultaneously which accelerates the process of creating mockups and diagrams.
-
-<summary><h4>4.3 Slack</h4></summary>
+</details>
+<details open><summary><h4>4.3 Slack</h4></summary>
 
 We used Slack as our main communication tool. We created channels to keep our project related chats organized and used polling feature until we reached our limitation for free tier. Slack is more organized in comparison to a chat application such as Whatsapp.
 
-<summary><h4>4.4 Zoom</h4></summary>
+</details>
+
+<details open><summary><h4>4.4 Zoom</h4></summary>
 
 We used Zoom for our online meeting platform. As a group it is not very easy to gather around for a face to face meeting. Thus, each week and every time we needed a meeting, we created a Zoom meeting to talk about issues, task sharing and project related updates. We implement Zoom to Slack in order to ease opening meetings and inviting people.
 
-<summary><h4>4.6 Google Docs</h4></summary>
+</details>
+
+<details open><summary><h4>4.6 Google Docs</h4></summary></details>
 
 
 </details>
 
-<details><summary><h3>5. Individual Contribution Reports</h3></summary>
+<details open><summary><h3>5. Individual Contribution Reports</h3></summary>
 
 [Bahri Alabey](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-Individual-Contribution-Report)<br>
 [Ömer Faruk Çelik](https://github.com/bounswe/bounswe2023group8/wiki/%C3%96mer-Faruk-%C3%87elik-Individual-Contribution-Report)<br>
@@ -602,7 +610,8 @@ We used Zoom for our online meeting platform. As a group it is not very easy to 
 [Enes Yıldız](https://github.com/bounswe/bounswe2023group8/wiki/Enes-Y%C4%B1ld%C4%B1z-Individual-Contribution-Report)<br>
 [Begüm Yivli](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-Individual-Contribution-Report)<br>
 
-
+</details>
+</details>
 
 
 
