@@ -11,6 +11,7 @@ I had personal assignments such as [research](https://github.com/bounswe/bounswe
 - [Sequence Diagram](../issues/56): Created sequence diagrams with other teammates on an in-person meeting.
 - [Use Case Diagram](../issues/52): Created use case diagrams with other teammates on an in-person meeting.
 - [Milestone Report - Evaluation of the Deliverables - Software design documents in UML: Use Case](../issues/77): Added an evaluation text for Use Cases of the project.
+- [RAM and Project Plan](../issues/107): Filled RAM and Project Plan with my contributions.
 - [Meeting 8 Notes](../issues/55): Took notes about our 8th meeting.
 - [Creating a template for the about me page](../issues/20): Created a template for our "about me" pages.
 
