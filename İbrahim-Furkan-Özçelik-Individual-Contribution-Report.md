@@ -22,7 +22,8 @@ Initially i had personal assignments of creating a [Personal Wiki](https://githu
 - [Milestone Report - Evaluation of Tools and Processes](https://github.com/bounswe/bounswe2023group8/issues/71) & 
   [Milestone Report - Communication plan](https://github.com/bounswe/bounswe2023group8/issues/82)
 - [Add Communication Plan to Wiki](https://github.com/bounswe/bounswe2023group8/issues/97)
-
+- [Add RAM and Project Plan to Sidebar](https://github.com/bounswe/bounswe2023group8/issues/111)<br>
+[Milestone Report - Project Plan](https://github.com/bounswe/bounswe2023group8/issues/110)<br>[Creating Gantt Chart For Project Plan](https://github.com/bounswe/bounswe2023group8/issues/103)<br>[Filling individual parts of RAM and Project Plan - Furkan](https://github.com/bounswe/bounswe2023group8/issues/102)<br>[Milestone Report - RAM (Responsibility Assignment Matrix)](https://github.com/bounswe/bounswe2023group8/issues/80)
 
 ## Management Related Significant Issues
-As communicator i tried to find the best time to arrange meetings with TA since we never could find a time interval where each member of group could attend a meeting.
+As communicator i tried to find the best time to arrange meetings with TA since we never could find a time interval where each member of group could attend a meeting. I also took a role in distribution of roles in project milestone and involved in issues whenever needed
