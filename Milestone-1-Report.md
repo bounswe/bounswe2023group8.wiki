@@ -392,7 +392,7 @@ You can see our sequence diagrams below.
 </details>
 
 <details><summary><h3>Project Plan</h3></summary>
-
+For Project Plan we have created a Gantt Chart by using LibreProject.
 You can see our project plan below.
 
 ***
@@ -407,6 +407,12 @@ You can see our project plan below.
 
 
 <details><summary><h3>RAM (Responsibility Assignment Matrix)</h3></summary>
+
+The responsibility assignment matrix displays how tasks are allocated among individuals, indicating their respective roles as either a leader, contributor, or reviewer. <br>
+lead: Heavy contributor. Helping others as the work is being done.There can be more than one Leads<br>
+contributor: Normal contributor. Makes physical changes to the item at hand<br>
+reviewer: Only reviews the work, makes suggestions.<br>
+Individual Work: Participated in tasks that require separate individual work<br>
 
 You can see our RAM below.
 
