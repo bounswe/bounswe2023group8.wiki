@@ -13,6 +13,7 @@
   - [Class Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Class-Diagrams)
   - [Sequence Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Sequence-Diagram)
   - [Communication Plan](https://github.com/bounswe/bounswe2023group8/wiki/Communication-Plan)
+  - [RAM](https://github.com/bounswe/bounswe2023group8/wiki/RAM-(Responsiblity-Assignment-Matrix))
 
 
 
