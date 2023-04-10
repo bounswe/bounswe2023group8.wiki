@@ -621,15 +621,15 @@ Github is our main tool to see our progression. We used issues to let people see
 We had weekly meetings on Zoom every Tuesday between 19-23. We decided starting hour of meeting weekly. Other than that we had unscheduled meetings whenever we thought we needed an extra meeting for weekly tasks, sometimes as a team, sometimes as a group that works on a specific part of the project.
 We also used Whatsapp to communicate but we used it only to handle questions/needs that needed immediate response.
 
-You can see table provided in [link](https://github.com/bounswe/bounswe2023group8/wiki/Communication-Plan).
-
-<img width="614" alt="Screenshot 2023-04-10 at 16 32 39" src="https://user-images.githubusercontent.com/73395803/230910979-3d29a6b5-c03f-491b-afaa-772eb28c1283.png">
-
 </details>
 
 <details open><summary><h4>3.10 Milestone Report</h4></summary></details>
 
+The Milestone report can be considered as the end product of a collective major effort. By the time we reached the Milestone report, the Software Requirements Analysis, Use Case diagram, Sequence Diagram, and Class diagram had already been prepared by the group. The only thing that needed to be done was to combine these pieces and complete the remaining parts.
 
+First, everything that had been prepared beforehand was made seamless. Then, other components like RAM, Project Plan, and Communication Plan were completed by dividing the work among the group members. After everyone had individually completed their required tasks, the pieces began to be assembled.
+
+Thanks to the joint effort of all group members, the pieces fit together perfectly, and this report emerged. As with every product in the world, the final days leading up to the creation of this product were indeed intense; the desire to achieve a refined result was one of the main reasons for this pressure.
 
 </details>
 
