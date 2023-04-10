@@ -537,45 +537,33 @@ You can see table provided in [link](https://github.com/bounswe/bounswe2023group
 
 </details>
 
+<details><summary><h3>4. Evaluation of Tools and Processes</h3></summary>
 
-   
-</details>
+<summary><h4>4.1 GitHub</h4></summary>
 
+We use GitHub for version control and collaboration. It serves as a collection displaying all the work done, including information about our team,our research and most importantly what we are working on. Also all project progress and deliverables are located in our repository. For documentation we mostly used the Wiki page which we collected and organized every minor of our project improvements. Other than that we often used Issues to organize our work by sharing tasks, see if any task has not been assigned to anyone or see if we are struggling on a specific task. We mostly discussed group meetings or sometimes individual meetings but sometimes we also used Issues since it also provides commenting, contributing to another person’s issue. Up until now Github is extremely useful for documentation and issue tracking.
 
+<summary><h4>4.2 Figma</h4></summary>
 
-<details><summary><h3>Evaluation of Deliverables</h3></summary>
+We used Figma for our designs. First we used it for Mockups, after that we really liked Figma’s features and decided to use it for diagrams as well. Initially it was hard to get used to the grouping, framing features of Figma but after we got used to it, it made us faster. Figma allows users to edit designs simultaneously which accelerates the process of creating mockups and diagrams.
 
-</details>
+<summary><h4>4.3 Slack</h4></summary>
 
-<details><summary><h3>Evaluation of Tools and Processes</h3></summary>
+We used Slack as our main communication tool. We created channels to keep our project related chats organized and used polling feature until we reached our limitation for free tier. Slack is more organized in comparison to a chat application such as Whatsapp.
 
-<details><summary><h4>GitHub</h4></summary>
+<summary><h4>4.4 Zoom</h4></summary>
 
-      
+We used Zoom for our online meeting platform. As a group it is not very easy to gather around for a face to face meeting. Thus, each week and every time we needed a meeting, we created a Zoom meeting to talk about issues, task sharing and project related updates. We implement Zoom to Slack in order to ease opening meetings and inviting people.
 
-</details>
+<summary><h4>4.6 Google Docs</h4></summary>
 
-<details><summary><h4>Figma</h4></summary>
-
-      
-
-</details>
-
-<details><summary><h4>Slack</h4></summary>
-
-      
 
 </details>
 
-<details><summary><h4>Google Docs</h4></summary>
+<details><summary><h3>5. Individual Contribution Reports</h3></summary>
 
-      
 
-</details>
 
-</details>
 
-<details><summary><h3>Individual Contribution Reports</h3></summary>
 
-</details>
 
