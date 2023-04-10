@@ -55,3 +55,5 @@ We created that part simultaneously with the team, so I involved almost each of 
 
 
 ## Management Related Significant Issues
+
+In most cases, we did not generate issues for administrative matters, instead discussing them across various communication channels based on their urgency. The majority of decisions were made during weekly meetings and through Slack conversations. Matters requiring immediate attention were addressed in WhatsApp discussions. I feel that I made an effort to provide my input whenever possible and occasionally reminded team members of certain tasks.
