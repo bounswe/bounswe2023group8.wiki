@@ -1,7 +1,7 @@
 
 ##  Deliverables
 
-<details><summary><h3>Software Requirement Specification</h2></summary>
+<details><summary><h3>Software Requirement Specification</h3></summary>
 
 You can see our requirement specifications below.
 
@@ -209,7 +209,7 @@ You can find more details about these under item "1.2.1 Content"
 
 </details>
 
-<details><summary><h3>Mock-ups</h2></summary>
+<details><summary><h3>Mock-ups</h3></summary>
 
 You can see our mock-ups below.
 
@@ -347,7 +347,7 @@ You can see our mock-ups below.
 
 </details>
 
-<details><summary><h3>Software Design: Use Case Diagram</h2></summary>
+<details><summary><h3>Software Design: Use Case Diagram</h3></summary>
 
 You can see our use case diagram below.
 
@@ -359,7 +359,7 @@ You can see our use case diagram below.
 
 </details>
 
-<details><summary><h2>Software Design: Class Diagram</h2></summary>
+<details><summary><h3>Software Design: Class Diagram</h3></summary>
 
 You can see our class diagrams below.
 
@@ -371,7 +371,7 @@ You can see our class diagrams below.
 
 </details>
 
-<details><summary><h3>Software Design: Sequence Diagram</h2></summary>
+<details><summary><h3>Software Design: Sequence Diagram</h3></summary>
 
 You can see our sequence diagrams below.
 
@@ -391,7 +391,7 @@ You can see our sequence diagrams below.
 
 </details>
 
-<details><summary><h3>Project Plan</h2></summary>
+<details><summary><h3>Project Plan</h3></summary>
 
 You can see our project plan below.
 
@@ -403,7 +403,7 @@ You can see our project plan below.
 
 </details>
 
-<details><summary><h3>RAM (Responsibility Assignment Matrix)</h2></summary>
+<details><summary><h3>RAM (Responsibility Assignment Matrix)</h3></summary>
 
 You can see our RAM below.
 
@@ -415,7 +415,7 @@ You can see our RAM below.
 
 </details>
 
-<details><summary><h3>Communication Plan</h2></summary>
+<details><summary><h3>Communication Plan</h3></summary>
 
 You can see our communication plan below.
 
