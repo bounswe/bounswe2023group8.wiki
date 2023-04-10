@@ -9,7 +9,7 @@
 * [Revise Class Diagrams](https://github.com/bounswe/bounswe2023group8/issues/57): This revision was mostly about relationship between classes, relations we're re-created using IBM's UML designing rules.
 * [Formalize System Requirements](https://github.com/bounswe/bounswe2023group8/issues/42): Worked on identifying the requirements and searched for answers to the questions of what should and shouldn't be included in system requirements.
 * [Requirements Analysis Revision](https://github.com/bounswe/bounswe2023group8/issues/47): Worked on requirements, how to write the report and what should be in our project. 
-* [Requirements Analysis Revision](https://github.com/bounswe/bounswe2023group8/issues/80): Made some research and take part in creation of Responsibility Assignment Matrix. 
+* [Milestone Report - RAM (Responsibility Assignment Matrix)](https://github.com/bounswe/bounswe2023group8/issues/80): Made some research and take part in creation of Responsibility Assignment Matrix. 
 * [Milestone Report - Evaluation of the Deliverables - Software design documents in UML: Class](https://github.com/bounswe/bounswe2023group8/issues/81): Helped brainstorming and creation of the report of the class diagrams.
 * [Implementing Milestone 1 Report to Wiki](https://github.com/bounswe/bounswe2023group8/issues/99): I wrote our milestone report into wiki page and take part in revisions.
 
