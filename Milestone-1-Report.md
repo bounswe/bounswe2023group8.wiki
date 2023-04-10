@@ -407,38 +407,81 @@ You can see our sequence diagrams below.
 </details>
 
 <details><summary><h2>Milestone Report</h2></summary>
-<img width="683" alt="Screen Shot 2023-04-10 at 15 29 53" src="https://user-images.githubusercontent.com/61244299/230901799-d800d35d-0b73-489e-8267-23d435839218.png">
 
+<details><summary><h3>Executive Summary</h3></summary>
 
+<details><summary><h4>Introduction</h4></summary>
 
-<details><summary><h3>2. List and Status of Deliverables
-</h3></summary>
+         The Web Info Aggregator project is an innovative solution designed to streamline the process of gathering and utilizing information from various online resources. As the internet continues to expand, valuable data is often scattered across multiple websites and presented in disparate forms. This project aims to tackle this challenge by providing a comprehensive, user-friendly platform that enables seamless collaboration among users in their quest for relevant information.
 
-<h4> 1.1 Introduction </h4>
+         The primary objective of Web Info Aggregator is to empower users to contribute meta-information (e.g., fact, out of date) about the data they collect from various online sources. This collaborative effort will allow users to search, group, and process information in novel and efficient ways, fostering the development of new insights and ideas. By bringing people together to contribute and build upon existing information, the platform aims to harness the collective wisdom of its users, thereby unlocking the true potential of the vast information resources available online.
 
-The Web Info Aggregator project is an innovative solution designed to streamline the process of gathering and utilizing information from various online resources. As the internet continues to expand, valuable data is often scattered across multiple websites and presented in disparate forms. This project aims to tackle this challenge by providing a comprehensive, user-friendly platform that enables seamless collaboration among users in their quest for relevant information.
+         To facilitate this collaborative process, Web Info Aggregator incorporates a range of features designed to enhance user experience and streamline information discovery. From advanced search capabilities to intuitive data grouping and processing tools, the platform is meticulously crafted to cater to the diverse needs of its users.
 
-The primary objective of Web Info Aggregator is to empower users to contribute meta-information (e.g., fact, out of date) about the data they collect from various online sources. This collaborative effort will allow users to search, group, and process information in novel and efficient ways, fostering the development of new insights and ideas. By bringing people together to contribute and build upon existing information, the platform aims to harness the collective wisdom of its users, thereby unlocking the true potential of the vast information resources available online.
+         In summary, the Web Info Aggregator project is a groundbreaking initiative that seeks to revolutionize the way users interact with and process online information. By fostering collaboration and harnessing the power of collective intelligence, this platform is poised to become an indispensable tool for individuals and organizations alike, as they strive to navigate the complex and ever-expanding digital landscape.
 
-To facilitate this collaborative process, Web Info Aggregator incorporates a range of features designed to enhance user experience and streamline information discovery. From advanced search capabilities to intuitive data grouping and processing tools, the platform is meticulously crafted to cater to the diverse needs of its users.
+         [Bahadır Gezer](https://github.com/bounswe/bounswe2023group8/wiki/Bahad%C4%B1r-Gezer-About)
+         [Bahri Alabey](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About)
+         [Begüm Yivli](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-About)
+         [Sude Konyalıoğlu](https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyal%C4%B1o%C4%9Flu-About)
+         [Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-About)
+         [Enes Yıldız](https://github.com/bounswe/bounswe2023group8/wiki/Enes-Y%C4%B1ld%C4%B1z-About)
+         [Furkan Özçelik](https://github.com/bounswe/bounswe2023group8/wiki/Ibrahim-Furkan-Ozcelik-About) (Communicator)
+         [Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About)
+         [Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-About)
+         [Miraç Öztürk](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About)
+         [Ömer Faruk Çelik](https://github.com/bounswe/bounswe2023group8/wiki/%C3%96mer-Faruk-%C3%87elik-About)
+         [Orkun Kılıç](https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-K%C4%B1l%C4%B1%C3%A7-About)
 
-In summary, the Web Info Aggregator project is a groundbreaking initiative that seeks to revolutionize the way users interact with and process online information. By fostering collaboration and harnessing the power of collective intelligence, this platform is poised to become an indispensable tool for individuals and organizations alike, as they strive to navigate the complex and ever-expanding digital landscape.
+ </details>
 
-[Bahadır Gezer](https://github.com/bounswe/bounswe2023group8/wiki/Bahad%C4%B1r-Gezer-About)
-[Bahri Alabey](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About)
-[Begüm Yivli](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-About)
-[Sude Konyalıoğlu](https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyal%C4%B1o%C4%9Flu-About)
-[Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-About)
-[Enes Yıldız](https://github.com/bounswe/bounswe2023group8/wiki/Enes-Y%C4%B1ld%C4%B1z-About)
-[Furkan Özçelik](https://github.com/bounswe/bounswe2023group8/wiki/Ibrahim-Furkan-Ozcelik-About) (Communicator)
-[Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About)
-[Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-About)
-[Miraç Öztürk](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About)
-[Ömer Faruk Çelik](https://github.com/bounswe/bounswe2023group8/wiki/%C3%96mer-Faruk-%C3%87elik-About)
-[Orkun Kılıç](https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-K%C4%B1l%C4%B1%C3%A7-About)
+ <details><summary><h4>Status</h4></summary>
 
-</details>
+      
 
+ </details>
+   
+ </details>
+
+ <details><summary><h3>List and Status of Deliverables</h3></summary>
+
+ </details>
+
+ <details><summary><h3>Evaluation of Deliverables</h3></summary>
+
+ </details>
+
+<details><summary><h3>Evaluation of Tools and Processes</h3></summary>
+
+   <details><summary><h4>GitHub</h4></summary>
+
+      
+
+      </details>
+
+      <details><summary><h4>Figma</h4></summary>
+
+      
+
+      </details>
+
+      <details><summary><h4>Slack</h4></summary>
+
+      
+
+      </details>
+
+      <details><summary><h4>Google Docs</h4></summary>
+
+      
+
+      </details>
+
+   </details>
+
+   <details><summary><h3>Individual Contribution Reports</h3></summary>
+
+   </details>
 </details>
 
 
