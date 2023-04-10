@@ -5,7 +5,7 @@ I am Ömer.
 I am contributing Group 8 during this semester, on the project "Web Aggregator".
 
 ## Responsibilites
-Up until now, I have made an effort to fulfill the tasks I have undertaken within my team on time and to the best of my ability. Apart from my individual responsibilities such as developing my [personal page](https://github.com/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-About), preparing this [report](https://github.com/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-Individual-Contribution-Report) and conducting [repository research](https://github.com/bounswe/bounswe2023group8/wiki/Research), I actively participated in creating mockup designs, requirements specification and creating class diagrams. I will cover these in more detail in the Main Contributions section.
+Up until now, I have made an effort to fulfill the tasks I have undertaken within my team on time and to the best of my ability. Apart from my individual responsibilities such as developing my [personal page](https://github.com/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-About), preparing this [report](https://github.com/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-Individual-Contribution-Report) and conducting [repository research](https://github.com/bounswe/bounswe2023group8/wiki/Research), I actively participated in creating mockup designs, requirements specification and creating class diagrams. Check the Main Contributions section for more details.
 
 ## Main Contributions
 - Created [personal wiki](https://github.com/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-About)
