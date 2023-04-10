@@ -280,27 +280,45 @@ In the Web and Mobile pages, we grouped the scenes as OAuth as authorization, Ti
 
 <details><summary><h3>Mobile</h3></summary>
 
-###
+### Opening Page
 ![Opening Page](https://user-images.githubusercontent.com/61244299/230886315-b70900e2-76d4-4532-8557-6a462a7f8aae.png)
-###
+### Log In Page
 ![Log In Page](https://user-images.githubusercontent.com/61244299/230886311-55378494-3d4a-445f-a05a-a32b15b02cd0.png)
+### Sign Up Page
 ![Sign Up Page](https://user-images.githubusercontent.com/61244299/230886332-df7ac948-ec4d-447e-94ca-46a36ca2d5d5.png)
+### Home Page
 ![Home Page](https://user-images.githubusercontent.com/61244299/230886306-7daad8ae-9020-43a2-8cf3-1ba8dfa167c2.png)
+### Explore Page
 ![Explore Page](https://user-images.githubusercontent.com/61244299/230886302-6bf60c89-3a40-4d1c-821d-d42afb7ad66a.png)
+### Profile Page
 ![Profile Page](https://user-images.githubusercontent.com/61244299/230886325-b1c7936f-2a39-4e24-b3f1-98272174513c.png)
+### Profile Page - Followers
 ![Profile Page - Followers](https://user-images.githubusercontent.com/61244299/230886322-fedabbba-5db8-4a6c-80ee-7b2718056144.png)
+### Profile Page - Following
 ![Profile Page - Following](https://user-images.githubusercontent.com/61244299/230886324-e82f2b13-a544-479b-bf6e-12801a509beb.png)
+### Post - Member
 ![Post - Member](https://user-images.githubusercontent.com/61244299/230886317-64c6620b-a60d-46c5-a3ae-14f019fd057e.png)
+### Post - Visitor
 ![Post - Visitor](https://user-images.githubusercontent.com/61244299/230886318-ef8860b3-307e-4b8c-9fed-41e9504fa701.png)
+### Create Post
 ![Create Post](https://user-images.githubusercontent.com/61244299/230886296-2e4336a4-d8b6-4548-906a-0f32d899ecca.png)
+### Edit Post
 ![Edit Post](https://user-images.githubusercontent.com/61244299/230886301-551418b8-8025-4b8b-9ea4-d32814d8d143.png)
+### Interest Area - Member
 ![Interest Area - Member](https://user-images.githubusercontent.com/61244299/230886307-465c3782-4415-4dfc-995a-6c0f9fb13ea9.png)
+### Interest Area - Visitor
 ![Interest Area - Visitor](https://user-images.githubusercontent.com/61244299/230886308-6be5f7c0-d971-42c6-920c-bcfd84080a4d.png)
+### Create Interest Area
 ![Create Interest Area](https://user-images.githubusercontent.com/61244299/230886293-a916bc8f-2f5a-42ab-84a5-a3147fe3e95b.png)
+### Edit Interest Area
 ![Edit Interest Area](https://user-images.githubusercontent.com/61244299/230886299-d547d148-e848-4001-9566-20e04fa37654.png)
+### Search Page - Member
 ![Search Page - Member](https://user-images.githubusercontent.com/61244299/230886326-3c961e0f-47eb-4a1b-8278-f2a808c1391d.png)
+### Search Page - Visitor
 ![Search Page - Visitor](https://user-images.githubusercontent.com/61244299/230886327-676c02a5-dc3e-45eb-b0b1-961e1635e475.png)
+### Settings - Member
 ![Settings - Member](https://user-images.githubusercontent.com/61244299/230886329-6577179c-65bf-4dc1-9d1c-6a543cbc9403.png)
+### Settings - Visitor
 ![Settings - Visitor](https://user-images.githubusercontent.com/61244299/230886330-9e327377-7ff5-4f72-ae10-c714b9e04841.png)
 
 
