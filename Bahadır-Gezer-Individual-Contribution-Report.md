@@ -1,7 +1,7 @@
 ## Bahadır Gezer
 
 ### Member 
-I'm Bahadır Gezer, an avid sailor, part-time software developer, a junior computer engineering student at Boğaziçi University, and a member of this software development group. I define myself as a person with grit and tenacity. My software engineering work revolves around enterprise web applications. Currently, working part-time at [Şikayetvar](https://www.sikayetvar.com), and working on [Leext](https://www.leext.com), our start-up. I'm also doing student assistant work for Cmpe230, and previously for Cmpe160 and Cmpe250. On top of all this I'm an active sailor, I attend races and give lessons. 
+I'm Bahadır Gezer, an avid sailor, part-time software developer, a junior computer engineering student at Boğaziçi University, and a member of this software development group. I define myself as a person with grit and tenacity. My software engineering work revolves around enterprise web applications. Currently, working part-time at [Şikayetvar](https://www.sikayetvar.com), and working on [Leext](https://www.leext.com), our start-up. I'm also doing student assistant work for Cmpe230, and previously for Cmpe160 and [Cmpe250](https://github.com/cmpe250fall22). On top of all this I'm an active sailor, I attend races and give lessons. 
 
 Our group is pretty strong in terms of self-regulation, communication and planning. Work does finish and it finishes in an efficient manner when things actually need to get done. Personally, I enjoy being a part of this group a lot of them were good friends of mine before this project. 
 
