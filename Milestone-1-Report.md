@@ -409,12 +409,6 @@ You can see our project plan below.
 
 <details><summary><h3>RAM (Responsibility Assignment Matrix)</h3></summary>
 
-The responsibility assignment matrix displays how tasks are allocated among individuals, indicating their respective roles as either a leader, contributor, or reviewer. <br>
-lead: Heavy contributor. Helping others as the work is being done.There can be more than one Leads<br>
-contributor: Normal contributor. Makes physical changes to the item at hand<br>
-reviewer: Only reviews the work, makes suggestions.<br>
-Individual Work: Participated in tasks that require separate individual work<br>
-
 You can see our RAM below.
 
 ***
@@ -471,13 +465,13 @@ You can see our communication plan below.
 Milestone Report
 
 1. [Executive Summary](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report#1-executive-summary)
-   * 1. Introduction	
-   * 2. Status	
-2. List and Status of Deliverables
-3. Evaluation of Deliverables	
-   * 1. Project Repository	
-   * 2. Software Requirement Specification	
-   * 3. Mockups	
+   * 1. [Introduction](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report#11-introduction)	
+   * 2. [Status]()	
+2. [List and Status of Deliverables]()
+3. [Evaluation of Deliverables]()	
+   * 1. [Project Repository]()	
+   * 2. [Software Requirement Specification]()	
+   * 3. [Mockups]	
    * 4. Software design documents in UML: Use Case	
    * 5. Software design documents in UML: Class Diagram	
    * 6. Software design documents in UML: Sequence	
@@ -621,7 +615,11 @@ While working on this report, we simultaneously developed the project plan and R
 
 <details open><summary><h4>3.8 RAM (responsibility assignment matrix)</h4></summary>
 
-
+The responsibility assignment matrix displays how tasks are allocated among individuals, indicating their respective roles as either a leader, contributor, or reviewer. <br>
+lead: Heavy contributor. Helping others as the work is being done.There can be more than one Leads<br>
+contributor: Normal contributor. Makes physical changes to the item at hand<br>
+reviewer: Only reviews the work, makes suggestions.<br>
+Individual Work: Participated in tasks that require separate individual work<br>
 
 </details>
 
