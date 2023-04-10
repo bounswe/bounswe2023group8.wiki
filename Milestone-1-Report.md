@@ -562,6 +562,19 @@ We used Zoom for our online meeting platform. As a group it is not very easy to 
 
 <details><summary><h3>5. Individual Contribution Reports</h3></summary>
 
+[Bahri Alabey](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-Individual-Contribution-Report)<br>
+[Ömer Faruk Çelik](https://github.com/bounswe/bounswe2023group8/wiki/%C3%96mer-Faruk-%C3%87elik-Individual-Contribution-Report)<br>
+[Bahadır Gezer](https://github.com/bounswe/bounswe2023group8/wiki/Bahad%C4%B1r-Gezer-Individual-Contribution-Report)<br>
+[Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-Individual-Contribution-Report)<br>
+[Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-Individual-Contribution-Report)<br>
+[Orkun Kılıç](https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-Kilic-Individual-Report)<br>
+[Sude Konyalıoğlu](https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyal%C4%B1o%C4%9Flu-Individual-Contribution-Report)<br>
+[Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-Individual-Contribution-Report)<br>
+[Furkan Özçelik](https://github.com/bounswe/bounswe2023group8/wiki/%C4%B0brahim-Furkan-%C3%96z%C3%A7elik-Individual-Contribution-Report)<br>
+[Miraç Öztürk](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-Individual-Contribution-Report)<br>
+[Enes Yıldız](https://github.com/bounswe/bounswe2023group8/wiki/Enes-Y%C4%B1ld%C4%B1z-Individual-Contribution-Report)<br>
+[Begüm Yivli](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-Individual-Contribution-Report)<br>
+
 
 
 
