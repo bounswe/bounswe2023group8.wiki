@@ -423,7 +423,34 @@ You can see our sequence diagrams below.
 <p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/%C3%96mer-Faruk-%C3%87elik-About">Ömer Faruk Çelik</a></p>
 <p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-K%C4%B1l%C4%B1%C3%A7-About">Orkun Kılıç</a></p>
 
+<details open><summary>Contents</summary>
+Milestone Report
 
+1. Executive Summary
+   * 1. Introduction	
+   * 2. Status	
+2. List and Status of Deliverables
+3. Evaluation of Deliverables	
+   * 1. Project Repository	
+   * 2. Software Requirement Specification	
+3.3  Mockups	
+3.4 Software design documents in UML: Use Case	
+3.5 Software design documents in UML: Class Diagram	
+3.6 Software design documents in UML: Sequence	
+3.7 Project plan	
+3.8 RAM (responsibility assignment matrix)	
+3.9 Communication plan	
+3.10 Milestone Report	
+4. Evaluation of Tools and Processes	
+4.1 GitHub	
+4.2 Figma	
+4.3 Slack	
+4.4 Zoom	
+4.5 Whatsapp	
+4.6 Google Docs	
+5. Individual Contribution Reports	
+
+</details>
 
 <details><summary><h3>1. Executive Summary</h3></summary>
 
