@@ -417,9 +417,10 @@ Individual Work: Participated in tasks that require separate individual work<br>
 You can see our RAM below.
 
 ***
-
-![Responsiblity Assignment Matrix - Sayfa1 (2)_page-0001](https://user-images.githubusercontent.com/45850661/230993011-0699be88-498e-45e0-982f-9c3ab08ad01e.jpg)
-![Responsiblity Assignment Matrix - Sayfa1 (2)_page-0002](https://user-images.githubusercontent.com/45850661/230993016-1227d840-4eb0-4ca1-a0f5-e18b33366ab5.jpg)
+<div>
+<img width="811" alt="Screen Shot 2023-04-10 at 23 37 09" src="https://user-images.githubusercontent.com/61244299/230993639-c70f5d90-89f5-47fa-a129-747b6e471933.png">
+</div>
+<img width="372" alt="Screen Shot 2023-04-10 at 23 34 46" src="https://user-images.githubusercontent.com/61244299/230993447-35cc56fb-06e6-49e4-9582-9c070df1ceda.png">
 
 
 ***
