@@ -397,8 +397,9 @@ You can see our project plan below.
 
 ***
 
-![x_page-0001](https://user-images.githubusercontent.com/45850661/230990409-80f40ce5-54c2-48c0-8dd7-455913b6544d.jpg)
-![x_page-0002](https://user-images.githubusercontent.com/45850661/230990414-24d98b3e-dbbe-4efd-98d9-547c6e08e98c.jpg)
+![x_page-0001](https://user-images.githubusercontent.com/45850661/230995725-27e8ec88-dec0-4db4-936c-046a5a251689.jpg)
+![x_page-0002](https://user-images.githubusercontent.com/45850661/230995730-0ccec7cd-a998-49d7-ac3a-9db3f1492d69.jpg)
+
 
 
 ***
