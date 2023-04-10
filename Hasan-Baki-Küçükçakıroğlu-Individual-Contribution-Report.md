@@ -13,16 +13,18 @@ As we approached the end of the story, it was already April, and we had numerous
 
 ## Main Contributions
 
-Story of my responsibilities have been told above, let's show some solid works here. 
+Story of my responsibilities have been told above, let's show some solid works here to connect dots. 
 
-Repository/Wiki
+### Repository/Wiki
+My work in that section is mainly straightforward and individual. 
 * Creating Research Page [#10](https://github.com/bounswe/bounswe2023group8/issues/10)
 * Side Bar Revision [#17](https://github.com/bounswe/bounswe2023group8/issues/17)
 * About Me Page [#26](https://github.com/bounswe/bounswe2023group8/issues/26)
 * List Team Members with their Avatars in Readme Page [#28](https://github.com/bounswe/bounswe2023group8/issues/28)
 * Notes Of The Fourth Meeting [#35](https://github.com/bounswe/bounswe2023group8/issues/35)
 
-Milestone 1 Report
+### Milestone 1 Report
+Besides the following issues, I managed the whole process of Milestone Report and help my friends do their tasks.
 * Milestone Report - Introduction #65 [#65](https://github.com/bounswe/bounswe2023group8/issues/65)
 * Milestone Report - Executive Summary [#72](https://github.com/bounswe/bounswe2023group8/issues/72)
 * Milestone Report - List and Status of Deliverables [#73](https://github.com/bounswe/bounswe2023group8/issues/73)
@@ -32,19 +34,23 @@ Milestone 1 Report
 * Creating Individual Contribution Report - Baki [#58](https://github.com/bounswe/bounswe2023group8/issues/58)
 * Add Project Requirements to Milestone 1 Report Page [#86](https://github.com/bounswe/bounswe2023group8/issues/86)
 
-Software Requirements Elicitations 
+### Software Requirements Specifications
+We created software requirements specifications as a sub-group of 4. Me and Egemen managed the group and Wiki arrangements.
 * Creating Template for Requirements [#38](https://github.com/bounswe/bounswe2023group8/issues/38)
 * Creating Glossary List [#41](https://github.com/bounswe/bounswe2023group8/issues/41)
 * Requirements Analysis Revision [#47](https://github.com/bounswe/bounswe2023group8/issues/47)
 * Formalize User Requirements. [#40](https://github.com/bounswe/bounswe2023group8/issues/40)
 
-Mock-ups 
+### Mock-ups 
+I was a substituted player in that part, but I design our logo and colors, created 4 mock-ups, created navigation-bar, added relevant content, and numerous styling. 
 * Mock-up revision [#51](https://github.com/bounswe/bounswe2023group8/issues/51)
 
-Use Case Diagrams 
+### Use Case Diagrams 
+We created that part simultaneously with the team, so I involved almost each of the use case diagrams.
 * Use Case Diagram [#52](https://github.com/bounswe/bounswe2023group8/issues/52)
 
-Sequence Diagram
+### Sequence Diagram
+We created that part simultaneously with the team, so I involved almost each of the use case diagrams.
 * Sequence Diagram [#56](https://github.com/bounswe/bounswe2023group8/issues/56)
 
 
