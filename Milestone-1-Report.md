@@ -388,7 +388,44 @@ You can see our sequence diagrams below.
 
 </details>
 
+<details><summary><h2>Project Plan</h2></summary>
+
+You can see our project plan below.
+
+***
+
+
+
+***
+
+</details>
+
+<details><summary><h2>RAM (Responsibility Assignment Matrix)</h2></summary>
+
+You can see our RAM below.
+
+***
+
+
+
+***
+
+</details>
+
+<details><summary><h2>Communication Plan</h2></summary>
+
+You can see our communication plan below.
+
+***
+
+
+
+***
+
+</details>
+
 <details><summary><h2>Milestone Report</h2></summary>
+
 <h3 align="center">CMPE352 - Introduction to Software Engineering<h3> 
 <h4 align="center">Group 8 - Web Info Aggregator<h4>
 
