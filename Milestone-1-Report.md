@@ -541,6 +541,9 @@ In addition to our careful approach to creating sequence diagrams, we recognized
 </details>
 
 <details open><summary><h4>3.7 Project Plan</h4></summary></details>
+
+While working on this report, we simultaneously developed the project plan and RAM sections. We began by compiling a list of all the tasks that had been completed by the group, and then proceeded to create an excel sheet for RAM. Each member filled in their column based on their previous responsibilities. To create the project plan, we used also excel. We expanded upon the RAM by adding more detailed information about each task’s author and its timeline (start and end dates). In the end it included all completed tasks until the end of milestone deadline. The final version of the project plan is available in the wiki.
+
 <details open><summary><h4>3.8 RAM (responsibility assignment matrix)</h4></summary></details>
 <details open><summary><h4>3.9 Communication plan</h4></summary>
 
