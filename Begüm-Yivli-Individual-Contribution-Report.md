@@ -21,6 +21,7 @@
   13. Creating Individual Contribution Report
   14. Filling RAM with my contributions
   15. Filling Project Plan with my contributions
+  16. Adding some tasks to Project Plan
 
 ## Main Contributions:
 
@@ -43,7 +44,8 @@
 17. Researched on Figma and its tools to create mockups
 18. Filled RAM with my contributions
 19. Filled Project Plan with my contributions
-20. I fully attended all PS's
+20. Added some tasks to Project Plan
+21. I fully attended all PS's
 
 ## Management related significant issues:
 1. Created Meetings Template- [Issue #16](https://github.com/bounswe/bounswe2023group8/issues/16)
