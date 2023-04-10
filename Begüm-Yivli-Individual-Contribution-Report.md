@@ -42,8 +42,8 @@
 15. Attended weekly meetings and additional meetings held when necessary
 16. Enhanced View Interest Area Web Page
 17. Researched on Figma and its tools to create mockups
-18. Filled RAM with my contributions
-19. Filled Project Plan with my contributions
+18. Filled RAM with my contributions- [Issue #101](https://github.com/bounswe/bounswe2023group8/issues/101)
+19. Filled Project Plan with my contributions- [Issue #101](https://github.com/bounswe/bounswe2023group8/issues/101)
 20. Added some tasks to Project Plan
 21. I fully attended all PS's
 
