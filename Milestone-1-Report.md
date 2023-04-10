@@ -470,7 +470,7 @@ You can see our communication plan below.
 <details open><summary>Contents</summary>
 Milestone Report
 
-1. Executive Summary
+1. [Executive Summary](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report#1-executive-summary)
    * 1. Introduction	
    * 2. Status	
 2. List and Status of Deliverables
