@@ -12,6 +12,9 @@ Speaking of the milestone report, I created my own individual report page and al
 
 ### Main Contributions
 
+1. I created my own [About Me](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-About) and did a [repository research](https://github.com/bounswe/bounswe2023group8/wiki/Research#selenium) during our first week. I was not aware I should be creating issues for every task at this stage. That's why I am missing issues for this work
+2. My work on [Software Requirements Specifications](https://github.com/bounswe/bounswe2023group8/wiki/Requirements) (as explained in the previous section) could be found under many issues: [#34](https://github.com/bounswe/bounswe2023group8/issues/34), [#39](https://github.com/bounswe/bounswe2023group8/issues/39), [#40](https://github.com/bounswe/bounswe2023group8/issues/40), [#47](https://github.com/bounswe/bounswe2023group8/issues/47), [#50](https://github.com/bounswe/bounswe2023group8/issues/50)
+
 ### Management Related Significant Issues
 
 ### Additional Issues(optional)
