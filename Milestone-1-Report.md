@@ -412,23 +412,16 @@ You can see our sequence diagrams below.
 
 <p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahad%C4%B1r-Gezer-About">Bahadır Gezer</a></p>
 <p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
-[Begüm Yivli](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-About)<br>
-[Sude Konyalıoğlu](https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyal%C4%B1o%C4%9Flu-About)<br>
-[Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-About)<br>
-[Enes Yıldız](https://github.com/bounswe/bounswe2023group8/wiki/Enes-Y%C4%B1ld%C4%B1z-About)<br>
-[Furkan Özçelik](https://github.com/bounswe/bounswe2023group8/wiki/Ibrahim-Furkan-Ozcelik-About) (Communicator)<br>
-[Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About)<br>
-[Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-About)<br>
-[Miraç Öztürk](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About)<br>
-[Ömer Faruk Çelik](https://github.com/bounswe/bounswe2023group8/wiki/%C3%96mer-Faruk-%C3%87elik-About)<br>
-[Orkun Kılıç](https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-K%C4%B1l%C4%B1%C3%A7-About)<br>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-About">Begüm Yivli</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyal%C4%B1o%C4%9Flu-About">Sude Konyalıoğlu</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-About">Egemen Kaplan</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Enes-Y%C4%B1ld%C4%B1z-About">Enes Yıldız</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Ibrahim-Furkan-Ozcelik-About">Furkan Özçelik (Communicator)</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About">Hasan Baki Küçükçakıroğlu</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-About">Meriç Keskin</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About">Miraç Öztürk</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/%C3%96mer-Faruk-%C3%87elik-About">Ömer Faruk Çelik</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-K%C4%B1l%C4%B1%C3%A7-About">Orkun Kılıç</a></p>
 
 <details><summary><h3>Executive Summary</h3></summary>
 
