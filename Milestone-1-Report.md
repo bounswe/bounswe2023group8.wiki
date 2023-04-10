@@ -212,7 +212,7 @@ In the Web and Mobile pages, we grouped the scenes as OAuth as authorization, Ti
 
 ***
 
-<details><summary><h3>Web</h3></summary>
+<details><summary><h4>Web</h4></summary>
 
 ### Opening Page
 ![Opening Page](https://user-images.githubusercontent.com/61244299/230888231-1a36a747-f5a8-4375-a028-9b99a9785b36.png)
@@ -276,7 +276,7 @@ In the Web and Mobile pages, we grouped the scenes as OAuth as authorization, Ti
 
 </details>
 
-<details><summary><h3>Mobile</h3></summary>
+<details><summary><h4>Mobile</h4></summary>
 
 
 ### Opening Page
