@@ -368,7 +368,7 @@ You can see our class diagrams below.
 
 </details>
 
-<details><summary><h2>Sequence Diagram</h2></summary>
+<details><summary><h2>Software Design: Sequence Diagram</h2></summary>
 
 You can see our sequence diagrams below.
 
@@ -445,7 +445,9 @@ The primary objective of Web Info Aggregator is to empower users to contribute m
 To facilitate this collaborative process, Web Info Aggregator incorporates a range of features designed to enhance user experience and streamline information discovery. From advanced search capabilities to intuitive data grouping and processing tools, the platform is meticulously crafted to cater to the diverse needs of its users.
 
 In summary, the Web Info Aggregator project is a groundbreaking initiative that seeks to revolutionize the way users interact with and process online information. By fostering collaboration and harnessing the power of collective intelligence, this platform is poised to become an indispensable tool for individuals and organizations alike, as they strive to navigate the complex and ever-expanding digital landscape.
+
 </details>
+
 <details open><summary><h4>1.2 Status</h4></summary>
 
 From the inception of the project, we established a GitHub repository for continuous enhancement and communication throughout its development. Each team member created and updated the wiki page weekly. We then developed a homepage to consolidate all project-related information and links.
@@ -455,7 +457,9 @@ Our team agreed upon a communication strategy, appointed a spokesperson(Furkan),
 To verify these requirements, we prepared questions for our client and scheduled a meeting. We developed mockup scenarios to better illustrate our project and demonstrate its potential in specific situations. We also developed Class, Use-Case, and Sequence Diagrams to facilitate future improvements and outline our project's trajectory.
 
 We initiated our diagram creation process with a Use-Case diagram based on the requirements, followed by the Class and Sequence diagrams. During this process, we held numerous meetings to review and plan tasks. We also created a Responsibility Assignment Matrix (RAM) and a project plan as part of our Milestone-1 report. Each team member filled out the RAM table according to their completed work and documented their individual contributions for the Milestone-1 report.
+
 </details>
+
 </details>
 
 <details open><summary><h3>2. List and Status of Deliverables</h3></summary>
@@ -494,7 +498,9 @@ In our bounswe2023group8 GitHub repository, we also maintain a wiki page that se
 The Project section contains Requirements, Milestone 1 report, Use Case Diagrams, Sequence Diagrams, and Class Diagrams. The Templates section includes templates for recurring wiki pages, ensuring a consistent structure throughout the group's documentation. In the Researches section, we compile research on open-source repositories to gain a solid understanding of best practices for managing a repo. The Team Members section contains About Me pages of every group member. It allows visitors to know us briefly. 
 
 Furthermore, the Individual Contribution Reports section features a dedicated report page for each group member. Here, every member documents their accomplishments, maintaining transparency and accountability within the team.
+
 </details>
+
 <details open><summary><h4>3.2 Software Requirement Specification</h4></summary>
 
 Eliciting the Software Requirements Specifications(SRS) is the first step to any good project planning that revolves around the product itself. Thus, our SRS had to specify all the necessary and desirable(but optional) features of our product and define the key terms used within itself in order to describe the product better. 
@@ -504,8 +510,11 @@ We had a meeting with our customers as soon as possible after it was certain tha
 After our first draft, we had another meeting with our customers to clear out any confusions about the requirements and get a clearer picture of the entire product. We refined our SRS after this meeting and sent them to our customer -as a file this time-  for one final review and applied the necessary changes after this review.
 
 In the end, we refined our SRS to the point where it might need changes only when we decide to put a new feature in it or take an existing feature out of it. Naturally, a software program is an evolving entity and it will continuously change both before and after its publication. SRS shall always keep track of all these changes and we will continue to apply them during the lifetime of our product.
+
 </details>
+
 <details open><summary><h4>3.3 Mockups</h4></summary>
+
 Mock-ups of the project are the static representation of the product. They show users and stakeholders how it will look and how it will be used. There are design patterns for every essential page such as logos, icons, fonts, colors and other components that will be used generically throughout the product.
 
 In our project, we used Figma to design the visual impression of the application. There are three main pages in the file that separates assets of the whole product, web designs and mobile designs.
@@ -513,6 +522,7 @@ In our project, we used Figma to design the visual impression of the application
 In the Assets page, there are components that are used and may be used again over the whole product. Those components are generic, meaning they may be used by copying to pages and changes on the main component affects all copies, but changes on instances stay discrete. 
 
 In the Web and Mobile pages, we grouped the scenes as OAuth as authorization, Timeline, Search, Profile, Post, Interest Area and Settings. For both web and mobile there are different page designs for member and visitor users. Furthermore, the pop-up views are designed as scenes too, if needed. 
+
 </details>
 
 <details open><summary><h4>3.4 Software design documents in UML: Use Case</h4></summary>
@@ -538,6 +548,7 @@ To accomplish this, we used sequence diagrams to explain how objects interact fo
 Our team recognized that although sequence diagrams could not cover all conceivable use cases, the 7 groups and 24 in total sequence diagrams we created covered the most important ones. To maintain consistency, we designed these sequence diagrams in line with the class diagram and the use case diagram.
 
 In addition to our careful approach to creating sequence diagrams, we recognized the importance of effective communication among team members. To facilitate better communication, we made it a point to have regular in person meetings in addition to virtual discussions. By doing so, we were able to discuss any questions or concerns that arose, ensuring that everyone was on the same page and that the project was progressing smoothly. Overall, our team’s approach to the creation of sequence diagrams was thorough and collaborative, leading to the development of a comprehensive set of diagrams that accurately represented our system’s functionalities and interactions.
+
 </details>
 
 <details open><summary><h4>3.7 Project Plan</h4></summary>
@@ -546,7 +557,12 @@ While working on this report, we simultaneously developed the project plan and R
 
 </details>
 
-<details open><summary><h4>3.8 RAM (responsibility assignment matrix)</h4></summary></details>
+<details open><summary><h4>3.8 RAM (responsibility assignment matrix)</h4></summary>
+
+
+
+</details>
+
 <details open><summary><h4>3.9 Communication plan</h4></summary>
 
 Our team utilized different communication channels throughout the project.
@@ -559,24 +575,32 @@ We also used Whatsapp to communicate but we used it only to handle questions/nee
 You can see table provided in [link](https://github.com/bounswe/bounswe2023group8/wiki/Communication-Plan).
 
 <img width="614" alt="Screenshot 2023-04-10 at 16 32 39" src="https://user-images.githubusercontent.com/73395803/230910979-3d29a6b5-c03f-491b-afaa-772eb28c1283.png">
+
 </details>
+
 <details open><summary><h4>3.10 Milestone Report</h4></summary></details>
+
 
 
 </details>
 
 <details open><summary><h3>4. Evaluation of Tools and Processes</h3></summary>
+
 <details open><summary><h4>4.1 GitHub</h4></summary>
 
 We use GitHub for version control and collaboration. It serves as a collection displaying all the work done, including information about our team,our research and most importantly what we are working on. Also all project progress and deliverables are located in our repository. For documentation we mostly used the Wiki page which we collected and organized every minor of our project improvements. Other than that we often used Issues to organize our work by sharing tasks, see if any task has not been assigned to anyone or see if we are struggling on a specific task. We mostly discussed group meetings or sometimes individual meetings but sometimes we also used Issues since it also provides commenting, contributing to another person’s issue. Up until now Github is extremely useful for documentation and issue tracking.
+
 </details>
+
 <details open><summary><h4>4.2 Figma</h4></summary>
 
-We used Figma for our designs. First we used it for Mockups, after that we really liked Figma’s features and decided to use it for diagrams as well. Initially it was hard to get used to the grouping, framing features of Figma but after we got used to it, it made us faster. Figma allows users to edit designs simultaneously which accelerates the process of creating mockups and diagrams.
+We used Figma for our designs. First, we used it for Mock-ups, after that we really liked Figma’s features and decided to use it for our diagrams as well. Initially it was hard to get used to the grouping and framing features of Figma, but after we got used to it, it made us faster. Figma allows users to edit designs simultaneously which accelerates the process of creating mockups and diagrams.
+
 </details>
+
 <details open><summary><h4>4.3 Slack</h4></summary>
 
-We used Slack as our main communication tool. We created channels to keep our project related chats organized and used polling feature until we reached our limitation for free tier. Slack is more organized in comparison to a chat application such as Whatsapp.
+We used Slack as our main communication tool. We created channels to keep our project related chats organized. We used the polling feature for decision-making and Zoom extension to organize meetings. We prefer using Slack because it is more organized and formal in comparison to other communication applications such as WhatsApp.
 
 </details>
 
@@ -588,13 +612,14 @@ We used Zoom for our online meeting platform. As a group it is not very easy to 
 
 <details open><summary><h4>4.5 WhatsApp</h4></summary>
 
-
+We used WhatsApp for our back-up communication tool. Since Slack is a new tool for many of us as students, we used WhatsApp if people did not see an emergency information that had been announced on Slack. To be more formal on our project progress, we tried to use WhatsApp only if needed.
 
 </details>
 
 <details open><summary><h4>4.6 Google Docs</h4></summary></details>
 
-
+We used Google Docs as a shared document creation tool and a storage for the project documents in general. It is quite easy to use and creates a viable space for collaborative works.
+We opened a group drive on Google and stored our deliverable drafts, meeting notes and other collaborative files in it. 
 
 </details>
 
@@ -614,8 +639,5 @@ We used Zoom for our online meeting platform. As a group it is not very easy to 
 [Begüm Yivli](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-Individual-Contribution-Report)<br>
 
 </details>
+
 </details>
-
-
-
-
