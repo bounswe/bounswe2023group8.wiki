@@ -468,7 +468,75 @@ Milestone Report | Delivered / Complete
 
 </div></b>
 
-</detail>
+</details>
+
+<details><summary><h3>3. Evaluation of Deliverables</h3></summary>
+
+<summary><h4>3.1 Project Repository</h4></summary>
+
+As we collaborate on the Web Info Aggregator project, our team of 12 uses the bounswe2023group8 GitHub repository as our primary workspace. This repository greets users with a README.md file, which includes an introduction, a list of team members, and a summary of our action plan. Additionally, the repository contains directories for issue templates and deliverables.
+
+We primarily employ a wiki structure within the repository to compile all information and work conducted since the project's inception. Our wiki homepage, team member lists, meeting reports, research reports, requirements, mockups, and UML diagrams, each with their respective links. The sidebar also allows easy access to each of the wiki pages, which detail our work throughout the semester.
+
+As a team, we manage and track our work using the repository's issue structure. We regularly create issues for tasks, review them, provide suggestions when needed, and close them upon task completion. This approach ensures that our repository offers a comprehensive and detailed account of our work.
+
+In our bounswe2023group8 GitHub repository, we also maintain a wiki page that serves as a central hub for organizing our work. The wiki is divided into sections such as Project, Meetings, Templates, Researches, Individual Contribution Reports, and Team Members.
+
+The Project section contains Requirements, Milestone 1 report, Use Case Diagrams, Sequence Diagrams, and Class Diagrams. The Templates section includes templates for recurring wiki pages, ensuring a consistent structure throughout the group's documentation. In the Researches section, we compile research on open-source repositories to gain a solid understanding of best practices for managing a repo. The Team Members section contains About Me pages of every group member. It allows visitors to know us briefly. 
+
+Furthermore, the Individual Contribution Reports section features a dedicated report page for each group member. Here, every member documents their accomplishments, maintaining transparency and accountability within the team.
+
+<summary><h4>3.2 Software Requirement Specification</h4></summary>
+<summary><h4>3.3 Mockups</h4></summary>
+Mock-ups of the project are the static representation of the product. They show users and stakeholders how it will look and how it will be used. There are design patterns for every essential page such as logos, icons, fonts, colors and other components that will be used generically throughout the product.
+
+In our project, we used Figma to design the visual impression of the application. There are three main pages in the file that separates assets of the whole product, web designs and mobile designs.
+
+In the Assets page, there are components that are used and may be used again over the whole product. Those components are generic, meaning they may be used by copying to pages and changes on the main component affects all copies, but changes on instances stay discrete. 
+
+In the Web and Mobile pages, we grouped the scenes as OAuth as authorization, Timeline, Search, Profile, Post, Interest Area and Settings. For both web and mobile there are different page designs for member and visitor users. Furthermore, the pop-up views are designed as scenes too, if needed.
+
+<summary><h4>3.4 Software design documents in UML: Use Case</h4></summary>
+
+The use-case diagram provides a visual representation of the ways in which different types of users interact with our system to complete specific tasks. The diagram highlights four user categories: registered users, guests, moderators and admins, and shows the different paths each group can take to perform particular actions. To illustrate the organization of our system's functionalities, we use three arrows. The "includes" arrow connects the base use case to the common portion use case, indicating that the behavior of the included use case is part of the base use case. The "extends" arrow, as the name implies, extends the base use case and adds more features to the system which are actions that are not always used. Lastly, solid arrow connects users with base use cases they can perform. Overall, our use-case diagram serves as a valuable resource for any user to understand the actions required to utilize our application's services.
+
+<summary><h4>3.5 Software design documents in UML: Class Diagram</h4></summary>
+
+The class diagram highlights the system's architecture by enumerating all pertinent classes, their attributes, and methods, as well as illustrating the links and interactions among them. This representation provides a more comprehensive perspective on the system's functionalities in comparison to use-case and sequence diagrams. Our class diagram incorporates four distinct relationship types: Bidirectional Association, Unidirectional Association, Composition Association, and Association Class.
+Bidirectional Association arrows represent a two-way relationship between classes, indicating that both classes are aware of each other and can interact with one another. Unidirectional Association arrows, on the other hand, denote a one-way relationship, meaning one class is aware of and can interact with the other, while the other class is not aware of the first class. Composition Association arrows depict a strong connection where the contained object only exists concurrently with the container class. Lastly, the Association Class is a unique relationship that illustrates an association between two classes, while also being a class itself, possessing its own attributes and methods.
+By utilizing these relationship types, the class diagram effectively captures the relationships and organization of classes within the system.
+
+<summary><h4>3.6 Software design documents in UML: Sequence</h4></summary>
+
+Our team approached the creation of sequence diagrams with a great deal of care and attention to detail. We recognized the importance of creating diagrams that would capture every relevant aspect of the system, and to achieve this, we ensured that our approach was meticulous. We worked collaboratively, sharing tasks and responsibilities among team members to ensure that the workload was evenly distributed. Our aim was to create a cohesive and comprehensive set of diagrams that would accurately represent the functionalities and interactions of our system.
+
+To accomplish this, we used sequence diagrams to explain how objects interact for a given use case, highlighting the classes and their relationships through functions. We utilized three case specific message arrows to represent the essential steps to initiate use cases and how other components or related actors would respond throughout the same use case in a sequential manner. We employed a synchronous message arrow which was a solid arrow that went from left to right. This indicated that the sender would wait for the recipient to process and return the message before sending another. A dashed return message arrow from right to left indicated that the message receiver had completed processing the message and was handing control back to the message sender. We also employed a reflexive message that occurs when an item sends a message to itself, with the message arrow starting and ending at the same lifeline.
+
+Our team recognized that although sequence diagrams could not cover all conceivable use cases, the 7 groups and 24 in total sequence diagrams we created covered the most important ones. To maintain consistency, we designed these sequence diagrams in line with the class diagram and the use case diagram.
+
+In addition to our careful approach to creating sequence diagrams, we recognized the importance of effective communication among team members. To facilitate better communication, we made it a point to have regular in person meetings in addition to virtual discussions. By doing so, we were able to discuss any questions or concerns that arose, ensuring that everyone was on the same page and that the project was progressing smoothly. Overall, our team’s approach to the creation of sequence diagrams was thorough and collaborative, leading to the development of a comprehensive set of diagrams that accurately represented our system’s functionalities and interactions.
+
+
+<summary><h4>3.7 Project Plan</h4></summary>
+<summary><h4>3.8 RAM (responsibility assignment matrix)</h4></summary>
+<summary><h4>3.9 Communication plan</h4></summary>
+
+Our team utilized different communication channels throughout the project.
+We used Discord since there is a discord channel for this class. Initially our group Communicator (Ibrahim Furkan Ozcelik) contacted our TA Alper Ahmetoglu through email or discord but after a while our communication sometimes happened through group8 on discord since other than scheduling meetings we had questions and need for feedback.
+Our main communication channel for group chat was Slack. We have created 9 channels as project progressed for our discussions.Channel ‘general’ for general topics, ‘meetings’ for arranging weekly meetings, ‘ps’ for meetings with TA/lecturer, ‘random’ for boosting group creativity/spirit, ‘requirements-analysis’ for people working on requirements, ‘mock-up’ for people working on mockups, ‘use-case’ for people working on use case diagrams, ‘class-diagrams’  for people working on class diagrams, ‘sequence-diagrams’ for people working on sequence diagrams.
+Github is our main tool to see our progression. We used issues to let people see what we are working on and sometimes share our thoughts under issues.
+We had weekly meetings on Zoom every Tuesday between 19-23. We decided starting hour of meeting weekly. Other than that we had unscheduled meetings whenever we thought we needed an extra meeting for weekly tasks, sometimes as a team, sometimes as a group that works on a specific part of the project.
+We also used Whatsapp to communicate but we used it only to handle questions/needs that needed immediate response.
+
+You can see table provided in [link](https://github.com/bounswe/bounswe2023group8/wiki/Communication-Plan).
+
+<img width="614" alt="Screenshot 2023-04-10 at 16 32 39" src="https://user-images.githubusercontent.com/73395803/230910979-3d29a6b5-c03f-491b-afaa-772eb28c1283.png">
+
+<summary><h4>3.10 Milestone Report</h4></summary>
+
+
+</details>
+
 
    
 </details>
