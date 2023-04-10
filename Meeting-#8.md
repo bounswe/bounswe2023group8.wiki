@@ -42,7 +42,7 @@
 | Action        | Assignee      | Deadline      | Issue
 | ------------- | ------------- | ------------- | ------------- |
 | Meeting 8 Notes | Sude Konyalıoğlu  | 10.04.23  | [#55](https://github.com/bounswe/bounswe2023group8/issues/55)  |
-| Sequence Diagram | Egemen Kaplan, Enes Yıldız, Bahadır Gezer, Begüm Yivli, Hasan Baki Küçükçakıroğlu, İbrahim Furkan Özçelik, Meriç Keskin, Sude Konaylıoğlu, Miraç Öztürk | 10.04.23  | [#56](https://github.com/bounswe/bounswe2023group8/issues/56) |
+| Sequence Diagram | Egemen Kaplan, Enes Yıldız, Bahadır Gezer, Begüm Yivli, Hasan Baki Küçükçakıroğlu, İbrahim Furkan Özçelik, Meriç Keskin, Sude Konyalıoğlu, Miraç Öztürk | 10.04.23  | [#56](https://github.com/bounswe/bounswe2023group8/issues/56) |
 
 ***
 
