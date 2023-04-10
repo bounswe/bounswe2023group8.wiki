@@ -13,6 +13,8 @@ As a group, we all have responsibilities, both to each other and to the project.
    * Opening coherent and clear issues for the tasks I have been doing
    * Communicating with group mates over issues and communication tools
    * Setting milestones according to the improvements on project
+   * Organizing mock-ups as a whole
+   * Labeling issues if it is not labeled or labeled incorrectly
 
 ## Main Contributions:
 
@@ -20,7 +22,7 @@ As a group, we all have responsibilities, both to each other and to the project.
 2. Created own research page over the GitHub repository [TheAlgorithms](https://github.com/TheAlgorithms) - [#7](https://github.com/bounswe/bounswe2023group8/issues/7)
 3. Took first meeting notes - [#9](https://github.com/bounswe/bounswe2023group8/issues/9)
 4. Formalized non-functional requirements - [#36](https://github.com/bounswe/bounswe2023group8/issues/36)
-5. Created Profile Page for web mock-ups on Figma - [Issue #37](https://github.com/bounswe/bounswe2023group8/issues/37)
+5. Created Profile Page for web mock-ups on Figma - [#37](https://github.com/bounswe/bounswe2023group8/issues/37)
 6. Created first components and assets for mock-ups on Figma - [#51](https://github.com/bounswe/bounswe2023group8/issues/51)
 7. Enhanced Create Interest Area Page for web mock-ups on Figma - [#51](https://github.com/bounswe/bounswe2023group8/issues/51)
 8. Upgraded components and assets on Figma and implement them to all mock-up pages to make our mock-ups coherent - [#51](https://github.com/bounswe/bounswe2023group8/issues/51)
@@ -39,4 +41,8 @@ As a group, we all have responsibilities, both to each other and to the project.
 21. Filled own column in RAM - [#105](https://github.com/bounswe/bounswe2023group8/issues/105)
 22. Added myself to tasks that I am contributed in project plan table - [#105](https://github.com/bounswe/bounswe2023group8/issues/105)
 
+## Management Related Significant Issues:
 
+1. Formalized non-functional requirements according to feedback for elicitation - [#36](https://github.com/bounswe/bounswe2023group8/issues/36)
+2. Took care of all the organization and design patterns of mock-ups and done improvements to all pages - [#37](https://github.com/bounswe/bounswe2023group8/issues/37) and [#51](https://github.com/bounswe/bounswe2023group8/issues/51)
+3. Initialized, improved and finalized use cases as contributed to each of them - [#52](https://github.com/bounswe/bounswe2023group8/issues/52), [#67](https://github.com/bounswe/bounswe2023group8/issues/67) and [#98](https://github.com/bounswe/bounswe2023group8/issues/98)
