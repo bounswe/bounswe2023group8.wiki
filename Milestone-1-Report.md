@@ -202,11 +202,22 @@ You can find more details about these under item "1.2.1 Content"
 
 <details><summary><h3>Mockups </h3></summary>
 
+Mock-ups of the project are the static representation of the product. They show users and stakeholders how it will look and how it will be used. There are design patterns for every essential page such as logos, icons, fonts, colors and other components that will be used generically throughout the product.
+
+In our project, we used Figma to design the visual impression of the application. There are three main pages in the file that separates assets of the whole product, web designs and mobile designs.
+
+In the Assets page, there are components that are used and may be used again over the whole product. Those components are generic, meaning they may be used by copying to pages and changes on the main component affects all copies, but changes on instances stay discrete. 
+
+In the Web and Mobile pages, we grouped the scenes as OAuth as authorization, Timeline, Search, Profile, Post, Interest Area and Settings. For both web and mobile there are different page designs for member and visitor users. Furthermore, the pop-up views are designed as scenes too, if needed.
+
+***
+
+You can see the mock-ups below.
+
 </details>
 
 <details><summary><h3>Software Design: Use Case Diagram</h3></summary>
 The use-case diagram provides a visual representation of the ways in which different types of users interact with our system to complete specific tasks. The diagram highlights four user categories: registered users, guests, moderators and admins, and shows the different paths each group can take to perform particular actions. To illustrate the organization of our system's functionalities, we use three arrows. The "include" arrow connects the base use case to the common portion use case, indicating that the behavior of the included use case is part of the base use case. The "extend" arrow, as the name implies, extends the base use case and adds more features to the system which are actions that are not always used. Lastly, solid arrow connects users with base use cases they can perform. Overall, our use-case diagram serves as a valuable resource for any user to understand the actions required to utilize our application's services.
-
 
 ***
 
@@ -224,6 +235,7 @@ Bidirectional Association arrows represent a two-way relationship between classe
 By utilizing these relationship types, the class diagram effectively captures the relationships and organization of classes within the system.
 
 <img width="1000" alt="Class Diagrams" src="https://user-images.githubusercontent.com/29154729/230791355-d2d0d366-47e4-4db5-87ee-4bd229f8ac1f.png">
+
 </details>
 
 
