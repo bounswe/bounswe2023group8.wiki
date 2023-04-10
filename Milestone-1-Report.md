@@ -465,13 +465,13 @@ You can see our communication plan below.
 Milestone Report
 
 1. [Executive Summary](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report#1-executive-summary)
-   * 1. [Introduction](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report#11-introduction)	
-   * 2. [Status]()	
-2. [List and Status of Deliverables]()
-3. [Evaluation of Deliverables]()	
-   * 1. [Project Repository]()	
-   * 2. [Software Requirement Specification]()	
-   * 3. [Mockups]	
+   * 1. Introduction
+   * 2. Status	
+2. [List and Status of Deliverables](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report#2-list-and-status-of-deliverables)
+3. [Evaluation of Deliverables](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report#3-evaluation-of-deliverables)	
+   * 1. Project Repository	
+   * 2. Software Requirement Specification	
+   * 3. Mockups	
    * 4. Software design documents in UML: Use Case	
    * 5. Software design documents in UML: Class Diagram	
    * 6. Software design documents in UML: Sequence	
@@ -479,14 +479,14 @@ Milestone Report
    * 8. RAM (responsibility assignment matrix)	
    * 9. Communication plan	
    * 10. Milestone Report	
-4. Evaluation of Tools and Processes	
+4. [Evaluation of Tools and Processes](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report#4-evaluation-of-tools-and-processes)	
    * 1. GitHub	
    * 2. Figma	
    * 3. Slack	
    * 4. Zoom	
    * 5. Whatsapp	
    * 6. Google Docs	
-5. Individual Contribution Reports	
+5. [Individual Contribution Reports](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report#5-individual-contribution-reports)	
 
 </details>
 
