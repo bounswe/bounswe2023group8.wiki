@@ -212,7 +212,75 @@ In the Web and Mobile pages, we grouped the scenes as OAuth as authorization, Ti
 
 ***
 
-You can see the mock-ups below.
+<details><summary><h3>Web </h3></summary>
+
+### Create Interest Area
+![Create Interest Area ](https://user-images.githubusercontent.com/61244299/230883432-245dd6e2-604d-43b8-a890-6b05adbbd6e4.png)
+
+### Create Post
+![Create Post](https://user-images.githubusercontent.com/61244299/230883926-e8d07d49-55ba-44e9-9729-50db8c0f5fc5.png)
+
+### Edit Interest Area
+![Edit Interest Area ](https://user-images.githubusercontent.com/61244299/230883948-42ad2ad8-c296-4588-8f7b-783137176517.png)
+
+### Edit Post 
+![Edit Post ](https://user-images.githubusercontent.com/61244299/230883990-4d422094-3365-4aa8-b125-15e307c9e18b.png)
+
+### Opening Page
+![Opening Page](https://user-images.githubusercontent.com/61244299/230884115-751bc678-bc04-4c23-a4eb-22b0e9f30539.png)
+
+### Opening Page - Log In
+![Opening Page - Log In](https://user-images.githubusercontent.com/61244299/230884063-744b0880-603d-4e09-8b73-5950fd6d8492.png)
+
+### Opening Page - Sign Up
+![Opening Page - Sign Up](https://user-images.githubusercontent.com/61244299/230884085-95eaa06b-0f58-434c-bb35-7b670a7495d6.png)
+
+### Home Page
+![Home Page](https://user-images.githubusercontent.com/61244299/230884014-39a43501-f4dd-4856-9465-b7c5ccb1055d.png)
+
+### Explore Page
+![Explore Page](https://user-images.githubusercontent.com/61244299/230884004-d230bcd2-507f-4b6e-8923-f7789f0b3597.png)
+
+### Profile Page 
+![Profile Page ](https://user-images.githubusercontent.com/61244299/230884263-b81f0644-2434-467a-b1c6-d552722f4a54.png)
+
+###Profile Page - Followers
+![Profile Page - Followers](https://user-images.githubusercontent.com/61244299/230884223-8f2590ac-d8b5-466e-b680-93a8cba92098.png)
+
+### Profile Page - Following
+![Profile Page - Following](https://user-images.githubusercontent.com/61244299/230884248-db439ddd-419b-4ed6-9279-8c35748cd0fa.png)
+
+### Post - Member
+![Post - Member](https://user-images.githubusercontent.com/61244299/230884187-6d621c3c-453d-467a-9276-08718012ec76.png)
+
+### Post - Visitor
+![Post - Visitor](https://user-images.githubusercontent.com/61244299/230884211-523d93af-7dac-4130-af6c-54fea101554a.png)
+
+### Interest Area - Member
+![Interest Area - Member](https://user-images.githubusercontent.com/61244299/230884029-0e64f019-7687-4d2c-80e7-ba9a4c61f100.png)
+
+### Interest Area - Visitor
+![Interest Area - Visitor](https://user-images.githubusercontent.com/61244299/230884040-e9fff7b4-c0f3-4719-8385-6e7455a49e3f.png)
+
+### Search Page - Member
+![Search Page - Member](https://user-images.githubusercontent.com/61244299/230884283-5c2ed510-3f9b-49d9-9d9b-159239a2e647.png)
+
+### Search Page - Visitor
+![Search Page - Visitor](https://user-images.githubusercontent.com/61244299/230884305-16b3f891-0052-4aa6-a4c2-898f84eca3bb.png)
+
+### Settings Page - Member
+![Settings Page - Member ](https://user-images.githubusercontent.com/61244299/230884324-2dedf5ff-a5f6-4ab1-9c70-ad9483a5f45a.png)
+
+### Settings Page - Visitor
+![Settings Page - Visitor ](https://user-images.githubusercontent.com/61244299/230884340-a84c005b-24c0-475a-a06b-34dacd66c9ed.png)
+
+
+
+</details>
+
+<details><summary><h3>Mobile</h3></summary>
+
+</details>
 
 </details>
 
