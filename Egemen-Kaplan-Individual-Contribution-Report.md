@@ -20,5 +20,4 @@ Speaking of the milestone report, I created my own individual report page and al
 6. For the final steps of preparing the Milestone report, I created my own Individual Contribution Report([#60](https://github.com/bounswe/bounswe2023group8/issues/60)). I did an evaluation of SRS and put it under our [Milestone 1 Report](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report)([#75](https://github.com/bounswe/bounswe2023group8/issues/75)). I helped creating our Responsiblity Assignment Matrix([#80](https://github.com/bounswe/bounswe2023group8/issues/80)) and marked my project contributions so far([#104](https://github.com/bounswe/bounswe2023group8/issues/60))
 
 ### Management Related Significant Issues
-
-### Additional Issues(optional)
+We generally did not create issues for management issues and discussed these issues on different communication channels depending on how much priority they have. Most decisions were made during weekly meetings and Slack chat. Things that needed the utmost haste were decided during Whatsapp conversations. I believe I tried giving my opinion whenever possible and sometimes reminded people about some of our tasks.
