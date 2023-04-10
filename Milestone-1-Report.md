@@ -1,4 +1,7 @@
-<details><summary><h2>Software Requirement Specification</h2></summary>
+
+##  Deliverables
+
+<details><summary><h3>Software Requirement Specification</h2></summary>
 
 You can see our requirement specifications below.
 
@@ -206,13 +209,13 @@ You can find more details about these under item "1.2.1 Content"
 
 </details>
 
-<details><summary><h2>Mock-ups</h2></summary>
+<details><summary><h3>Mock-ups</h2></summary>
 
 You can see our mock-ups below.
 
 ***
 
-<details><summary><h3>Web</h3></summary>
+<details><summary><h4>Web</h3></summary>
 
 * ### Opening Page
   ![Opening Page](https://user-images.githubusercontent.com/61244299/230888231-1a36a747-f5a8-4375-a028-9b99a9785b36.png)
@@ -276,7 +279,7 @@ You can see our mock-ups below.
 
 </details>
 
-<details><summary><h3>Mobile</h3></summary>
+<details><summary><h4>Mobile</h3></summary>
 
 * ### Opening Page
   ![Opening Page](https://user-images.githubusercontent.com/22966868/230892768-cd5e398b-c9b4-48e5-96e3-8a6c8d4271a9.png)
@@ -344,7 +347,7 @@ You can see our mock-ups below.
 
 </details>
 
-<details><summary><h2>Software Design: Use Case Diagram</h2></summary>
+<details><summary><h3>Software Design: Use Case Diagram</h2></summary>
 
 You can see our use case diagram below.
 
@@ -368,7 +371,7 @@ You can see our class diagrams below.
 
 </details>
 
-<details><summary><h2>Software Design: Sequence Diagram</h2></summary>
+<details><summary><h3>Software Design: Sequence Diagram</h2></summary>
 
 You can see our sequence diagrams below.
 
@@ -388,7 +391,7 @@ You can see our sequence diagrams below.
 
 </details>
 
-<details><summary><h2>Project Plan</h2></summary>
+<details><summary><h3>Project Plan</h2></summary>
 
 You can see our project plan below.
 
@@ -400,7 +403,7 @@ You can see our project plan below.
 
 </details>
 
-<details><summary><h2>RAM (Responsibility Assignment Matrix)</h2></summary>
+<details><summary><h3>RAM (Responsibility Assignment Matrix)</h2></summary>
 
 You can see our RAM below.
 
@@ -412,7 +415,7 @@ You can see our RAM below.
 
 </details>
 
-<details><summary><h2>Communication Plan</h2></summary>
+<details><summary><h3>Communication Plan</h2></summary>
 
 You can see our communication plan below.
 
@@ -430,8 +433,10 @@ You can see our communication plan below.
 ***
 
 </details>
+ 
+***
 
-<details><summary><h2>Milestone Report</h2></summary>
+<h2 align="center">Milestone Report</h2>
 
 <h3 align="center">CMPE352 - Introduction to Software Engineering<h3> 
 <h4 align="center">Group 8 - Web Info Aggregator<h4>
@@ -684,4 +689,4 @@ We opened a group drive on Google and stored our deliverable drafts, meeting not
 
 </details>
 
-</details>
+
