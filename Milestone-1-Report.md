@@ -418,8 +418,8 @@ You can see our RAM below.
 
 ***
 
-![Responsiblity Assignment Matrix - Sayfa1 (1)_page-0001](https://user-images.githubusercontent.com/45850661/230989948-554bd83a-02f7-40dd-b03b-57187bc46d13.jpg)
-![Responsiblity Assignment Matrix - Sayfa1 (1)_page-0002](https://user-images.githubusercontent.com/45850661/230989889-8c40eb03-db8b-4edd-96e9-aa12ec94ab35.jpg)
+![Responsiblity Assignment Matrix - Sayfa1 (2)_page-0001](https://user-images.githubusercontent.com/45850661/230993011-0699be88-498e-45e0-982f-9c3ab08ad01e.jpg)
+![Responsiblity Assignment Matrix - Sayfa1 (2)_page-0002](https://user-images.githubusercontent.com/45850661/230993016-1227d840-4eb0-4ca1-a0f5-e18b33366ab5.jpg)
 
 
 ***
