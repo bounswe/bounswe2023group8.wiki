@@ -416,16 +416,18 @@ You can see our sequence diagrams below.
 <p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyal%C4%B1o%C4%9Flu-About">Sude Konyalıoğlu</a></p>
 <p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-About">Egemen Kaplan</a></p>
 <p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Enes-Y%C4%B1ld%C4%B1z-About">Enes Yıldız</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Ibrahim-Furkan-Ozcelik-About">Furkan Özçelik (Communicator)</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Ibrahim-Furkan-Ozcelik-About">Furkan Özçelik</a> (Communicator)</p>
 <p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About">Hasan Baki Küçükçakıroğlu</a></p>
 <p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-About">Meriç Keskin</a></p>
 <p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About">Miraç Öztürk</a></p>
 <p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/%C3%96mer-Faruk-%C3%87elik-About">Ömer Faruk Çelik</a></p>
 <p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-K%C4%B1l%C4%B1%C3%A7-About">Orkun Kılıç</a></p>
 
-<details><summary><h3>Executive Summary</h3></summary>
 
-<details><summary><h4>Introduction</h4></summary>
+
+<details><summary><h3>1. Executive Summary</h3></summary>
+
+<summary><h4>1.1 Introduction</h4></summary>
 
 The Web Info Aggregator project is an innovative solution designed to streamline the process of gathering and utilizing information from various online resources. As the internet continues to expand, valuable data is often scattered across multiple websites and presented in disparate forms. This project aims to tackle this challenge by providing a comprehensive, user-friendly platform that enables seamless collaboration among users in their quest for relevant information.
 
@@ -435,30 +437,20 @@ To facilitate this collaborative process, Web Info Aggregator incorporates a ran
 
 In summary, the Web Info Aggregator project is a groundbreaking initiative that seeks to revolutionize the way users interact with and process online information. By fostering collaboration and harnessing the power of collective intelligence, this platform is poised to become an indispensable tool for individuals and organizations alike, as they strive to navigate the complex and ever-expanding digital landscape.
 
-[Bahadır Gezer](https://github.com/bounswe/bounswe2023group8/wiki/Bahad%C4%B1r-Gezer-About)
-[Bahri Alabey](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About)
-[Begüm Yivli](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-About)
-[Sude Konyalıoğlu](https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyal%C4%B1o%C4%9Flu-About)
-[Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-About)
-[Enes Yıldız](https://github.com/bounswe/bounswe2023group8/wiki/Enes-Y%C4%B1ld%C4%B1z-About)
-[Furkan Özçelik](https://github.com/bounswe/bounswe2023group8/wiki/Ibrahim-Furkan-Ozcelik-About) (Communicator)
-[Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About)
-[Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-About)
-[Miraç Öztürk](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About)
-[Ömer Faruk Çelik](https://github.com/bounswe/bounswe2023group8/wiki/%C3%96mer-Faruk-%C3%87elik-About)
-[Orkun Kılıç](https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-K%C4%B1l%C4%B1%C3%A7-About)
+<summary><h4>1.2 Status</h4></summary>
+
+From the inception of the project, we established a GitHub repository for continuous enhancement and communication throughout its development. Each team member created and updated the wiki page weekly. We then developed a homepage to consolidate all project-related information and links.
+
+Our team agreed upon a communication strategy, appointed a spokesperson(Furkan), and scheduled regular meetings. We investigated other related projects. Based on this analysis, we identified the project's core features and defined its functional and non-functional requirements using our previous notes.
+
+To verify these requirements, we prepared questions for our client and scheduled a meeting. We developed mockup scenarios to better illustrate our project and demonstrate its potential in specific situations. We also developed Class, Use-Case, and Sequence Diagrams to facilitate future improvements and outline our project's trajectory.
+
+We initiated our diagram creation process with a Use-Case diagram based on the requirements, followed by the Class and Sequence diagrams. During this process, we held numerous meetings to review and plan tasks. We also created a Responsibility Assignment Matrix (RAM) and a project plan as part of our Milestone-1 report. Each team member filled out the RAM table according to their completed work and documented their individual contributions for the Milestone-1 report.
 
 </details>
 
-<details><summary><h4>Status</h4></summary>
+<details><summary><h3>2. List and Status of Deliverables</h3></summary>
 
-      
-
-</details>
-   
-</details>
-
-<details><summary><h3>List and Status of Deliverables</h3></summary>
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-658ef430-7fff-8f58-df0b-bbbcc8821bc8"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Deliverable | Status
@@ -475,7 +467,13 @@ Communication plan | Delivered / Complete
 Milestone Report | Delivered / Complete
 
 </div></b>
+
+</detail>
+
+   
 </details>
+
+
 
 <details><summary><h3>Evaluation of Deliverables</h3></summary>
 
