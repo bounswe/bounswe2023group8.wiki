@@ -94,7 +94,9 @@ You can check the repo [here](https://github.com/cankocagil/Cognitive-Computatio
 
 ***
 
-# React Hook Form
+# React Hook Form
+<img align="right" 
+src="https://user-images.githubusercontent.com/73395803/230941229-89936969-eec7-4b4d-b6c1-dca6ba9809ab.png" width="auto" height="150">
 
 ### About 
 React Hook Form is a lightweight library for managing forms in React. Without relying on complicated state management, it offers a simple and effective way to handle form data through the use of uncontrolled components and hooks.
