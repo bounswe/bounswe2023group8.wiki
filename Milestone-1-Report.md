@@ -397,11 +397,14 @@ You can see our project plan below.
 
 ***
 
+![x_page-0001](https://user-images.githubusercontent.com/45850661/230990409-80f40ce5-54c2-48c0-8dd7-455913b6544d.jpg)
+![x_page-0002](https://user-images.githubusercontent.com/45850661/230990414-24d98b3e-dbbe-4efd-98d9-547c6e08e98c.jpg)
 
 
 ***
 
 </details>
+
 
 <details><summary><h3>RAM (Responsibility Assignment Matrix)</h3></summary>
 
@@ -409,6 +412,8 @@ You can see our RAM below.
 
 ***
 
+![Responsiblity Assignment Matrix - Sayfa1 (1)_page-0001](https://user-images.githubusercontent.com/45850661/230989948-554bd83a-02f7-40dd-b03b-57187bc46d13.jpg)
+![Responsiblity Assignment Matrix - Sayfa1 (1)_page-0002](https://user-images.githubusercontent.com/45850661/230989889-8c40eb03-db8b-4edd-96e9-aa12ec94ab35.jpg)
 
 
 ***
@@ -422,7 +427,8 @@ You can see our communication plan below.
 ***
 
 | Subject  | Participators | Channel | Time |
-| ------------- | ------------- |------------- |------------- |
+| -------------
+ | ------------- |------------- |------------- |
 | Discussing about weekly tasks under related channel  | All | Slack | Anytime |
 | For questions and feedbacks from TA/Lecturer  | All | Discord | Anytime |
 | Weekly Meeting  | All | Zoom | 19:00 - 23:00 Tuesday |
