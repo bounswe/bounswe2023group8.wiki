@@ -61,6 +61,8 @@ To create feature branches, branch off from `dev` and use a proper name that inc
 
 Finished features should be merged back to `dev` through a pull request between the feature branch and `dev`. The pull request should include a link to the issue that the branch is open for and can be opened as soon as changes are pushed to origin. 
 
+Issues about the codebase should be created considering the feature branching policy in place. Each issue should correspond to one feature branch. So codebase issues should not be over inflated, thus allowing meaningful progress in the `dev` branch. To link issues with branches and commits, either use the issue link in your commit message, or add a link to the commit in the issue as a comment. This is not required but is very appreciated. Issues should be closed when the feature branch is merged into `dev`, or if the feature is not required anymore and no further work will be done on the branch. These branches should be pushed to origin and linked to the issue and pull requests should be created as soon as changes are made on the branch. The pull request and issue should also be linked together for easy access. 
+
 
 ### Release Branches 
 
