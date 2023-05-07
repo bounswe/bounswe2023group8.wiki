@@ -15,6 +15,7 @@
   - [Communication Plan](https://github.com/bounswe/bounswe2023group8/wiki/Communication-Plan)
   - [RAM](https://github.com/bounswe/bounswe2023group8/wiki/RAM-(Responsiblity-Assignment-Matrix))
   - [Project Plan](https://github.com/bounswe/bounswe2023group8/wiki/Project-Plan)
+  - [Branching Model](https://github.com/bounswe/bounswe2023group8/wiki/Branching-Model)
 
 
 
