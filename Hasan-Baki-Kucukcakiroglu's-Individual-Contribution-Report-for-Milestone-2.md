@@ -46,3 +46,5 @@ I have created 6 API functions, including GET, POST  and DELETE requests. These 
 <img width="1365" alt="Screenshot 2023-05-12 at 21 05 24" src="https://github.com/bounswe/bounswe2023group8/assets/61244299/d7128ec1-fdb9-4f83-94f6-e0eb976c5494">
 
 ## Challenges
+
+I can definitely share my personal perspective on this. When it came to our project, I noticed that a majority of our group members faced considerable difficulties in getting involved. Bahadır, Egemen, and I had to take on the responsibility of teaching our friends how to write their parts of the project. It was quite apparent how challenging it could be for someone who had no prior knowledge of either front-end or back-end development. This aspect added an extra layer of complexity to our group dynamics and organization.
