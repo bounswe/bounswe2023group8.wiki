@@ -62,7 +62,8 @@
 
 - [Bahri Alabey](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-Individual-Contribution-Report)
 - [Ömer Faruk Çelik](https://github.com/bounswe/bounswe2023group8/wiki/%C3%96mer-Faruk-%C3%87elik-Individual-Contribution-Report)
-- [Bahadır Gezer](https://github.com/bounswe/bounswe2023group8/wiki/Bahad%C4%B1r-Gezer-Individual-Contribution-Report)
+- [Bahadır Gezer - Milestone 1](https://github.com/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-Individual-Contribution-Report---Milestone-1)
+- [Bahadır Gezer - Milestone 2](https://github.com/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-Individual-Contribution-Report---Milestone-2)
 - [Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-Individual-Contribution-Report)
 - [Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-Individual-Contribution-Report)
 - [Orkun Kılıç](https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-Kilic-Individual-Report)
