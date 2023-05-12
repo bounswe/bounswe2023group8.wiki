@@ -1,5 +1,3 @@
-# Individual Contribution Report (Sude Konyalıoğlu)
-
 ### Issues Related to the Practice Application
 * [#137](https://github.com/bounswe/bounswe2023group8/issues/137): Described the functionalities I'm going to implement, their views, endpoints, model and steps to my overall task.
 * [#149](https://github.com/bounswe/bounswe2023group8/issues/149): Issue for writing this wiki page.
