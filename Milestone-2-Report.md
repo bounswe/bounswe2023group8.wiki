@@ -6,7 +6,7 @@ We have been working on our Web Info Aggregator in stages since the beginning of
 Considering the significant amount of pull requests, issues, and merges, becoming proficient in Git and GitHub was a crucial aspect of our project implementation. We familiarized ourselves with Git as a team, as many of us were new to its usage. Furthermore, each team member conducted research on APIs and selected frameworks. We held meetings to determine the most suitable tools for our application and ultimately settled on the React and Java Spring frameworks. We decided as a team on the IDE we will use, and we thought that Intellij would be the most comfortable to use. Individually, each team member identified a preferred public, external API. Commencing with the backend, every team member identified and developed their own set of required endpoints. Also, members completed unit tests for their endpoints. To ensure the proper functioning of our APIs, we carried out extensive testing, including manual tests utilizing Postman. As a team, we dockerize our projects locally. We also collectively checked each other's work by helping each other as a team.
 
  ## 1.3. Functionalities of Our Project
-   1. Dictionary:
+   1. Dictionary: Thanks to the API I've implemented, users can view different meanings and types when they search for words. They can also add the words they want to favorites and view the words they have added to the favourites. Our application connects with this API and offers the ability to add and display favorite words as a new feature.
    2. Number Fact:
    3.
    4.
