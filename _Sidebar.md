@@ -73,7 +73,8 @@
 - [Hasan Baki Küçükçakıroğlu Milestone 2 ](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-Kucukcakiroglu's-Individual-Contribution-Report-for-Milestone-2)
 - [Ibrahim Furkan Özçelik](https://github.com/bounswe/bounswe2023group8/wiki/%C4%B0brahim-Furkan-%C3%96z%C3%A7elik-Individual-Contribution-Report) 
 - [Miraç Öztürk](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-Individual-Contribution-Report)
-- [Enes Yıldız](https://github.com/bounswe/bounswe2023group8/wiki/Enes-Y%C4%B1ld%C4%B1z-Individual-Contribution-Report)
+- [Enes Yıldız Milestone 1](https://github.com/bounswe/bounswe2023group8/wiki/Enes-Y%C4%B1ld%C4%B1z-Individual-Contribution-Report)
+- [Enes Yıldız Milestone 2](https://github.com/bounswe/bounswe2023group8/wiki/Individual-Contribution-Report-(Enes-Yıldız))
 - [Begüm Yivli](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-Individual-Contribution-Report)
 </details>
 
