@@ -20,6 +20,8 @@
 * [Create Individual Contribution Report](https://github.com/bounswe/bounswe2023group8/issues/161)
 * [Fix Merge Request Overwritten Code](https://github.com/bounswe/bounswe2023group8/issues/174)
   - [Related Pull Request](https://github.com/bounswe/bounswe2023group8/issues/175)
+* [Add Unit Tests to Stock Controller](https://github.com/bounswe/bounswe2023group8/issues/174#issuecomment-1546265486)
+  - [Related Pull Request](https://github.com/bounswe/bounswe2023group8/pull/177) 
 
 ##  External API
 
