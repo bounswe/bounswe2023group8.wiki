@@ -115,6 +115,12 @@ As our project progressed towards coding, we relied heavily on pull requests to 
 
 ## 2.3. Challenges
 
+At the beginning of the project, we faced a major hurdle in acquiring new skills, libraries, and programming languages that were essential for developing the practice app. This was a mentally and physically exhausting task, but we managed to overcome it by effectively communicating with each other and helping out.
+The second significant challenge we faced was choosing a framework for the project. Most of us was not familiar with any of the frameworks, so we decided to use Spring for the backend. However, this required a lot of research and practice, and we relied on experienced members of our team to guide and demonstrate how to work with it.
+Lastly, we encountered difficulties in implementing the frontend part of the project, which was designed to present our work visually using React.js, a modern JavaScript framework. Again, it was really hard for non-experienced team members to work with it and learn meanwhile, but we handled it.
+Overall, we faced these challenges because the project's subject matter and tools were unfamiliar to us, and we had to step out of our comfort zones to learn new things. However, we were able to overcome these obstacles by working collaboratively and supporting each other. Although it was challenging, we ultimately achieved a remarkable result.
+
+
 ## 3. Individual Contribution Reports
 * [Bahri Alabey](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-2-Bahri-Alabey-Individual-Report)
 * [Ömer Faruk Çelik]()
