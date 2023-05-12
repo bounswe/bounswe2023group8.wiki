@@ -7,7 +7,7 @@ I utilized the AccuWeather API. This API allows receiving the forecast informati
 
 I used two URI's:
 - City search URI to get location key of given city: http://dataservice.accuweather.com/locations/v1/cities/search?apikey={apikey}&q={cityName}
-- Daily forecast URI to get the forecast information of given location key: http://dataservice.accuweather.com/forecasts/v1/daily/1day/{locationKey}?apikey={apikey}
+- Daily forecast URI to get the forecast information of given location key: http://dataservice.accuweather.com/forecasts/v1/daily/1day/{locationKey}?apikey={apikey}&metric=true
 
 If you would like to learn more about the API, you can visit this [link](https://developer.accuweather.com/apis).
 
