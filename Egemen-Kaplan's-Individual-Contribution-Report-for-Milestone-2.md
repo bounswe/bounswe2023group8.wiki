@@ -60,7 +60,7 @@ Sample Response Header:
 
 ### Unit Tests
 
-In my feature, there are 3 API endpoints, meaning 3 controller functions, and 3 service layer functions that correspond to these controller functions respectively. My goal with unit functions was to make sure that each function can be tested without any outside influence while I simulate the parts where these functions are supposed to receive information from or return information to the outside. As an example this code can be reviewed as such: 
+In my feature, there are 3 API endpoints, meaning 3 controller functions, and 3 service layer functions that correspond to these controller functions respectively. My goal with unit tests was to make sure that each function can be tested without any outside influence while I simulate the parts where these functions are supposed to receive information from or return information to the outside. As an example this code can be reviewed as such: 
 
 <img width="1169" alt="image" src="https://github.com/bounswe/bounswe2023group8/assets/22966868/03112786-5e1b-47aa-a94d-46cb23577d41">
 
