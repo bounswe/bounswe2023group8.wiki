@@ -25,6 +25,8 @@ Fragment | Owner | Description
  2.Number Fact | [Sude Konyalıoğlu](/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-About) | Our project aims to present a new way to aggregate information. But learning doesn't have to be a boring process. This functionality presents a fun way to learn about numbers. The user can search for various fun facts about numbers and see the most searched number.
  3.Wikidata | [Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About) | This functionality allow user reach to Wikidata information. User can search for an entity either via name or id, easily see the properties of an entity vie clean user interface, recursively search for entities which are property values of another, and save the entity to bookmarks to later looks.
  4.Stocks | [Bahadır Gezer](https://github.com/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-About) | This feature allows you to gather information about stocks available world-wide. You can search stocks and select the one you want from the dropdown autocomplete menu. The most recent price and volume info is displayed, which can also be updated. 
+ 5.Movies | [Ömer Faruk Çelik](https://github.com/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-About) | With this feature, users can easily access the most popular movies of the day. As you browse through the pages, you can view the poster, title, rating, and release date for each movie. This makes it easy to discover new films and keep up with the latest releases.
+
 
 
 **Number Fact**
@@ -32,6 +34,9 @@ Fragment | Owner | Description
 
 **Wikidata**
 <img width="1792" alt="Screenshot 2023-05-12 at 21 49 30" src="https://github.com/bounswe/bounswe2023group8/assets/61244299/5a4d8da9-bb2e-48a3-918b-03debbe2f64b">
+
+**Movies**
+![moviesapi](https://github.com/bounswe/bounswe2023group8/assets/79804837/dd31205c-6276-43f0-8881-7e912a3ecbf0)
 
  ### 1.3.2. Practice App Guide
   * URL of practice app code and the tag
