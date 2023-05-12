@@ -68,11 +68,19 @@ Overall, GitHub has proven to be an essential tool for our team. Its comprehensi
 
 ### 2.1.4. Spring Boot
 
+Spring Boot, a widely adopted framework for Java-based applications, was chosen for our project due to its compelling advantages. With simplified configuration, Spring Boot reduces development time by providing sensible defaults and embracing convention over configuration. Its seamless integration with microservices architecture enables scalable and modular application development. Additionally, the robust ecosystem surrounding Spring Boot, coupled with its developer-friendly features, such as automatic dependency management and embedded application servers, enhances productivity and reduces infrastructure setup time.
+
+The pros of Spring Boot include rapid application development, seamless integration with the Spring ecosystem, auto-configuration capabilities, robust testing support, and built-in production-ready features. However, it's important to consider potential cons, such as a learning curve for newcomers to the Spring ecosystem, increased memory consumption compared to minimal frameworks, runtime overhead, and occasional dependency management challenges. Despite these considerations, Spring Boot has proven to be a valuable tool, empowering us to streamline development processes, increase productivity, and deliver robust applications. Additionally, thanks to the members we have who knew Spring Boot extensively, we did not have any issues regarding to difficulties from the complexity of Spring Boot.
+
+
 ### 2.1.5. React.js
 Initially, we conducted a thorough evaluation of front-end development options, ultimately narrowing our choices down to React.js and Vue.js. Following extensive discussions, we ruled out Vue.js due to its comparatively limited functionalities when compared to React. Despite our team's lack of prior experience with React.js, we decided to embrace the challenge and acquire proficiency in this framework. We recognized the immense value of learning React.js, considering its popularity and continuous growth in the industry, which we believed would greatly benefit our future careers. To establish a solid foundation for our project, we created a central app and routing file. Additionally, we adopted a modular approach by creating separate branches for each unique feature, implementing the corresponding screens under the '/client' directory. JavaScript played a key role in our development process, serving as the primary language for creating the necessary components and screens.
 
 ### 2.1.6. Postman
 Postman is an essential tool in our project workflow, providing us with a comprehensive platform for testing and documenting our APIs. It has greatly streamlined our API development process by allowing us to effortlessly send requests, view responses, and analyze data. The user-friendly interface and intuitive features of Postman enable us to efficiently create and organize collections, saving valuable time and effort. With Postman, we can easily set up and configure request parameters, headers, and authentication methods, allowing us to thoroughly test our APIs and ensure their functionality and reliability. The ability to save and reuse requests, as well as the option to automate tests using scripts, has significantly enhanced our productivity. Moreover, Postman's powerful collaboration features enable seamless team collaboration, facilitating communication and coordination between team members. Overall, Postman has become an indispensable tool in our project, empowering us to deliver high-quality APIs with confidence.
+
+Also we've been able to create automatic documentation using Postman. Here is our API documentation for our Postman collection.
+[Postman API Documentation](https://documenter.getpostman.com/view/27173951/2s93ecwAS8)
 
 ### 2.1.7. Docker
 
