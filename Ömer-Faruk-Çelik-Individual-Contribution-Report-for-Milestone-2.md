@@ -1,6 +1,8 @@
 ### Issues Related to the Practice Application
+* [#112](https://github.com/bounswe/bounswe2023group8/issues/112) : Taking meeting notes.
 * [#138](https://github.com/bounswe/bounswe2023group8/issues/138) : Decided on the functionality of api and the external API I will use. Implemented the frontend and backend parts.
 * [#176](https://github.com/bounswe/bounswe2023group8/issues/176) : Prepared this report.
+
 
 ### External API
 
