@@ -80,6 +80,9 @@ Throughout the semester, we adhered to a consistent communication plan for the d
 ### 2.2.2. Questions to TA Using Discord
 
 ### 2.2.3. Issue Creation and Management
+Our team effectively used GitHub's issue management system for our project and used a variety of features to improve task tracking and streamline our progress. A notable addition is the assignment of specific reviewers to each issue to ensure that tasks receive appropriate attention and feedback. Additionally, we have implemented colored labels based on different criteria such as type, status, priority and effort to provide quick visual clues and facilitate efficient issue management.
+
+These features have greatly improved the structure and efficiency of our task management process on GitHub. Leveraging custom reviewers, color labels, and the standard issue template, we've created a well-structured workflow that caters specifically to our project's needs. This allows us to effectively monitor and manage our progress while ensuring consistency and accountability within our team.
 
 ### 2.2.4. Pull Request Creation and Management
 
