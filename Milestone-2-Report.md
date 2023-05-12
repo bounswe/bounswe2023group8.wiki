@@ -8,7 +8,7 @@ Considering the significant amount of pull requests, issues, and merges, becomin
  ## 1.3. Functionalities of Our Project
    1. Dictionary: Thanks to the API I've implemented, users can view different meanings and types when they search for words. They can also add the words they want to favorites and view the words they have added to the favourites. Our application connects with this API and offers the ability to add and display favorite words as a new feature.
    2. Number Fact: Our project aims to present a new way to aggregate information. But learning doesn't have to be a boring process. This functionality presents a fun way to learn about numbers. The user can search for various fun facts about numbers and see the most searched number.
-   3.
+   3. Wikidata: This functionality allow user reach to Wikidata information. User can search for an entity either via name or id, easily see the properties of an entity vie clean user interface, recursively search for entities which are property values of another, and save the entity to bookmarks to later looks.
    4.
 
  ### 1.3.1. Practice App
