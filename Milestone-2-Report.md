@@ -59,7 +59,7 @@ Initially, we conducted a thorough evaluation of front-end development options, 
 * [Ömer Faruk Çelik]()
 * [Bahadır Gezer]()
 * [Egemen Kaplan]()
-* [Meriç Keskin]()
+* [Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Individual-Contribution-Report-(Meri%C3%A7-Keskin))
 * [Orkun Mahir Kılıç]()
 * [Sude Konyalıoğlu](https://github.com/bounswe/bounswe2023group8/wiki/Individual-Contribution-Report-(Sude-Konyal%C4%B1o%C4%9Flu))
 * [Hasan Baki Küçükçakıroğlu]()
