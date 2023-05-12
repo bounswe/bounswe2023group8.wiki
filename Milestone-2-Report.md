@@ -67,7 +67,7 @@ Initially, we conducted a thorough evaluation of front-end development options, 
 ## 3. Individual Contribution Reports
 * [Bahri Alabey]()
 * [Ömer Faruk Çelik]()
-* [Bahadır Gezer]()
+* [Bahadır Gezer](https://github.com/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-Individual-Contribution-Report---Milestone-2)
 * [Egemen Kaplan]()
 * [Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Individual-Contribution-Report-(Meri%C3%A7-Keskin))
 * [Orkun Mahir Kılıç]()
