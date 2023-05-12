@@ -97,6 +97,8 @@ These features have greatly improved the structure and efficiency of our task ma
 
 ### 2.2.5. Pull Request Creation and Management
 
+As our project progressed towards coding, we relied heavily on pull requests to manage our project. We ensured a structured approach by having every team member create their own branch, and merged those branches with pull requests. This helped us organize our work and reduce conflicts by creating separate branches for each feature and improvement. Moreover, we linked pull requests to specific issues to enhance our project's organization. We found that GitHub's pull request system was an excellent tool for version control and was especially useful in managing a project with multiple contributors working on similar areas.
+
 ## 2.3. Challenges
 
 ## 3. Individual Contribution Reports
