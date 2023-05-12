@@ -15,12 +15,17 @@ We have been working on our Web Info Aggregator in stages since the beginning of
 Considering the significant amount of pull requests, issues, and merges, becoming proficient in Git and GitHub was a crucial aspect of our project implementation. We familiarized ourselves with Git as a team, as many of us were new to its usage. Furthermore, each team member conducted research on APIs and selected frameworks. We held meetings to determine the most suitable tools for our application and ultimately settled on the React and Java Spring frameworks. We decided as a team on the IDE we will use, and we thought that Intellij would be the most comfortable to use. Individually, each team member identified a preferred public, external API. Commencing with the backend, every team member identified and developed their own set of required endpoints. Also, members completed unit tests for their endpoints. To ensure the proper functioning of our APIs, we carried out extensive testing, including manual tests utilizing Postman. As a team, we dockerize our projects locally. We also collectively checked each other's work by helping each other as a team.
 
  ## 1.3. Functionalities of Our Project
+ 
+  ### 1.3.1. Fragments of the Project
+
    1. Dictionary: Thanks to the API I've implemented, users can view different meanings and types when they search for words. They can also add the words they want to favorites and view the words they have added to the favourites. Our application connects with this API and offers the ability to add and display favorite words as a new feature.
    2. Number Fact: Our project aims to present a new way to aggregate information. But learning doesn't have to be a boring process. This functionality presents a fun way to learn about numbers. The user can search for various fun facts about numbers and see the most searched number.
    3. Wikidata: This functionality allow user reach to Wikidata information. User can search for an entity either via name or id, easily see the properties of an entity vie clean user interface, recursively search for entities which are property values of another, and save the entity to bookmarks to later looks.
+<img width="1792" alt="Screenshot 2023-05-12 at 21 49 30" src="https://github.com/bounswe/bounswe2023group8/assets/61244299/5a4d8da9-bb2e-48a3-918b-03debbe2f64b">
+
    4.
 
- ### 1.3.1. Practice App
+ ### 1.3.2. Practice App Guide
   * URL of practice app code and the tag
   * URL of your application that was deployed with docker
   * Any information we may need to test your application
