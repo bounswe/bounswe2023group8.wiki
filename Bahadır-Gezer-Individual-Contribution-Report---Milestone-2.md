@@ -19,15 +19,56 @@
   - [Related Pull Request](https://github.com/bounswe/bounswe2023group8/pull/160)
 * [Create Individual Contribution Report](https://github.com/bounswe/bounswe2023group8/issues/161)
 
-### Pull Requests: 
-
-
-
 ##  External API
 
+I used the Alpha Vantage API for my Stock Project. 
 
+*** 
 
-## Back-end API Documentation for Stock Project
+### alphavantage.co/query
+
+#### GET
+#### Quote Endpoint 
+
+A lightweight alternative to the time series APIs, this service returns the price and volume information for a token of your choice.
+
+##### Parameters
+
+| Name | Located in | Description | Required | Schema |
+| ---- | ---------- | ----------- | -------- | ---- |
+| function | param | GLOBAL_QUOTE | Yes | string |
+| symbol | param | The symbol of the global token of your choice. | Yes | string |
+| apikey | param | You API key. | Yes | string |
+
+##### Responses
+
+[Example Response 1](https://www.alphavantage.co/query?function=GLOBAL_QUOTE&symbol=IBM&apikey=demo),
+[Example Response 2](https://www.alphavantage.co/query?function=GLOBAL_QUOTE&symbol=300135.SHZ&apikey=demo).
+
+*** 
+
+### alphavantage.co/query
+
+#### GET
+#### Search Endpoint 
+
+The Search Endpoint returns the best-matching symbols and market information based on keywords of your choice. The search results also contain match scores that provide you with the full flexibility to develop your own search and filtering logic.
+
+##### Parameters
+
+| Name | Located in | Description | Required | Schema |
+| ---- | ---------- | ----------- | -------- | ---- |
+| function | param | SYMBOL_SEARCH | Yes | string |
+| symbol | param | The symbol of the global token of your choice. | Yes | string |
+| apikey | param | You API key. | Yes | string |
+
+##### Responses
+
+[Example Response 1](https://www.alphavantage.co/query?function=SYMBOL_SEARCH&keywords=tesco&apikey=demo),
+[Example Response 2](https://www.alphavantage.co/query?function=SYMBOL_SEARCH&keywords=tencent&apikey=demo),
+[Example Response 3](https://www.alphavantage.co/query?function=SYMBOL_SEARCH&keywords=BA&apikey=demo).
+
+## Created API Documentation 
 
 These are the endpoints used in the stock project for the my frontend. Each documentation includes a description, HTTP details, and example template responses for the endpoint. 
 
