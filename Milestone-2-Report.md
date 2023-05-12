@@ -1,3 +1,9 @@
+
+<h1 align="center">Milestone 2 Report</h2>
+
+<h2 align="center">CMPE352 - Introduction to Software Engineering<h3> 
+<h3 align="center">Group 8 - Web Info Aggregator<h4>
+
 # 1. Executive Summary
  ## 1.1. Introduction/Project Description
  ## 1.2. Project Status
