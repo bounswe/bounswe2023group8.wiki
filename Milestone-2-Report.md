@@ -1,6 +1,7 @@
 # 1. Executive Summary
  ## 1.1. Introduction/Project Description
  ## 1.2. Project Status
+
  ## 1.3. Functionalities of Our Project
    1. Dictionary:
    2. Number Fact:
