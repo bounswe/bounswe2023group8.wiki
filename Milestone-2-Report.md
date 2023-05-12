@@ -1,4 +1,3 @@
-# Milestone 2 Report
 ## 1. Executive Summary
 
 ## 2. Individual Contribution Reports
