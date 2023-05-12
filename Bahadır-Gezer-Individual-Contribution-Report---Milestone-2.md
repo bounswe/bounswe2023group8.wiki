@@ -7,6 +7,51 @@
 
 ## Back-end API Documentation for Stock Project
 
+These are the endpoints used in the stock project for the my frontend. Each documentation includes a description, HTTP details, and example template responses for the endpoint. 
+
+***
+
+### /api/stock/all
+
+#### GET
+
+**S1:** Get all stock data in the database.
+
+##### Responses
+
+##### **Code: 200**
+```
+[
+  {
+    "id": 0,
+    "symbol": "string",
+    "tradingDay": "2023-05-12T18:40:03.695Z",
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "close": 0,
+    "price": 0,
+    "volume": 0
+  }
+]
+```
+
+##### **Code: 409** 
+```
+{
+  "code": 0,
+  "status": "100 CONTINUE",
+  "errorId": "string",
+  "timestamp": "2023-05-12T18:34:10.199Z",
+  "message": "string",
+  "errors": {},
+  "debugMessage": "string",
+  "path": "string"
+}
+```
+
+***
+
 ### /api/stock/{stockId}
 
 #### POST
@@ -50,6 +95,7 @@
 }
 ```
 
+***
 
 ### /api/stock/search
 
@@ -161,43 +207,3 @@
   "path": "string"
 }
 ```
-
-### /api/stock/all
-
-#### GET
-
-**S1:** Get all stock data in the database.
-
-##### Responses
-
-##### **Code: 200**
-```
-[
-  {
-    "id": 0,
-    "symbol": "string",
-    "tradingDay": "2023-05-12T18:40:03.695Z",
-    "open": 0,
-    "high": 0,
-    "low": 0,
-    "close": 0,
-    "price": 0,
-    "volume": 0
-  }
-]
-```
-
-##### **Code: 409** 
-```
-{
-  "code": 0,
-  "status": "100 CONTINUE",
-  "errorId": "string",
-  "timestamp": "2023-05-12T18:34:10.199Z",
-  "message": "string",
-  "errors": {},
-  "debugMessage": "string",
-  "path": "string"
-}
-```
-
