@@ -26,6 +26,10 @@ Fragment | Owner | Description
  3.Wikidata | [Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About) | This functionality allow user reach to Wikidata information. User can search for an entity either via name or id, easily see the properties of an entity vie clean user interface, recursively search for entities which are property values of another, and save the entity to bookmarks to later looks.
  4.Stocks | [Bahadır Gezer](https://github.com/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-About) | This feature allows you to gather information about stocks available world-wide. You can search stocks and select the one you want from the dropdown autocomplete menu. The most recent price and volume info is displayed, which can also be updated. 
 
+
+**Number Fact**
+![screenshot](https://github.com/bounswe/bounswe2023group8/assets/110811440/86d11766-1845-4ff8-b9a1-b046257a05a7)
+
 **Wikidata**
 <img width="1792" alt="Screenshot 2023-05-12 at 21 49 30" src="https://github.com/bounswe/bounswe2023group8/assets/61244299/5a4d8da9-bb2e-48a3-918b-03debbe2f64b">
 
