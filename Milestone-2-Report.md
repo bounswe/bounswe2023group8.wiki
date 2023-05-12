@@ -30,6 +30,16 @@ Considering the significant amount of pull requests, issues, and merges, becomin
 Although Discord is not our main communication platform, it has helped us a lot, especially when helping each other and communicating with the teaching assistant. We've created multiple text channels on Discord for a variety of purposes, including sharing research materials, participating in general conversations, and even having casual discussions during team meetings. Discord has proven to be a valuable communication tool due to its user-friendly nature and the fact that many of us are already familiar with its functionality. One of its particularly useful features was the ability to create separate text channels and multiple audio channels within the same group, allowing screen sharing so we could all watch while someone was showing something. In addition, thanks to its mobile application, it also provided the opportunity to communicate with our friends who did not have access to a computer at that time. Thanks to the notification and mention features, we were able to reach each other whenever we needed. Thanks to the file sharing feature, we shared code snippets from time to time. In summary, using discord has greatly increased our productivity.
 
 ### 2.1.2. Zoom
+We found Zoom extremely useful for our team meetings.
+
+First, Zoom allowed us to interact face-to-face even though we weren't next to each other. Seeing everyone's expressions and body language helped us make stronger connections within the team and improved our overall communication.
+
+Second, the screen sharing feature in Zoom was incredibly useful. It allowed us to present our work in real time, share project updates, and collaborate on documents or designs. This feature has significantly improved our ability to provide visual explanations and get immediate feedback from team members.
+With the chat feature, we can view the links we found simultaneously, etc. We shared it with each other and had effective meetings by talking about it.
+
+Finally, Zoom seamlessly integrates with other collaboration tools we use. But to mention a disadvantage, the 40-minute call limit in the community version forced us from time to time. Because our meetings and the lesson in general took a lot of time, sometimes we had to hold 4-5 meetings in a row, and the re-entering of all group members each time caused a waste of time.
+
+Overall, Zoom has proven to be a valuable tool for our team meetings, providing effective communication, collaboration, and efficient information sharing. It helped close the physical distance between team members and contributed to the success of our project.
 
 ### 2.1.3. GitHub
 
