@@ -1,0 +1,27 @@
+# Individual Contribution Report (Sude Konyalıoğlu)
+
+### Issues Related to the Practice Application
+* [#137](https://github.com/bounswe/bounswe2023group8/issues/137): Described the functionalities I'm going to implement, their views, endpoints, model and steps to my overall task.
+* [#149](https://github.com/bounswe/bounswe2023group8/issues/149): Issue for writing this wiki page.
+
+### External API
+I utilized the Numbers API. This API allows retrieving fun facts about numbers.
+
+To make the API call, I used the following URI: http://numbersapi.com/${num}.
+
+If you would like to learn more about the API, you can visit this [link](http://numbersapi.com/#42).
+
+### API Functions
+I have created 2 functions, including one GET request and one POST request. These functions are as follows:
+
+* `updateSearchCount` - POST: This function increments searched numbers search count every time that number is searched. 
+
+![updateSearchCount](https://github.com/bounswe/bounswe2023group8/assets/110811440/d465c3de-ec18-4602-998d-fc1fcbd3c649)
+
+* `getMaxSearchedNumber` - GET: This function allows users to see most searched number.
+
+![getMaxSearchedNumber](https://github.com/bounswe/bounswe2023group8/assets/110811440/3085778d-33b6-43c2-9702-ae2c1246d987)
+
+
+### Challenges
+Since I was not familiar with spring boot framework, it was a big challenge but also an opportunity for me to learn. I tried to do my best work.
