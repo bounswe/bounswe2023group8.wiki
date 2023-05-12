@@ -143,7 +143,7 @@ Overall, we faced these challenges because the project's subject matter and tool
 * [Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-Kucukcakiroglu's-Individual-Contribution-Report-for-Milestone-2)
 * [İbrahim Furkan Özçelik]()
 * [Miraç Öztürk]()
-* [Enes Yıldız]() 
+* [Enes Yıldız](https://github.com/bounswe/bounswe2023group8/wiki/Individual-Contribution-Report-(Enes-Yıldız)) 
 * [Begüm Yivli](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-2---Beg%C3%BCm-Yivli-Individual-Report)
 
 
