@@ -19,6 +19,8 @@ Considering the significant amount of pull requests, issues, and merges, becomin
   ### 1.3.1. Fragments of the Project
 
    1. Dictionary: Thanks to the API I've implemented, users can view different meanings and types when they search for words. They can also add the words they want to favorites and view the words they have added to the favourites. Our application connects with this API and offers the ability to add and display favorite words as a new feature.
+![image](https://github.com/bounswe/bounswe2023group8/assets/88006241/ed573a41-2d36-4030-975f-bccac701c7d7)
+
    2. Number Fact: Our project aims to present a new way to aggregate information. But learning doesn't have to be a boring process. This functionality presents a fun way to learn about numbers. The user can search for various fun facts about numbers and see the most searched number.
 ![screenshot](https://github.com/bounswe/bounswe2023group8/assets/110811440/d8953894-0f04-48a9-b78a-ab6a1fc0e392)
 
