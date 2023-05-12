@@ -95,7 +95,7 @@ These features have greatly improved the structure and efficiency of our task ma
 ## 2.3. Challenges
 
 ## 3. Individual Contribution Reports
-* [Bahri Alabey]()
+* [Bahri Alabey](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-2-Bahri-Alabey-Individual-Report)
 * [Ömer Faruk Çelik]()
 * [Bahadır Gezer](https://github.com/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-Individual-Contribution-Report---Milestone-2)
 * [Egemen Kaplan]()
