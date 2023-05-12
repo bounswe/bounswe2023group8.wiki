@@ -14,10 +14,12 @@ I used Wikidata API as the external API. It doesn't require authentication and t
 
 
 * I use first API to take options of dropdown menu in my UI. I send an input text to it, and it returns related entities with their id and description.
+
   `https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&search={searchText}&language=en&uselang=en&type=item`
 
 * I use second API to take all the data of the entity selected by user(via a dropdown). I send entity id to it, and it return all the data related to entity.
-  `https://www.wikidata.org/w/api.php??action=wbgetentities&ids={id}&format=json`
+
+   `https://www.wikidata.org/w/api.php??action=wbgetentities&ids={id}&format=json`
 
 If you would like to learn more about the API, you can visit this [link](https://www.wikidata.org/w/api.php).
 
