@@ -35,6 +35,7 @@ Considering the significant amount of pull requests, issues, and merges, becomin
 ### 2.1.4. Spring Boot
 
 ### 2.1.5. React.js
+Initially, we conducted a thorough evaluation of front-end development options, ultimately narrowing our choices down to React.js and Vue.js. Following extensive discussions, we ruled out Vue.js due to its comparatively limited functionalities when compared to React. Despite our team's lack of prior experience with React.js, we decided to embrace the challenge and acquire proficiency in this framework. We recognized the immense value of learning React.js, considering its popularity and continuous growth in the industry, which we believed would greatly benefit our future careers. To establish a solid foundation for our project, we created a central app and routing file. Additionally, we adopted a modular approach by creating separate branches for each unique feature, implementing the corresponding screens under the '/client' directory. JavaScript played a key role in our development process, serving as the primary language for creating the necessary components and screens.
 
 ### 2.1.6. Postman
 
