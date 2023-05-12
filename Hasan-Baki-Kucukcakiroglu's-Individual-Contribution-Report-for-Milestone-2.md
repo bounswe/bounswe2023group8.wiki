@@ -33,6 +33,7 @@ I have created 6 API functions, including GET, POST  and DELETE requests. These 
 5. deleteAllBookmarks - DELETE(/api/wiki/bookmarks/all) : Deletes all bookmarks. 
 6. deleteBookmarksByCode - DELETE(/api/wiki/bookmarks/:code) : Takes a string code as a param and deletes bookmarks with that id. 
 
+### Sample Calls
 <img width="1358" alt="Screenshot 2023-05-12 at 21 01 29" src="https://github.com/bounswe/bounswe2023group8/assets/61244299/864dcda6-8ff7-4fe7-ba06-235dcbe3161f">
 <img width="1365" alt="Screenshot 2023-05-12 at 21 02 24" src="https://github.com/bounswe/bounswe2023group8/assets/61244299/c19e5a0d-bc84-4185-ac44-5cb9aad702d9">
 <img width="1374" alt="Screenshot 2023-05-12 at 21 02 06" src="https://github.com/bounswe/bounswe2023group8/assets/61244299/748fd1d4-52c9-4142-9a94-3ead501813b6">
