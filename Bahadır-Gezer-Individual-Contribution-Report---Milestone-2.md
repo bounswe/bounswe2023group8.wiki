@@ -277,4 +277,15 @@ You can check out the `StocksAPI - Bahadir` folder in our Postman API Collection
 
 [Postman Documentation](https://documenter.getpostman.com/view/27173951/2s93ecwAS8)
 
+## Template Project
+
+I also created a template demo project in the Spring Boot backend part. I liberally created entities and example endpoints so that our project members had some template code to base their backend code upon. 
+
+This template project has two entities `Post` and `User`. Each entity has its related repository, model, DTO (Data Transfer Object), service and controller layer codes. 
+
+The template project uses a local H2 database to save `Post` and `User` information. 
+
+The template project has a total of 12 internal API endpoints. These endpoints are also documented in Postman under the `demo` folder. Each endpoint is also indexed both in postman and in the source code. 
+
+![image](https://github.com/bounswe/bounswe2023group8/assets/70794329/08ec6831-1804-4a7a-b233-df5089b33058)
 
