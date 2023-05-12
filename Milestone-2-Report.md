@@ -28,7 +28,8 @@ Fragment | Owner | Description
  5.Movies | [Ömer Faruk Çelik](https://github.com/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-About) | With this feature, users can easily access the most popular movies of the day. As you browse through the pages, you can view the poster, title, rating, and release date for each movie. This makes it easy to discover new films and keep up with the latest releases.
  6.Weather | [Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-About) | With this feature, users can search for the locations and save them to see the forecast information for that day in that location. This feature lets you to save the weather forecasts of the locations that you want most to visit.
 
-
+**Dictionary**
+<img width="1009" alt="Screenshot 2023-05-12 at 21 57 17" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/4a443416-fc40-4e3a-bff8-332912f9e683">
 
 **Number Fact**
 ![screenshot](https://github.com/bounswe/bounswe2023group8/assets/110811440/86d11766-1845-4ff8-b9a1-b046257a05a7)
