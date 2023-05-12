@@ -1,4 +1,25 @@
-##  Issues Related to the Practice Application
+# Bahadır Gezer - Milestone 2 Report Section
+
+### Issues: 
+* [Create Backend Project](https://github.com/bounswe/bounswe2023group8/issues/115)
+* [Open Branches for Development](https://github.com/bounswe/bounswe2023group8/issues/116)
+* [Add Template Spring Boot Code](https://github.com/bounswe/bounswe2023group8/issues/117)
+* [Create Branching Policy Guideline](https://github.com/bounswe/bounswe2023group8/issues/119)
+* [Add New Repository Labels for Project Development](https://github.com/bounswe/bounswe2023group8/issues/120)
+* [Meeting 10 Notes](https://github.com/bounswe/bounswe2023group8/issues/121)
+* [Add Branching and Version Control Guideline Page](https://github.com/bounswe/bounswe2023group8/issues/122)
+* [Add Global Exception Control to Backend Project](https://github.com/bounswe/bounswe2023group8/issues/125)
+  - [Related Pull Request](https://github.com/bounswe/bounswe2023group8/pull/140)
+* [Configure Swagger API Documentation for the Backend](https://github.com/bounswe/bounswe2023group8/issues/141)
+  - [Related Pull Request](https://github.com/bounswe/bounswe2023group8/pull/143)
+* [Add Stocks Feature Endpoints to the Backend](https://github.com/bounswe/bounswe2023group8/issues/144)
+  - [Related Pull Request](https://github.com/bounswe/bounswe2023group8/pull/147)
+* [Add Stocks Feature Frontend React Code](https://github.com/bounswe/bounswe2023group8/issues/159)
+  - [Related Pull Request](https://github.com/bounswe/bounswe2023group8/pull/160)
+* [Create Individual Contribution Report](https://github.com/bounswe/bounswe2023group8/issues/161)
+
+### Pull Requests: 
+
 
 
 ##  External API
