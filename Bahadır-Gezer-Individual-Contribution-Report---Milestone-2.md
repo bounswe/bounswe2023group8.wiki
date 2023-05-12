@@ -68,7 +68,7 @@ The Search Endpoint returns the best-matching symbols and market information bas
 [Example Response 2](https://www.alphavantage.co/query?function=SYMBOL_SEARCH&keywords=tencent&apikey=demo),
 [Example Response 3](https://www.alphavantage.co/query?function=SYMBOL_SEARCH&keywords=BA&apikey=demo).
 
-## Created API Documentation 
+## Backend API 
 
 These are the endpoints used in the stock project for the my frontend. Each documentation includes a description, HTTP details, and example template responses for the endpoint. 
 
