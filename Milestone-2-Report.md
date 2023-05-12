@@ -1,4 +1,8 @@
-## 1. Executive Summary
+## 1. Executive Summary,
+ # 1. Meeting Notes Related to Practice App 
+ *  [Meeting 9](https://github.com/bounswe/bounswe2023group8/wiki/Meeting-%239)
+  * [Meeting 10](https://github.com/bounswe/bounswe2023group8/wiki/Meeting-%2310)
+
 
 ## 2. Individual Contribution Reports
 * [Sude Konyalıoğlu](https://github.com/bounswe/bounswe2023group8/wiki/Individual-Contribution-Report-(Sude-Konyal%C4%B1o%C4%9Flu))
