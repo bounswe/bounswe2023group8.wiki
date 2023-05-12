@@ -279,7 +279,7 @@ You can check out the `StocksAPI - Bahadir` folder in our Postman API Collection
 
 ## Template Project
 
-<img align="right" alt="" src="https://github.com/bounswe/bounswe2023group8/assets/70794329/08ec6831-1804-4a7a-b233-df5089b33058" height="370" />
+<img align="right" alt="" src="https://github.com/bounswe/bounswe2023group8/assets/70794329/08ec6831-1804-4a7a-b233-df5089b33058" height="400" />
 
 I developed a highly beneficial template demo project within the Spring Boot backend segment. This project served as a reference for our team members, providing them with readily available template code that significantly aided their backend development process.
 
