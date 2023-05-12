@@ -8,6 +8,7 @@
 * [Add New Repository Labels for Project Development](https://github.com/bounswe/bounswe2023group8/issues/120)
 * [Meeting 10 Notes](https://github.com/bounswe/bounswe2023group8/issues/121)
 * [Add Branching and Version Control Guideline Page](https://github.com/bounswe/bounswe2023group8/issues/122)
+  - [Related Wiki Page](https://github.com/bounswe/bounswe2023group8/wiki/Branching-Model)
 * [Add Global Exception Control to Backend Project](https://github.com/bounswe/bounswe2023group8/issues/125)
   - [Related Pull Request](https://github.com/bounswe/bounswe2023group8/pull/140)
 * [Configure Swagger API Documentation for the Backend](https://github.com/bounswe/bounswe2023group8/issues/141)
