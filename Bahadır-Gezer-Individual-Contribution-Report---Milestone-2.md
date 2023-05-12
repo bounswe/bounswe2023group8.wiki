@@ -18,6 +18,8 @@
 * [Add Stocks Feature Frontend React Code](https://github.com/bounswe/bounswe2023group8/issues/159)
   - [Related Pull Request](https://github.com/bounswe/bounswe2023group8/pull/160)
 * [Create Individual Contribution Report](https://github.com/bounswe/bounswe2023group8/issues/161)
+* [Fix Merge Request Overwritten Code](https://github.com/bounswe/bounswe2023group8/issues/174)
+  -[Related Pull Request](https://github.com/bounswe/bounswe2023group8/issues/175)
 
 ##  External API
 
