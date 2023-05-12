@@ -1,3 +1,7 @@
+##  Introduction
+
+This milestone was though since every group member had a lot of tasks to do. Despite all, we managed to create a cumulative work thanks to our method at which we divided whole job into individual small chunks of jobs. I'm working as a front end developer for 2 years, so the layout of the user interface is created by me. I also helped my friends to create user interfaces of their pages. I had never used Java Spring when we started this project so I want the team to choose JavaScript as the backend technology. However, Java Spring was final decision. I started to study on it and created a smoothly working backend. 
+
 ##  Issues Related to the Practice Application
 
 * [Practice App Design #113](https://github.com/bounswe/bounswe2023group8/issues/113)
