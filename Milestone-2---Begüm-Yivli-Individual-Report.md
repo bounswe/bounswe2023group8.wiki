@@ -22,6 +22,14 @@ I have created 2 functions, including one GET request and one POST request. Thes
 
 ![getAllFavouriteWords](https://github.com/bounswe/bounswe2023group8/assets/88006241/b5449920-857d-47cb-81d8-5b32e517687a)
 
+### Sample Calls
+ADD FAVOURITE:
+
+![Transcript of the request and response of POST](https://github.com/bounswe/bounswe2023group8/assets/88006241/d2588f9d-41f0-4bc8-8a39-e924ea2414eb)
+
+GET ALL FAVOURITES:
+
+![Transcript of the request and response of GET](https://github.com/bounswe/bounswe2023group8/assets/88006241/14bb31dd-027b-49b4-a194-cc6b01028d05)
 
 ### Challenges
 It was very difficult for me to do this project in a short time because I did not know backend and frontend. I probably couldn't have done it without the help of my teammates. I felt pretty inadequate. Even though I learned something, I wish there was more support in the course.
