@@ -28,7 +28,8 @@ Fragment | Owner | Description
  5.Movies | [Ömer Faruk Çelik](https://github.com/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-About) | With this feature, users can easily access the most popular movies of the day. As you browse through the pages, you can view the poster, title, rating, and release date for each movie. This makes it easy to discover new films and keep up with the latest releases.
  6.Weather | [Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-About) | With this feature, users can search for the locations and save them to see the forecast information for that day in that location. This feature lets you to save the weather forecasts of the locations that you want most to visit.
  7.Astronomy | [Miraç Öztürk](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About) | The Astronomy API provides comprehensive access to a wealth of astronomical data. With this API, you can explore a vast collection of celestial objects, including stars, planets, asteroids, and galaxies. Effortlessly search for specific objects of interest and retrieve detailed information about their properties, such as distance, size, composition, and orbital characteristics.
- 7.IP | [Orkun Kılıç](https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-K%C4%B1l%C4%B1%C3%A7-About) | The IP API provides the IP and location details of the caller. With this API, we can retrieve detailed info about our user and we can save it if s/he approves.
+ 8.IP | [Orkun Kılıç](https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-K%C4%B1l%C4%B1%C3%A7-About) | The IP API provides the IP and location details of the caller. With this API, we can retrieve detailed info about our user and we can save it if s/he approves.
+ 9.Locations | [Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-About) | While using the feature, user can place a marker on the Google Map, which will return a list of addresses available around the coordinates of the marker. Then, the user can select one of these addresses and submit it under a title. Later, the user can access these stored addresses by doing a search by title.
 
 **Dictionary**
 <img width="1009" alt="Screenshot 2023-05-12 at 21 57 17" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/4a443416-fc40-4e3a-bff8-332912f9e683">
@@ -42,8 +43,13 @@ Fragment | Owner | Description
 **Movies**
 ![moviesapi](https://github.com/bounswe/bounswe2023group8/assets/79804837/dd31205c-6276-43f0-8881-7e912a3ecbf0)
 
-**Movies**
+**Weather**
 ![forecast](https://github.com/bounswe/bounswe2023group8/assets/88164767/f93517e3-d641-4c08-ad4e-c99293caa851)
+
+**Locations**
+
+<img width="1658" alt="image" src="https://github.com/bounswe/bounswe2023group8/assets/22966868/79dc06f1-6ba9-47f3-a157-6cdc7de2dc5d">
+
 
  ### 1.3.2. Practice App Guide
   * URL of practice app code and the tag
