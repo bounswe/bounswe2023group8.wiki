@@ -53,6 +53,15 @@ Finally, Zoom seamlessly integrates with other collaboration tools we use. But t
 Overall, Zoom has proven to be a valuable tool for our team meetings, providing effective communication, collaboration, and efficient information sharing. It helped close the physical distance between team members and contributed to the success of our project.
 
 ### 2.1.3. GitHub
+Our team has found GitHub to be an invaluable platform for our project, offering a host of features and benefits that enhance our collaboration and development process. Our GitHub repository acts as a comprehensive portfolio showcasing our progress and deliveries. It provides a central location where you can easily access information about our team, including our members and their roles, and the design and research we conduct, in the wiki section.
+
+One of the key benefits of GitHub is its issue tracking system, which allows us to effectively manage tasks and monitor progress. Through regularly updated issues, we can clearly set expectations for our project and assign specific tasks to team members. This helps us maintain transparency and accountability within our team.
+
+GitHub's version control features have been instrumental in the success of our project. We use Git's stable changes and branching capabilities to manage different aspects of our development. This keeps everyone working on the most up-to-date version of the codebase and allows for seamless collaboration between team members.
+
+Also, GitHub's user-friendly interface and great user interaction make it a preferred choice for us. It offers a seamless integration of version control and knowledge wiki, allowing us to combine these two important aspects in one place. This not only streamlines our workflow, but simplifies the process for both contributors and observers.
+
+Overall, GitHub has proven to be an essential tool for our team. Its comprehensive features, efficient task management and smooth version control have contributed significantly to the success of our project.
 
 ### 2.1.4. Spring Boot
 
