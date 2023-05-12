@@ -22,5 +22,22 @@ I have created 2 functions, including one GET request and one POST request. Thes
 
 ![getAll](https://github.com/bounswe/bounswe2023group8/assets/88164767/1a3dc450-f809-4dcb-ae04-0e2faf8547df)
 
+### Sample Calls
+POST Forecast:
+
+![post_req](https://github.com/bounswe/bounswe2023group8/assets/88164767/ff045233-daef-42f7-a48b-e309fa7b749f)
+
+GET All Forecast:
+
+![get_8081_req](https://github.com/bounswe/bounswe2023group8/assets/88164767/94b6045b-793a-4b83-8be0-a017d1d6dbb6)
+
+![get_8081_res](https://github.com/bounswe/bounswe2023group8/assets/88164767/c665647c-0455-4301-9aa6-2fdb4db724e4)
+
+EXTERNAL API: 
+
+![get_req](https://github.com/bounswe/bounswe2023group8/assets/88164767/95d493e9-0ba8-4cd5-bcce-10921811acc7)
+
+![get_res_1](https://github.com/bounswe/bounswe2023group8/assets/88164767/9055d0f6-b1ee-4ea0-99f5-5ed2eeee2381)
+
 ### Challenges
-It was really difficult for me to do this project. In a short time we are expected to learn and use both back-end and front-end programming accurately. I knew about front-end as I work part-time as a iOS developer, but even that is quite different when upcoming to new front-end tools. I probably couldn't have done it without the help of my teammates and many of my teammates was having worse times. I felt pretty inadequate and stressed because not only there is a responsibility, but it is frustrating to try to use something that I don't have any idea about. Even though I learned in the way, I wish there was more support in the course.
+It was really difficult for me to do this project. In a short time we are expected to learn and use both back-end and front-end programming accurately. I knew about front-end as I work part-time as a iOS developer, but even that is quite different when upcoming to new front-end tools. I probably couldn't have done it without the help of my teammates and many of my teammates were having worse times. I felt pretty inadequate and stressed because not only there is a responsibility to my teammates, but it is frustrating to try to use something that I don't have any idea about. Even though I learned in the way, I wish there was more support in the course so that we do not regret spending this much time in this course.
