@@ -28,6 +28,7 @@ Fragment | Owner | Description
  5.Movies | [Ömer Faruk Çelik](https://github.com/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-About) | With this feature, users can easily access the most popular movies of the day. As you browse through the pages, you can view the poster, title, rating, and release date for each movie. This makes it easy to discover new films and keep up with the latest releases.
  6.Weather | [Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-About) | With this feature, users can search for the locations and save them to see the forecast information for that day in that location. This feature lets you to save the weather forecasts of the locations that you want most to visit.
  7.Astronomy | [Miraç Öztürk](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About) | The Astronomy API provides comprehensive access to a wealth of astronomical data. With this API, you can explore a vast collection of celestial objects, including stars, planets, asteroids, and galaxies. Effortlessly search for specific objects of interest and retrieve detailed information about their properties, such as distance, size, composition, and orbital characteristics.
+ 7.IP | [Orkun Kılıç](https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-K%C4%B1l%C4%B1%C3%A7-About) | The IP API provides the IP and location details of the caller. With this API, we can retrieve detailed info about our user and we can save it if s/he approves.
 
 **Dictionary**
 <img width="1009" alt="Screenshot 2023-05-12 at 21 57 17" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/4a443416-fc40-4e3a-bff8-332912f9e683">
@@ -138,7 +139,7 @@ Overall, we faced these challenges because the project's subject matter and tool
 * [Bahadır Gezer](https://github.com/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-Individual-Contribution-Report---Milestone-2)
 * [Egemen Kaplan]()
 * [Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Individual-Contribution-Report-(Meri%C3%A7-Keskin))
-* [Orkun Mahir Kılıç]()
+* [Orkun Mahir Kılıç](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-2-Orkun-K%C4%B1l%C4%B1%C3%A7-Individual-Report)
 * [Sude Konyalıoğlu](https://github.com/bounswe/bounswe2023group8/wiki/Individual-Contribution-Report-(Sude-Konyal%C4%B1o%C4%9Flu))
 * [Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-Kucukcakiroglu's-Individual-Contribution-Report-for-Milestone-2)
 * [İbrahim Furkan Özçelik]()
