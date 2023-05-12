@@ -50,6 +50,8 @@ Fragment | Owner | Description
 
 <img width="1658" alt="image" src="https://github.com/bounswe/bounswe2023group8/assets/22966868/79dc06f1-6ba9-47f3-a157-6cdc7de2dc5d">
 
+**IP**
+<img width="1141" alt="Screenshot 2023-05-12 at 21 00 55" src="https://github.com/bounswe/bounswe2023group8/assets/29154729/a441f200-f446-41d7-9a00-28242b4e255b">
 
  ### 1.3.2. Practice App Guide
   * URL of practice app code and the tag
