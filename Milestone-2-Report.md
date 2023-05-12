@@ -145,7 +145,7 @@ Overall, we faced these challenges because the project's subject matter and tool
 * [Bahri Alabey](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-2-Bahri-Alabey-Individual-Report)
 * [Ömer Faruk Çelik]()
 * [Bahadır Gezer](https://github.com/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-Individual-Contribution-Report---Milestone-2)
-* [Egemen Kaplan]()
+* [Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan's-Individual-Contribution-Report-for-Milestone-2)
 * [Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Individual-Contribution-Report-(Meri%C3%A7-Keskin))
 * [Orkun Mahir Kılıç](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-2-Orkun-K%C4%B1l%C4%B1%C3%A7-Individual-Report)
 * [Sude Konyalıoğlu](https://github.com/bounswe/bounswe2023group8/wiki/Individual-Contribution-Report-(Sude-Konyal%C4%B1o%C4%9Flu))
