@@ -290,6 +290,8 @@ Within the template project, I implemented a total of 12 internal API endpoints.
 Furthermore, the entities within the template project make effective use of JPA mapping features, optimizing the interaction between the application and the database. This comprehensive template project has proven to be an invaluable resource, empowering our team members to accelerate their backend development by providing them with a solid foundation to build upon.
 
 
+## Challenges Faced
 
+The frontend part of the project was very challenging for me. I've never written React, and my experience with JavaScript is limited. Although, I breezed through the backend part, I got stuck while implementing the frontend. My lack of front-end knowledge actually caused my Stock feature to forgo some of its features. So much so that its name has changed to StocksAPI, from PortfolioAPI. Originally I wanted a portfolio management system with different users, portfolios, and stocks. However I realized that I didn't want to try to write this in React. 
 
 
