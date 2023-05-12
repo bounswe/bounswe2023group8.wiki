@@ -2,7 +2,7 @@
  
 ## 2. Summary of project and overall status
 
-## 3. Description of the basic functionality of your project 
+## 3. Basic functionality of the project 
 
 ## 4. Application Information
 
