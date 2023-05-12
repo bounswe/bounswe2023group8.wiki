@@ -20,6 +20,15 @@ I have created 2 functions, including one GET request and one POST request. Thes
 
 ![getMaxSearchedNumber](https://github.com/bounswe/bounswe2023group8/assets/110811440/3085778d-33b6-43c2-9702-ae2c1246d987)
 
+### Sample Calls
+* updateSearchCount
+
+![saveNumbers](https://github.com/bounswe/bounswe2023group8/assets/110811440/bc3e8a4f-688a-4765-85b9-42526bfab83e)
+
+* getMaxSearchedNumber
+
+![getmax](https://github.com/bounswe/bounswe2023group8/assets/110811440/1994fbd0-2648-4691-a20b-80f5cd4b1b07)
+
 
 ### Challenges
 Since I was not familiar with spring boot framework, it was a big challenge but also an opportunity for me to learn. I tried to do my best work.
