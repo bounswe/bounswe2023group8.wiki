@@ -281,15 +281,14 @@ You can check out the `StocksAPI - Bahadir` folder in our Postman API Collection
 
 <img align="right" alt="" src="https://github.com/bounswe/bounswe2023group8/assets/70794329/08ec6831-1804-4a7a-b233-df5089b33058" height="350" />
 
-I also created a template demo project in the Spring Boot backend part. I liberally created entities and example endpoints so that our project members had some template code to base their backend code upon. 
+I developed a highly beneficial template demo project within the Spring Boot backend segment. This project served as a reference for our team members, providing them with readily available template code that significantly aided their backend development process.
 
-This template project has two entities `Post` and `User`. Each entity has its related repository, model, DTO (Data Transfer Object), service and controller layer codes. 
+The template project comprises two essential entities: Post and User. Each entity is accompanied by its corresponding repository, model, DTO (Data Transfer Object), service, and controller layer codes. To facilitate data storage, the template project utilizes a local H2 database to store information related to Post and User.
 
-The template project uses a local H2 database to save `Post` and `User` information. 
+Within the template project, I implemented a total of 12 internal API endpoints. These endpoints are diligently documented in [Postman](https://documenter.getpostman.com/view/27173951/2s93ecwAS8#d40b8b2b-6642-4075-b62b-e33e51ffbe16), conveniently organized under the `demo` folder. Both in Postman and in the source code, each endpoint is thoroughly indexed for easy reference.
 
-The template project has a total of 12 internal API endpoints. These endpoints are also documented in Postman under the `demo` folder. Each endpoint is also indexed both in postman and in the source code. 
+Furthermore, the entities within the template project make effective use of JPA mapping features, optimizing the interaction between the application and the database. This comprehensive template project has proven to be an invaluable resource, empowering our team members to accelerate their backend development by providing them with a solid foundation to build upon.
 
-The entities also utilize the JPA mapping features. 
 
 
 
