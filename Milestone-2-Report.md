@@ -25,6 +25,7 @@ Fragment | Owner | Description
  2.Number Fact |  | Our project aims to present a new way to aggregate information. But learning doesn't have to be a boring process. This functionality presents a fun way to learn about numbers. The user can search for various fun facts about numbers and see the most searched number.
 3.Wikidata | [Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About) | This functionality allow user reach to Wikidata information. User can search for an entity either via name or id, easily see the properties of an entity vie clean user interface, recursively search for entities which are property values of another, and save the entity to bookmarks to later looks.
 
+**Wikidata**
 <img width="1792" alt="Screenshot 2023-05-12 at 21 49 30" src="https://github.com/bounswe/bounswe2023group8/assets/61244299/5a4d8da9-bb2e-48a3-918b-03debbe2f64b">
 
  ### 1.3.2. Practice App Guide
