@@ -1,5 +1,5 @@
 ## 1. Executive Summary,
- # 1. Meeting Notes Related to Practice App 
+ ### 1.a Meeting Notes Related to Practice App 
  *  [Meeting 9](https://github.com/bounswe/bounswe2023group8/wiki/Meeting-%239)
   * [Meeting 10](https://github.com/bounswe/bounswe2023group8/wiki/Meeting-%2310)
 
