@@ -28,15 +28,17 @@ Considering the significant amount of pull requests, issues, and merges, becomin
 
 ### 2.1.1. Discord
 
-### 2.1.2. GitHub
+### 2.1.2. Zoom
 
-### 2.1.3. Spring Boot
+### 2.1.3. GitHub
 
-### 2.1.4. React.js
+### 2.1.4. Spring Boot
 
-### 2.1.5. Postman
+### 2.1.5. React.js
 
-### 2.1.6. Docker
+### 2.1.6. Postman
+
+### 2.1.7. Docker
 
 ## 2.2. Evaluation of Processes
  
