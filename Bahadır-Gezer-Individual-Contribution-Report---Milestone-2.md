@@ -281,6 +281,28 @@ You can check out the `StocksAPI - Bahadir` folder in our Postman API Collection
 
 [Postman Documentation](https://documenter.getpostman.com/view/27173951/2s93ecwAS8)
 
+## Unit Tests
+
+Certainly! Here are the descriptions for the tests that have been written:
+
+1. `testGetEveryStockData`: This test verifies the behavior of the `getEveryStockData` endpoint in the `StockController`. It mocks the `findEveryStock` method of the `StockService` to return a list of `StockDto`. It then calls the endpoint and asserts that the response status code is `HttpStatus.OK` and the response body matches the expected list of `StockDto`.
+
+2. `testGetEveryStockDataEmptyList`: This test verifies the behavior of the `getEveryStockData` endpoint when the list of `StockDto` is empty. It mocks the `findEveryStock` method of the `StockService` to return an empty list. It calls the endpoint and asserts that the response status code is `HttpStatus.NO_CONTENT` and the response body is `null`.
+
+3. `testGetStockByIdLatest`: This test verifies the behavior of the `getStockById` endpoint when requesting the latest stock data. It mocks the `findLatestStockBySymbol` method of the `StockService` to return a `StockDto`. It calls the endpoint with the `latest` parameter set to `true` and asserts that the response status code is `HttpStatus.OK` and the response body matches the expected `StockDto`.
+
+4. `testGetStockByIdNotLatest`: This test verifies the behavior of the `getStockById` endpoint when requesting stock data that is not the latest. It mocks the `findStockBySymbol` method of the `StockService` to return a `StockDto`. It calls the endpoint with the `latest` parameter set to `false` and asserts that the response status code is `HttpStatus.OK` and the response body matches the expected `StockDto`.
+
+5. `testGetStockByIdNotFound`: This test verifies the behavior of the `getStockById` endpoint when the requested stock data is not found. It mocks the `findLatestStockBySymbol` method of the `StockService` to return `null`. It calls the endpoint and asserts that the response status code is `HttpStatus.NOT_FOUND` and the response body is `null`.
+
+6. `testSearchStock`: This test verifies the behavior of the `searchStock` endpoint. It mocks the `searchStockData` method of the `StockService` to return a map of stock symbols and corresponding lists of `StockDto`. It calls the endpoint with a keyword and asserts that the response status code is `HttpStatus.OK` and the response body matches the expected map of stock data.
+
+7. `testSearchStockNoContent`: This test verifies the behavior of the `searchStock` endpoint when no stock data is found. It mocks the `searchStockData` method of the `StockService` to return an empty map. It calls the endpoint with a keyword and asserts that the response status code is `HttpStatus.NO_CONTENT` and the response body is an empty map.
+
+8. `testAutocompleteStockInfo`: This test verifies the behavior of the `autocompleteStockInfo` endpoint. It mocks the `autoComplete` method of the `StockService` to return a list of `StockAutocompleteInfoDto`. It calls the endpoint with a keyword and asserts that the response status code is `HttpStatus.OK` and the response body matches the expected list of `StockAutocompleteInfoDto`.
+
+9. `testAutocompleteStockInfoNoContent`: This test verifies the behavior of the `autocompleteStockInfo` endpoint when no autocomplete information is found. It mocks the `autoComplete` method of the `StockService` to return an empty list. It calls the endpoint with a keyword and asserts that the response status code is `HttpStatus.NO_CONTENT` and the response body is an empty list.
+
 ## Template Project
 
 <img align="right" alt="" src="https://github.com/bounswe/bounswe2023group8/assets/70794329/08ec6831-1804-4a7a-b233-df5089b33058" height="400" />
