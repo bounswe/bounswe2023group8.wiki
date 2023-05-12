@@ -27,6 +27,7 @@ Considering the significant amount of pull requests, issues, and merges, becomin
 ## 2.1. Evaluation of Tools
 
 ### 2.1.1. Discord
+Although Discord is not our main communication platform, it has helped us a lot, especially when helping each other and communicating with the teaching assistant. We've created multiple text channels on Discord for a variety of purposes, including sharing research materials, participating in general conversations, and even having casual discussions during team meetings. Discord has proven to be a valuable communication tool due to its user-friendly nature and the fact that many of us are already familiar with its functionality. One of its particularly useful features was the ability to create separate text channels and multiple audio channels within the same group, allowing screen sharing so we could all watch while someone was showing something. In addition, thanks to its mobile application, it also provided the opportunity to communicate with our friends who did not have access to a computer at that time. Thanks to the notification and mention features, we were able to reach each other whenever we needed. Thanks to the file sharing feature, we shared code snippets from time to time. In summary, using discord has greatly increased our productivity.
 
 ### 2.1.2. Zoom
 
