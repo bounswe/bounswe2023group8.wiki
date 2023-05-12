@@ -283,8 +283,6 @@ You can check out the `StocksAPI - Bahadir` folder in our Postman API Collection
 
 ## Unit Tests
 
-Certainly! Here are the descriptions for the tests that have been written:
-
 1. `testGetEveryStockData`: This test verifies the behavior of the `getEveryStockData` endpoint in the `StockController`. It mocks the `findEveryStock` method of the `StockService` to return a list of `StockDto`. It then calls the endpoint and asserts that the response status code is `HttpStatus.OK` and the response body matches the expected list of `StockDto`.
 
 2. `testGetEveryStockDataEmptyList`: This test verifies the behavior of the `getEveryStockData` endpoint when the list of `StockDto` is empty. It mocks the `findEveryStock` method of the `StockService` to return an empty list. It calls the endpoint and asserts that the response status code is `HttpStatus.NO_CONTENT` and the response body is `null`.
