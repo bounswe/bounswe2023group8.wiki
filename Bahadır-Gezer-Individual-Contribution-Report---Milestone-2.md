@@ -270,3 +270,11 @@ These are the endpoints used in the stock project for the my frontend. Each docu
   "path": "string"
 }
 ```
+
+## Sample Calls
+
+You can check out the `StocksAPI - Bahadir` folder in our Postman API Collection Documentation. The folder includes 4 endpoints. These are endpoints in the Practice App spring backend application. To check out the codes for each endpoint, search the endpoint indexes in the project files. For example if you search for `S3` in our source code, you will find the code for `S3: Search All Stock Data By Keyword`. 
+
+[Postman Documentation](https://documenter.getpostman.com/view/27173951/2s93ecwAS8)
+
+
