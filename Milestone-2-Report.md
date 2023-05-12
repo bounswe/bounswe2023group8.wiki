@@ -20,6 +20,8 @@ Considering the significant amount of pull requests, issues, and merges, becomin
 
    1. Dictionary: Thanks to the API I've implemented, users can view different meanings and types when they search for words. They can also add the words they want to favorites and view the words they have added to the favourites. Our application connects with this API and offers the ability to add and display favorite words as a new feature.
    2. Number Fact: Our project aims to present a new way to aggregate information. But learning doesn't have to be a boring process. This functionality presents a fun way to learn about numbers. The user can search for various fun facts about numbers and see the most searched number.
+![screenshot](https://github.com/bounswe/bounswe2023group8/assets/110811440/d8953894-0f04-48a9-b78a-ab6a1fc0e392)
+
    3. Wikidata: This functionality allow user reach to Wikidata information. User can search for an entity either via name or id, easily see the properties of an entity vie clean user interface, recursively search for entities which are property values of another, and save the entity to bookmarks to later looks.
 <img width="1792" alt="Screenshot 2023-05-12 at 21 49 30" src="https://github.com/bounswe/bounswe2023group8/assets/61244299/5a4d8da9-bb2e-48a3-918b-03debbe2f64b">
 
@@ -31,10 +33,6 @@ Considering the significant amount of pull requests, issues, and merges, becomin
   * Any information we may need to test your application
   * Instructions for building the application with docker
   * API URL (the URL should take us to a documented API)
-
- ### 1.3.2. Links to meeting notes
-  * [Meeting 9](https://github.com/bounswe/bounswe2023group8/wiki/Meeting-%239)
-  * [Meeting 10](https://github.com/bounswe/bounswe2023group8/wiki/Meeting-%2310)
 
 # 2. Lessons Learned
 
@@ -84,13 +82,20 @@ Postman is an essential tool in our project workflow, providing us with a compre
 Throughout the semester, we adhered to a consistent communication plan for the development and planning of our practice project. Following the spring break, we scheduled weekly meetings on either Discord or Zoom, ensuring regular discussions about project progress and upcoming tasks. Before each meeting, we prepared an agenda, establishing a structured plan for our discussions. Our meetings began by reviewing the previous week's work and assessing the project's current status. To enhance collaboration and visualization, we utilized Discord's screen-sharing feature when needed, allowing us to work together on tasks requiring joint effort. To maintain comprehensive documentation, one team member took meeting notes, which were subsequently uploaded to our GitHub repository for easy access. These team meetings played a pivotal role in making crucial project decisions, such as the selection of technologies to be employed. Additionally, we fostered a supportive environment where we actively shared knowledge and provided assistance to overcome challenges. To promote collaborative learning, we organized coding sessions where we coded and learned together as a team.
 
 ### 2.2.2. Questions to TA Using Discord
+When we had questions or uncertainties about our assignments or completed work, we had the support and accessibility of our teaching assistant and teacher to address our concerns and provide clarifications. We often reached out to them through our Discord channel for guidance. After these discussions, we implemented the necessary changes and updates in our project in line with the feedback we received from our teaching assistant.
+For example; We consulted about the structure of the diagrams for Milestone 1. For Milestone 2, we misunderstood the practice app structure at first, then Alper teacher helped us to do it right by clearly explaining the requirements. The feedback we've received this term to all assistants and Suzan teacher has been more general, but has provided us with helpful tips to further our project.
 
 ### 2.2.3. Issue Creation and Management
 Our team effectively used GitHub's issue management system for our project and used a variety of features to improve task tracking and streamline our progress. A notable addition is the assignment of specific reviewers to each issue to ensure that tasks receive appropriate attention and feedback. Additionally, we have implemented colored labels based on different criteria such as type, status, priority and effort to provide quick visual clues and facilitate efficient issue management.
 
 These features have greatly improved the structure and efficiency of our task management process on GitHub. Leveraging custom reviewers, color labels, and the standard issue template, we've created a well-structured workflow that caters specifically to our project's needs. This allows us to effectively monitor and manage our progress while ensuring consistency and accountability within our team.
 
-### 2.2.4. Pull Request Creation and Management
+### 2.2.4. Links to meeting notes
+  * [Meeting 9](https://github.com/bounswe/bounswe2023group8/wiki/Meeting-%239)
+  * [Meeting 10](https://github.com/bounswe/bounswe2023group8/wiki/Meeting-%2310)
+
+
+### 2.2.5. Pull Request Creation and Management
 
 ## 2.3. Challenges
 
