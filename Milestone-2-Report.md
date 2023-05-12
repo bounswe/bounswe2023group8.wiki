@@ -66,6 +66,7 @@ Initially, we conducted a thorough evaluation of front-end development options, 
 ## 2.2. Evaluation of Processes
  
 ### 2.2.1. Team Meetings
+Throughout the semester, we adhered to a consistent communication plan for the development and planning of our practice project. Following the spring break, we scheduled weekly meetings on either Discord or Zoom, ensuring regular discussions about project progress and upcoming tasks. Before each meeting, we prepared an agenda, establishing a structured plan for our discussions. Our meetings began by reviewing the previous week's work and assessing the project's current status. To enhance collaboration and visualization, we utilized Discord's screen-sharing feature when needed, allowing us to work together on tasks requiring joint effort. To maintain comprehensive documentation, one team member took meeting notes, which were subsequently uploaded to our GitHub repository for easy access. These team meetings played a pivotal role in making crucial project decisions, such as the selection of technologies to be employed. Additionally, we fostered a supportive environment where we actively shared knowledge and provided assistance to overcome challenges. To promote collaborative learning, we organized coding sessions where we coded and learned together as a team.
 
 ### 2.2.2. Questions to TA Using Discord
 
