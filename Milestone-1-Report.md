@@ -683,7 +683,7 @@ We opened a group drive on Google and stored our deliverable drafts, meeting not
 
 [Bahri Alabey](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-Individual-Contribution-Report)<br>
 [Ömer Faruk Çelik](https://github.com/bounswe/bounswe2023group8/wiki/%C3%96mer-Faruk-%C3%87elik-Individual-Contribution-Report)<br>
-[Bahadır Gezer](https://github.com/bounswe/bounswe2023group8/wiki/Bahad%C4%B1r-Gezer-Individual-Contribution-Report)<br>
+[Bahadır Gezer](https://github.com/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-Individual-Contribution-Report---Milestone-1)<br>
 [Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-Individual-Contribution-Report)<br>
 [Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-Individual-Contribution-Report)<br>
 [Orkun Kılıç](https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-Kilic-Individual-Report)<br>
