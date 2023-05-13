@@ -51,14 +51,54 @@ Fragment | Owner | Description
 <img width="1658" alt="image" src="https://github.com/bounswe/bounswe2023group8/assets/22966868/79dc06f1-6ba9-47f3-a157-6cdc7de2dc5d">
 
 **IP**
+
 <img width="1141" alt="Screenshot 2023-05-12 at 21 00 55" src="https://github.com/bounswe/bounswe2023group8/assets/29154729/a441f200-f446-41d7-9a00-28242b4e255b">
 
  ### 1.3.2. Practice App Guide
   * URL of practice app code and the tag
-  * URL of your application that was deployed with docker
-  * Any information we may need to test your application
-  * Instructions for building the application with docker
-  * API URL (the URL should take us to a documented API)
+  * Access our app from: http://bunchup.com.tr
+  * Access the Swagger documentation of our API from: http://bunchup.com.tr/swagger-ui/index.html
+
+ #### Instructions for Building the Application with Docker
+
+  * First of all you need to make sure that you have "docker" and "git" installed on your system. 
+
+Amazon Linux 2(CentOS):
+  
+`yum install git docker`
+
+Mac: 
+
+`brew install git`
+
+`brew cask install docker`
+
+
+
+  * Then install "docker-compose" by using these next 2 commands check whether it is installed correctly or not by using the 3rd command:
+
+`sudo curl -L https://github.com/docker/compose/releases/latest/download/docker-compose-$(uname -s)-$(uname -m) -o /usr/local/bin/docker-compose`
+
+`sudo chmod +x /usr/local/bin/docker-compose`
+
+`docker-compose version`
+
+  * Go to a folder, where you would like to keep the repository and clone the repository.
+
+`git clone https://github.com/bounswe/bounswe2023group8.git`
+
+  * Go to the folder where the main "docker-compose.yml" resides.
+
+`cd practice-app`
+
+  * First make sure that docker service is running. This command may differ from system to system.
+
+`sudo service docker start`
+
+  * Finally run the application.
+
+`sudo docker-compose up`
+
 
 # 2. Lessons Learned
 
