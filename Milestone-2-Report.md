@@ -55,7 +55,7 @@ Fragment | Owner | Description
 <img width="1141" alt="Screenshot 2023-05-12 at 21 00 55" src="https://github.com/bounswe/bounswe2023group8/assets/29154729/a441f200-f446-41d7-9a00-28242b4e255b">
 
  ### 1.3.2. Practice App Guide
-  * URL of practice app code and the tag
+  * Project Code: https://github.com/bounswe/bounswe2023group8.git tag: [Group8-Practice-App-Release-v.0.2](https://github.com/bounswe/bounswe2023group8/releases/tag/Group8-Practice-App-Release-v.0.2)
   * Access our app from: http://bunchup.com.tr
   * Access the Swagger documentation of our API from: http://bunchup.com.tr/swagger-ui/index.html
 
@@ -72,8 +72,6 @@ Mac:
 `brew install git`
 
 `brew cask install docker`
-
-
 
   * Then install "docker-compose" by using these next 2 commands check whether it is installed correctly or not by using the 3rd command:
 
