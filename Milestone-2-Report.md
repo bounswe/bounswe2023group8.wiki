@@ -110,6 +110,14 @@ Also we've been able to create automatic documentation using Postman. Here is ou
 
 ### 2.1.7. Docker
 
+We dockerized our project by creating an image for each part of our project(Front-end and Back-end). We pushed these images to AWS ECR. Then, created an EC2 instance, setup its environment for building docker, pulled both images to this EC2 instance and used docker-compose to run these images together. 
+
+<img width="1673" alt="image" src="https://github.com/bounswe/bounswe2023group8/assets/22966868/fb93b0b9-4edf-412d-96fd-4b72a6f2c58d">
+
+<img width="1679" alt="image" src="https://github.com/bounswe/bounswe2023group8/assets/22966868/71558fb3-6e61-4338-b7cf-359c9f9f96e8">
+
+
+
 ## 2.2. Evaluation of Processes
  
 ### 2.2.1. Team Meetings
