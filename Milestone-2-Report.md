@@ -110,13 +110,9 @@ Also we've been able to create automatic documentation using Postman. Here is ou
 
 ### 2.1.7. Docker
 
-We dockerized our project by creating an image for each part of our project(Front-end and Back-end). We pushed these images to AWS ECR. Then, created an EC2 instance, setup its environment for building docker, pulled both images to this EC2 instance and used docker-compose to run these images together. 
+Docker is beneficial with how it allows us to build, test and deploy our application quickly. It also assures us that if our dockerized application runs correctly, we can deploy and run it on any environment we want. However, reaching this point has been real challenge because we didn't know much about it and we didn't really understand what purpose it fulfills initially. We made some mistakes on the first version of our dockerization process and deployed it in a way that doesn't really use the docker for what it is intended, even though our dockerized app ran correctly on EC2. After much struggle, we managed to create a dockerization process so that our application can be deployed and built whenever we want without really caring for whether it is up-to-date or not, because our process ensures it will be up-to-date. 
 
-<img width="1673" alt="image" src="https://github.com/bounswe/bounswe2023group8/assets/22966868/fb93b0b9-4edf-412d-96fd-4b72a6f2c58d">
-
-<img width="1679" alt="image" src="https://github.com/bounswe/bounswe2023group8/assets/22966868/71558fb3-6e61-4338-b7cf-359c9f9f96e8">
-
-
+We noticed that building our skills for docker might be a little hard because its something that is done only once during the development of a project. Once the dockerization process is ready, there is hardly and reason to configure it again unless the structure of the project changes in a major way. And just as a guess, this might be why it seems hard to find correct documentation for very specific steps that could be used in the process.
 
 ## 2.2. Evaluation of Processes
  
