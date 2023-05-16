@@ -41,6 +41,8 @@ There are resources across the web that are distributed across multiple websites
   - [Meeting 6](https://github.com/bounswe/bounswe2023group8/wiki/Meeting-%236)
   - [Meeting 7](https://github.com/bounswe/bounswe2023group8/wiki/Meeting-%237)
   - [Meeting 8](https://github.com/bounswe/bounswe2023group8/wiki/Meeting-%238)
+  - [Meeting 9](https://github.com/bounswe/bounswe2023group8/wiki/Meeting-%239)
+  - [Meeting 10](https://github.com/bounswe/bounswe2023group8/wiki/Meeting-%2310)
 
 ## Templates
   - [Meetings Template](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-Meetings)
