@@ -46,8 +46,7 @@
   - [Research Template](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-research)
   - [Personal Information Template](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-Personal-Information)
   - [Requirements Template](https://github.com/bounswe/bounswe2023group8/wiki/Requirements-Template)
-
-
+  - [Lab Report Template](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Template)
 
 </details>
 
