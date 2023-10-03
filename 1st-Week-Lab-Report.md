@@ -19,6 +19,7 @@
 ## Participants
 
 | Name | Participation |
+| --- | --- |
 | Bahadır Gezer | ✅ |
 | Hasan Baki Küçükçakıroğlu | ✅ |
 | Egemen Kaplan | ✅ |
