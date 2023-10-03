@@ -3,6 +3,14 @@
 [:house: Home](https://github.com/bounswe/bounswe2023group8/wiki) 
 
 <details open>
+  <summary> 🖇️ Lab Reports </summary>
+  
+  - [1st Week](https://github.com/bounswe/bounswe2023group8/wiki/1st-Week-Lab-Report)
+
+</details>
+
+
+<details open>
   <summary>🗄️ Project</summary>
 
   - [**Milestone 1 Report❗** ](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report) 
