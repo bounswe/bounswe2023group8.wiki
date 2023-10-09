@@ -7,5 +7,5 @@ We adopted a meticulous approach to the creation of sequence diagrams, ensuring 
 ![Screenshot (30)](https://user-images.githubusercontent.com/123721259/230771410-d102e182-ea35-428b-ab17-2d6820040695.png)
 ![Screenshot (31)](https://user-images.githubusercontent.com/123721259/230771413-39bc2226-f838-4ffe-8004-2f35258d2816.png)
 ![Screenshot (32)](https://user-images.githubusercontent.com/123721259/230771416-d0e7c2c5-d782-41f4-859a-58d070e67c35.png)
-![Screenshot (33)](https://user-images.githubusercontent.com/123721259/230771421-f3b05a7b-26f6-465e-b950-eec9a346ba4a.png)
+<img width="1154" alt="image" src="https://github.com/bounswe/bounswe2023group8/assets/22966868/cd36ce0e-8aa6-4453-a4ed-c4a3e969533b">
 ![Screenshot (34)](https://user-images.githubusercontent.com/123721259/230771424-cbbdb7a5-cefe-467b-b532-6735b4fbf776.png)
