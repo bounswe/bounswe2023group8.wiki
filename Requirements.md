@@ -28,6 +28,7 @@ You can find more details about these under item "1.2.1 Content"
          * 1.1.1.2.1 Login by giving the following information: email and password or username and password.
          * 1.1.1.2.2 Logout.
          * 1.1.1.2.3 Update their passwords.
+         * 1.1.1.2.4 Reset their passwords using 'Forgot Password?' option.
 
    * <h4>1.1.2 Account</h4>
 
@@ -42,7 +43,7 @@ You can find more details about these under item "1.2.1 Content"
    * <h4>1.1.3 User-to-User Interactions</h4>
 
       Users shall be able to:
-      * 1.1.3.1 View other users profiles' and see their publicly viewable data such as their public posts(posts they created in public IAs), names of their public and invite-only IAs, users that they follow and tags that they are interested in.
+      * 1.1.3.1 View other users profiles' and see their publicly viewable data such as their public posts(posts they created in public IAs), names of their public and invite-only IAs, followers, followings, and tags that they are interested in.
       * 1.1.3.2 Follow other users on the platform.
       * 1.1.3.3 Vote on other users based on their profile, behaviour and activity on the platform which will affect the target's reputation scores (See "1.2.3.2 Reputation system")
 
@@ -85,7 +86,7 @@ You can find more details about these under item "1.2.1 Content"
         * 1.2.1.1.1 Shall have a title
         * 1.2.1.1.2 Shall have a main body that consists of only a main non-empty link, that is the target of the post in question, and an optional text for the creator to comment on this target link or describe it.      
         * 1.2.1.1.3 Shall contain required relevant metadata: 
-           * At least one semantic label(tag) that utilizes the man tagging system on the platform, which uses [Wikidata](https://www.wikidata.org/) knowledge base (See "1.2.3.1 Tags")  
+           * At least one semantic label(tag) that utilizes the tagging system on the platform, which uses [Wikidata](https://www.wikidata.org/) knowledge base (See "1.2.3.1 Tags")  
            * Source - Which source of media does this link originate from?
            * Creator - Either a person(author, photographer etc.) or an entity in accordance with the utilized tagging system.
            * Creation date
@@ -147,16 +148,16 @@ You can find more details about these under item "1.2.1 Content"
    * <h4>1.2.4 Reporting and Moderation</h4>
        
      The system shall have two distinct dashboards to review reported content and users.
-     * 1.2.4.1 Moderative Dashboard available to IA moderators shall grant abilities for:
-        * 1.2.4.1.1 Removing inappropriate posts from the IA temporarily or permanently.
-        * 1.2.4.1.2 Warning users that create such inappropriate posts or misbehave under comment sections.
+     * 1.2.4.1 Moderation Dashboard available to IA moderators shall grant abilities for:
+        * 1.2.4.1.1 Removing inappropriate posts from the IA.
+        * 1.2.4.1.2 To warn users that create such inappropriate posts or misbehave under comment sections.
         * 1.2.4.1.3 Banning users from the IA temporarily or permanently.
-        * 1.2.4.1.4 Reporting issues to System Administrators in case these issues require actions outside the scope of the Moderative Dashboard.
+        * 1.2.4.1.4 Reporting issues to System Administrators in case these issues require actions outside the scope of the Moderation Dashboard.
 
-     * 1.2.4.2 Administrative Dashboard available to System Administrators shall grant abilities for: 
-        * 1.2.4.2.1 Removing inappropriate posts or IAs from the platform temporarily or permanently.
+     * 1.2.4.2 Administration Dashboard available to System Administrators shall grant abilities for: 
+        * 1.2.4.2.1 Removing inappropriate posts or IAs from the platform.
         * 1.2.4.2.2 Warning users that create such inappropriate posts or misbehave under comment sections.
-        * 1.2.4.2.3 Banning users from the platform temporarily or permanently.
+        * 1.2.4.2.3 Banning users from the platform.
          
    * <h4>1.2.5 Account Management</h4>
 
@@ -177,22 +178,18 @@ You can find more details about these under item "1.2.1 Content"
       * 2.1.2 The web version of the application shall be compatible with commonly used web browsers, including Google Chrome, Mozilla Firefox, and Safari.
       * 2.1.3 The Android version of the application shall be compatible with Android 5.0 and higher.
 
-   * <h4>2.2 Supported Languages </h4>
 
-      * 2.2.1 Application shall support English and Turkish languages.
-      * 2.2.2 The application shall provide a language switch option in the user interface, allowing users to switch between supported languages.
+   * <h4>2.2 Security </h4>
 
-   * <h4>2.3 Security </h4>
+      * 2.2.1 User authorization information shall be encrypted.
+      * 2.2.2 The application shall implement strong password requirements and provide guidance to users on creating secure passwords.
 
-      * 2.3.1 User authorization information shall be encrypted.
-      * 2.3.2 The application shall implement strong password requirements and provide guidance to users on creating secure passwords.
+   * <h4>2.3 Privacy and Ethical Considerations </h4>
 
-   * <h4>2.4 Privacy and Ethical Considerations </h4>
+      * 2.3.1 The platform shall protect personal information and contact information, adherence to copyrights, and licensing considerations; according to [GDPR](https://gdpr-info.eu/)/[KVKK](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5) rules.
+      * 2.3.2 The application shall have a concrete "Community Guidelines" to bring Users and System Administrators on the same page in terms of appropriate content and behavior allowed on the platform.
 
-      * 2.4.1 The platform shall protect personal information and contact information, adherence to copyrights, and licensing considerations; according to [GDPR](https://gdpr-info.eu/)/[KVKK](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5) rules.
-      * 2.4.2 The application shall have a concrete "Community Guidelines" to bring Users and System Administrators on the same page in terms of appropriate content and behavior allowed on the platform.
+   * <h4>2.4 Restricted Content </h4>
 
-   * <h4>2.5 Restricted Content </h4>
-
-      * 2.5.1 Adult content should have age restrictions.
-      * 2.5.2 Application shall not contain criminal content and gore.
+      * 2.4.1 Adult content should have age restrictions.
+      * 2.4.2 Application shall not contain criminal content and gore.
