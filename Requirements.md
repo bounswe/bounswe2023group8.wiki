@@ -51,12 +51,12 @@ You can find more details about these under item "1.2.1 Content"
       Users shall be able to interact with the platform via:
 
       * 1.1.4.1 Posts: (See "1.2.1.1 Posts")
-         * 1.1.4.1.1 Creating a post by providing a title, a main link that this post refers to, a description, tags that the post relates to defined by [Wikidata](https://www.wikidata.org/), and optionally: original source of the provided link, publication date of the original source, geolocation of the subject in accordance with [W3C Recommendation standards](https://www.w3.org/TR/geolocation/), fact-checking status, and purpose of the post.
+         * 1.1.4.1.1 Creating a post by providing a title, a main link that this post refers to, a description, tags that the post relates to defined by [Wikidata](https://www.wikidata.org/), original source of the provided link, and optionally: publication date of the original source, geolocation of the subject in accordance with [W3C Recommendation standards](https://www.w3.org/TR/geolocation/), fact-checking status, and purpose of the post.
          * 1.1.4.1.2 Editing fields of their own post.
          * 1.1.4.1.3 Commenting on a post.
          * 1.1.4.1.4 Down/Upvoting a post.
          * 1.1.4.1.5 Reporting inappropriate posts to IA moderators. (See "1.1.4.2.7" for more info in Moderators)
-         * 1.1.4.1.6 Annotating their own posts in order to give more detailed information about certain parts of these posts (See "1.2.1.4 Annotations")
+         * 1.1.4.1.6 Annotating any post in order to give more detailed information about certain parts of these posts (See "1.2.1.4 Annotations")
          * 1.1.4.1.7 Suggesting additional tags to posts created by other users.
 
       * 1.1.4.2 Interest Areas: (See "1.2.1.2 Interest Areas")
@@ -88,12 +88,13 @@ You can find more details about these under item "1.2.1 Content"
            * At least one semantic label(tag) that utilizes the man tagging system on the platform, which uses [Wikidata](https://www.wikidata.org/) knowledge base (See "1.2.3.1 Tags")  
            * Source - Which source of media does this link originate from?
            * Creator - Either a person(author, photographer etc.) or an entity in accordance with the utilized tagging system.
+           * Creation date
         * 1.2.1.1.4 Shall contain optional relevant metadata:
            * Geolocation of the subject of the link, which follows the [W3C Recommendation standards](https://www.w3.org/TR/geolocation/).
-           * Creation and publication dates
+           * Publication dates
            * Fact-checking status 
         * 1.2.1.1.5 Shall have comments, upvotes, and downvotes.
-        * 1.2.1.1.6 Shall specify actions (e.g., documentation, learning, research, news) tied to its purpose.
+        * 1.2.1.1.6 Shall specify its purpose by labels. (e.g. documentation, learning, research, news, discussion, sharing).
 
      * 1.2.1.2 Interest Areas (IA):
         * 1.2.1.2.1 Shall consist of posts created by their users or posts created within their nested IAs.
@@ -119,6 +120,8 @@ You can find more details about these under item "1.2.1 Content"
         * 1.2.1.4.1 Annotations shall have the [W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/).
         * 1.2.1.4.2 Annotations shall appear in form of a highlight made on the annotated text without displaying any extra content.
         * 1.2.1.4.3 Annotations shall display a pop-up over the highlighted areas upon user interaction and only then provide its contents within this pop-up.
+        * 1.2.1.4.4 Annotations shall only be placed on Post main bodies.
+
    
   * <h4>1.2.2 Search and Filtering</h4>
 
