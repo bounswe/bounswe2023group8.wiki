@@ -51,25 +51,24 @@ You can find more details about these under item "1.2.1 Content"
       Users shall be able to interact with the platform via:
 
       * 1.1.4.1 Posts: (See "1.2.1.1 Posts")
-         * 1.1.4.1.1 Creating a post by providing a title, a main link that this post refers to, a description, tags that the post relates to defined by [Wikidata](https://www.wikidata.org/), and optionally original source of the provided link, publication date of the original source, geolocation of the subject in accordance with [W3C Recommendation standards](https://www.w3.org/TR/geolocation/), fact-checking status, and purpose of the post.
-         * 1.1.4.1.2 Editing fields of a post.
+         * 1.1.4.1.1 Creating a post by providing a title, a main link that this post refers to, a description, tags that the post relates to defined by [Wikidata](https://www.wikidata.org/), and optionally: original source of the provided link, publication date of the original source, geolocation of the subject in accordance with [W3C Recommendation standards](https://www.w3.org/TR/geolocation/), fact-checking status, and purpose of the post.
+         * 1.1.4.1.2 Editing fields of their own post.
          * 1.1.4.1.3 Commenting on a post.
          * 1.1.4.1.4 Down/Upvoting a post.
-         * 1.1.4.1.5 Reporting inappropriate posts to IA moderators. (See "1.1.4.2.8" for more info in Moderators)
+         * 1.1.4.1.5 Reporting inappropriate posts to IA moderators. (See "1.1.4.2.7" for more info in Moderators)
          * 1.1.4.1.6 Annotating their own posts in order to give more detailed information about certain parts of these posts (See "1.2.1.4 Annotations")
          * 1.1.4.1.7 Suggesting additional tags to posts created by other users.
 
       * 1.1.4.2 Interest Areas: (See "1.2.1.2 Interest Areas")
          * 1.1.4.2.1 Creating an interest area by providing a title, tags defined by [Wikidata](https://www.wikidata.org/) to describe the focus of the IA, the IA's access levels (See item "1.2.1.2.5" about access levels), and the set of IAs that the new IA will consist of in case the new IA is a collection of other IAs.
-         * 1.1.4.2.2 Editing fields of interest area.
-         * 1.1.4.2.3 Following interest areas.
+         * 1.1.4.2.2 Editing fields of their own interest area.
+         * 1.1.4.2.3 Following other interest areas.
          * 1.1.4.2.4 Joining invite-only interest areas. (See item "1.2.1.2.5" about access levels)
             * Users shall be able to request to join an invite-only interest area.
          * 1.1.4.2.5 Creating posts in interest areas. 
          * 1.1.4.2.6 Suggesting additional tags to IAs created by other users.
-         * 1.1.4.2.7 Following interest areas.
-         * 1.1.4.2.8 Reporting inappropriate IAs to System Administrators.
-         * 1.1.4.2.9 Managing roles of other users in their own interest areas. Every role in the role hierarchy below shall have the permissions of all the roles below itself:
+         * 1.1.4.2.7 Reporting inappropriate IAs to System Administrators.
+         * 1.1.4.2.8 Managing roles of other users in their own interest areas. Every role in the role hierarchy below shall have the permissions of all the roles below itself:
             * Owner: Only the owner of the IA shall have this role. Only an owner shall be able to manage roles of other users within that IA.
             * Moderator: Moderators shall moderate the content and the behavior of the users within an IA. They shall have access to the moderator dashboard which grants certain abilities within that particular IA, explained more in detail under item "1.2.4.1"
             * Creator: Creators in an IA shall be able to create new posts within that IA.
