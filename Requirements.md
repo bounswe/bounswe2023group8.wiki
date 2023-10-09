@@ -23,20 +23,20 @@ You can find more details about these under item "1.2.1 Content"
    * <h4>1.1.1 Registration and Login </h4>
 
       * 1.1.1.1 Guests shall be able to : 
-         * 1.1.1.1.1 register giving the following information; email, password, username, birthday.
+         * 1.1.1.1.1 Register giving the following information; email, password, username, birthday.
       * 1.1.1.2 Users shall be able to:
-         * 1.1.1.2.1 Login by giving the following information: email, password.
+         * 1.1.1.2.1 Login by giving the following information: email and password or username and password.
          * 1.1.1.2.2 Logout.
-         * 1.1.1.2.3 Reset their passwords.
+         * 1.1.1.2.3 Update their passwords.
 
    * <h4>1.1.2 Account</h4>
 
       * 1.1.2.1 Guests shall verify their account via email before they can be considered as users.
       * 1.1.2.2 Users shall be able to delete their accounts.
       * 1.1.2.3 Users shall be able to update some of the account information.
-         * 1.1.2.3.1 Users shall be able to change passwords, phone numbers and email addresses.
+         * 1.1.2.3.1 Users shall be able to change passwords, email addresses and other account related settings.
          * 1.1.2.3.2 Users shall not be able to change their username and birthday.
-      * 1.1.2.4 Users should be able to link their accounts to social media profiles.
+      * 1.1.2.4 Users should be able to link their accounts to social media accounts.
       * 1.1.2.5 Users shall have control over their own privacy settings such that profiles, posts and IAs may have public, private and invite-only options.
     
    * <h4>1.1.3 User-to-User Interactions</h4>
@@ -44,14 +44,14 @@ You can find more details about these under item "1.2.1 Content"
       Users shall be able to:
       * 1.1.3.1 View other users profiles' and see their publicly viewable data such as their public posts(posts they created in public IAs), names of their public and invite-only IAs, users that they follow and tags that they are interested in.
       * 1.1.3.2 Follow other users on the platform.
-      * 1.1.3.3 Vote on other users based on their merits. (See "1.2.3.2 Reputation system")
+      * 1.1.3.3 Vote on other users based on their profile, behaviour and activity on the platform which will affect the target's reputation scores (See "1.2.3.2 Reputation system")
 
    * <h4>1.1.4 User-to-Platform Interactions</h4>
 
       Users shall be able to interact with the platform via:
 
       * 1.1.4.1 Posts: (See "1.2.1.1 Posts")
-         * 1.1.4.1.1 Creating a post by providing a title, a main link that this post refers to, a description, tags defined by [Wikidata](https://www.wikidata.org/), original source of the provided link, publication date, geolocation of the subject in accordance with [W3C Recommendation standards](https://www.w3.org/TR/geolocation/), fact-checking status, and purpose of the post.
+         * 1.1.4.1.1 Creating a post by providing a title, a main link that this post refers to, a description, tags that the post relates to defined by [Wikidata](https://www.wikidata.org/), and optionally original source of the provided link, publication date of the original source, geolocation of the subject in accordance with [W3C Recommendation standards](https://www.w3.org/TR/geolocation/), fact-checking status, and purpose of the post.
          * 1.1.4.1.2 Editing fields of a post.
          * 1.1.4.1.3 Commenting on a post.
          * 1.1.4.1.4 Down/Upvoting a post.
