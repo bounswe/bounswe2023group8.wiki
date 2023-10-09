@@ -22,11 +22,10 @@ You can find more details about these under item "1.2.1 Content"
 
    * <h4>1.1.1 Registration and Login </h4>
 
-      * 1.1.1.1 Guests : 
-         * 1.1.1.1.1 Shall be able to register using an email and password.
-         * 1.1.1.1.2 Should be able to register using a social media account.
+      * 1.1.1.1 Guests shall be able to : 
+         * 1.1.1.1.1 register giving the following information; email, password, username, birthday.
       * 1.1.1.2 Users shall be able to:
-         * 1.1.1.2.1 Login. 
+         * 1.1.1.2.1 Login by giving the following information: email, password.
          * 1.1.1.2.2 Logout.
          * 1.1.1.2.3 Reset their passwords.
 
