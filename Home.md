@@ -16,18 +16,23 @@ There are resources across the web that are distributed across multiple websites
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Sequence-Diagram)
 
 ## Who We Are
+**Frontend Team**
 * [Miraç Öztürk](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About)
 * [Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-About)
+* [Bahri Alabey](/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About)
+* [Sude Konyalıoğlu](/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-About)
+* [Orkun Mahir Kılıç](/bounswe/bounswe2023group8/wiki/Orkun-Mahir-Kılıç-About)
+
+**Mobile Team**
 * [Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-About)
 * [Ömer Faruk Çelik](/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-About)
-* [Bahri Alabey](/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About)
 * [Enes Yıldız](/bounswe/bounswe2023group8/wiki/Enes-Yıldız-About) 
 * [Ibrahim Furkan Ozcelik](/bounswe/bounswe2023group8/wiki/Ibrahim-Furkan-Ozcelik-About)
 * [Begüm Yivli](/bounswe/bounswe2023group8/wiki/Begüm-Yivli-About)
+
+**Backend Team**
 * [Bahadır Gezer](/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-About)
 * [Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About)
-* [Sude Konyalıoğlu](/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-About)
-* [Orkun Mahir Kılıç](/bounswe/bounswe2023group8/wiki/Orkun-Mahir-Kılıç-About)
 
 ## Individual Contribution Reports
 - [Bahri Alabey](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-Individual-Contribution-Report)
