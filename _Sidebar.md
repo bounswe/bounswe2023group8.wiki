@@ -6,7 +6,8 @@
 <details open>
   <summary> 🖇️ Lab Reports </summary>
   
-  - [1st Week](https://github.com/bounswe/bounswe2023group8/wiki/1st-Week-Lab-Report)
+  - [1st Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-1)
+  - [2nd Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-2)
 
 </details>
 
