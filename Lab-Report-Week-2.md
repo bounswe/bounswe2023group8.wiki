@@ -16,11 +16,11 @@ Each member of the team decided on which part of the development they will work 
 | Each member will be assigned to at least one group. | [#189](../issues/189) | All | 04.10.2023 | [Who We are](https://github.com/bounswe/bounswe2023group8/wiki#who-we-are) | 20 min | 30 min |
 | Reorganize the wiki to accommodate 451 | [#190](../issues/190) | Bahadir | 05.10.2023 | --- | 3hr | 50 min |
 | Each member will vote for course-related roles. | [#191](../issues/191) | All | 05.10.2023 | --- | 1hr | 5 min |
-| Revising requirement specifications. | [#192](../issues/192) | Egemen, Baki, Bahadır | 09.10.2023 | [Requirements](https://github.com/bounswe/bounswe2023group8/wiki/Requirements) | 15hr | 5hr / requires feedback  |
-| Revisiting the use-case diagram. | [#193](../issues/193) | Meriç, Bahri | 08.10.2023 | [Use Case Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Use-Case-Diagram) | 3hr | 1hr |
-| Revisiting the mock-ups. | [#194](../issues/194) | Furkan, Ömer, Begüm, Sude | 08.10.2023 | [Mock-ups](https://github.com/bounswe/bounswe2023group8/wiki/Mock-ups) | 5hr | 1.5hr |
-| Revisiting class diagrams. | [#195](../issues/195) | Miraç | 08.10.2023 | --- | 3hr | --- |
-| Revisiting sequence diagram. | [#196](../issues/196) | Begüm, Sude, Egemen | 08.10.2023 | [Sequence Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Sequence-Diagram) | 5hr | 2hr |
+| Revising requirement specifications. | [#192](../issues/192) | Egemen, Baki, Bahadır | 09.10.2023 | [Requirements](https://github.com/bounswe/bounswe2023group8/wiki/Requirements) | 15hr | 5hr - requires feedback and extension |
+| Revisiting the use-case diagram. | [#193](../issues/193) | Meriç, Bahri | 08.10.2023 | [Use Case Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Use-Case-Diagram) | 3hr | 1hr - requires extension  |
+| Revisiting the mock-ups. | [#194](../issues/194) | Furkan, Ömer, Begüm, Sude | 08.10.2023 | [Mock-ups](https://github.com/bounswe/bounswe2023group8/wiki/Mock-ups) | 5hr | 1.5hr - rwill reopen |
+| Revisiting class diagrams. | [#195](../issues/195) | Miraç | 08.10.2023 | --- | 3hr | requires extension |
+| Revisiting sequence diagram. | [#196](../issues/196) | Begüm, Sude, Egemen | 08.10.2023 | [Sequence Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Sequence-Diagram) | 5hr | 2hr - requires extension |
 
 
 ## Completed tasks that were not planned for the week
