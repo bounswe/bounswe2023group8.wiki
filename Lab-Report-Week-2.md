@@ -14,13 +14,13 @@ Each member of the team decided on which part of the development they will work 
 | Description | Issue | Assignee | Due | Artifact | Estimated Duration | Actual Duration | 
 | -------- | ----- | -------- | --- | --- | --- | --- |
 | Each member will be assigned to at least one group. | [#189](../issues/189) | All | 04.10.2023 | [Who We are](https://github.com/bounswe/bounswe2023group8/wiki#who-we-are) | 20 min | 30 min |
-| Reorganize the wiki to accommodate 451 | [#190](#190) | Bahadir | 05.10.2023 | --- | 3hr | 50 min |
-| Each member will vote for course-related roles. | [#191](#191) | All | 05.10.2023 | --- | 1hr | 5 min |
-| Revising requirement specifications. | [#192](#192) | Egemen, Baki, Bahadır | 09.10.2023 | [Requirements](https://github.com/bounswe/bounswe2023group8/wiki/Requirements) | 15hr | 5 hour  |
-| Revisiting the use-case diagram. | [#193](#193) | Meriç, Bahri | 08.10.2023 | --- | 3hr | --- |
-| Revisiting the mock-ups. | [#194](#194) | Furkan, Ömer, Begüm, Sude | 08.10.2023 | --- | 5hr | --- |
-| Revisiting class diagrams. | [#195](#195) | Miraç | 08.10.2023 | --- | 3hr | --- |
-| Revisiting sequence diagram. | [#196](#196) | Begüm, Sude, Egemen | 08.10.2023 | --- | 5hr | --- |
+| Reorganize the wiki to accommodate 451 | [#190](../issues/190) | Bahadir | 05.10.2023 | --- | 3hr | 50 min |
+| Each member will vote for course-related roles. | [#191](../issues/191) | All | 05.10.2023 | --- | 1hr | 5 min |
+| Revising requirement specifications. | [#192](../issues/192) | Egemen, Baki, Bahadır | 09.10.2023 | [Requirements](https://github.com/bounswe/bounswe2023group8/wiki/Requirements) | 15hr | 5 hour  |
+| Revisiting the use-case diagram. | [#193](../issues/193) | Meriç, Bahri | 08.10.2023 | --- | 3hr | --- |
+| Revisiting the mock-ups. | [#194](../issues/194) | Furkan, Ömer, Begüm, Sude | 08.10.2023 | --- | 5hr | --- |
+| Revisiting class diagrams. | [#195](../issues/195) | Miraç | 08.10.2023 | --- | 3hr | --- |
+| Revisiting sequence diagram. | [#196](../issues/196) | Begüm, Sude, Egemen | 08.10.2023 | --- | 5hr | --- |
 
 
 ## Completed tasks that were not planned for the week
