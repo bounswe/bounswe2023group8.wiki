@@ -5,6 +5,7 @@
 
 ## Progress Summary
 **This week** We did some revisions on our previous design artifacts. Removed some unnecessary requirements and clarified some of the ambiguous requirements. We applied these changes to our mock-ups and use case diagrams. We also refined some parts of our sequence and class diagrams. However, this work is not complete yet since we notice new possible changes to our design as we think on the practical applications of our design points.
+
 Each member of the team decided on which part of the development they will work (web, back-end, mobile). 
 
 
