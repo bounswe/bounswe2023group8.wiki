@@ -13,7 +13,7 @@ Each member of the team decided on which part of the development they will work 
 
 | Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration | 
 | -------- | ----- | -------- | --- | --- | --- | --- |
-| Each member will be assigned to at least one group. | #189 | All | 04.10.2023 | --- | 20 min | --- |
+| Each member will be assigned to at least one group. | [#189](#189) | All | 04.10.2023 | --- | 20 min | --- |
 | Reorganize the wiki to accommodate 451 | [#190](#190) | Bahadir | 05.10.2023 | --- | 3hr | --- |
 | Each member will vote for course-related roles. | [#191](#191) | All | 05.10.2023 | --- | 1hr | --- |
 | Revising requirement specifications. | [#192](#192) | Egemen, Baki, Bahadır | 09.10.2023 | --- | 15hr | --- |
@@ -28,6 +28,7 @@ Each member of the team decided on which part of the development they will work 
 | Description  | Issue | Assignee | Due | PR |
 | -------- | ----- | -------- | --- | --- |
 | Added lab reports in the repo under `reports` folder | [#197](#197) | Bahadır | 09.10.2023 | [#198](#198) |
+| Fix and create folders for the upcoming project | [#199](#199) | Bahadır | 09.10.2023 | [#200](#200) |
 
 ## Planned vs. Actual
 - We planned to decide on the front-end technologies by this week ([#5](#)). Even though we made a very fruitful discussion on the technologies that will be used for the front-end, we did not finalize the decision. Options are reduced to React and Vue. We will finalize the decision next week.
