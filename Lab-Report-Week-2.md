@@ -42,12 +42,11 @@ Each member of the team decided on which part of the development they will work 
 | Revisiting the mock-ups. | [#194](../issues/194) | Begüm, Sude, Bahri | 16.10.2023 | 4hr |
 | Revisiting class diagrams | [#195](../issues/195) | Bahadır, Baki, Furkan | 16.10.2023 | 5hr|
 | Revisiting sequence diagram. | [#196](../issues/196) | Miraç, Egemen, Ömer Faruk, Begüm, Sude| 16.10.2023 | 7hr |
-| Decide on technologies for the development of our project | [#202](../issues/202), [#203](../issues/203), [#204](../issues/204)| All Members | | |
+| Decide on technologies for the development of our project | [#202](../issues/202), [#203](../issues/203), [#204](../issues/204)| All Members | 16.10.2023 | 30min |
 
 
 ## Risks
-- Extended user roles (e.g., facilitator, responder) may require additional fields that we did not consider in the initial design. We will address these issues as they arise.
-...
+- Bahadır sails more than necessary with an old, decrepit boat.
 
 ## Participants
 
