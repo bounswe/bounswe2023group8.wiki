@@ -37,12 +37,12 @@ Each member of the team decided on which part of the development they will work 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Revising requirement specifications. | [#192](../issues/192) | Egemen, Baki, Bahadır | 09.10.2023 | 15hr |
-| Revisiting the use-case diagram. | [#193](../issues/193) | Meriç, Bahri | 08.10.2023 | 3hr |
-| Revisiting the mock-ups. | [#194](../issues/194) | Furkan, Ömer, Begüm, Sude | 08.10.2023 | 5hr |
-| Revisiting class diagrams | [#195](../issues/195) | Bahadır, Baki | 08.10.2023 | 3hr |
-| Revisiting sequence diagram. | [#196](../issues/196) | Begüm, Sude, Egemen | 08.10.2023 | 5hr |
-| Decide on technologies for the development of our project | | | | |
+| Revising requirement specifications. | [#192](../issues/192) | Egemen, Baki, Bahadır, Meriç | 13.10.2023 | 4hr |
+| Revisiting the use-case diagram. | [#193](../issues/193) | Meriç, Enes | 16.10.2023 | 3hr |
+| Revisiting the mock-ups. | [#194](../issues/194) | Begüm, Sude, Bahri | 16.10.2023 | 4hr |
+| Revisiting class diagrams | [#195](../issues/195) | Bahadır, Baki, Furkan | 16.10.2023 | 5hr|
+| Revisiting sequence diagram. | [#196](../issues/196) | Miraç, Egemen, Ömer Faruk, Begüm, Sude| 16.10.2023 | 7hr |
+| Decide on technologies for the development of our project | [#202](../issues/202), [#203](../issues/203), [#204](../issues/204)| All Members | | |
 
 
 ## Risks
