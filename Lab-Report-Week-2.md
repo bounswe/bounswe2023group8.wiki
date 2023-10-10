@@ -40,8 +40,9 @@ Each member of the team decided on which part of the development they will work 
 | Revising requirement specifications. | [#192](../issues/192) | Egemen, Baki, Bahadır | 09.10.2023 | 15hr |
 | Revisiting the use-case diagram. | [#193](../issues/193) | Meriç, Bahri | 08.10.2023 | 3hr |
 | Revisiting the mock-ups. | [#194](../issues/194) | Furkan, Ömer, Begüm, Sude | 08.10.2023 | 5hr |
-| Revisiting class diagrams. | [#195](../issues/195) | Miraç | 08.10.2023 | 3hr |
+| Revisiting class diagrams | [#195](../issues/195) | Bahadır, Baki | 08.10.2023 | 3hr |
 | Revisiting sequence diagram. | [#196](../issues/196) | Begüm, Sude, Egemen | 08.10.2023 | 5hr |
+| Decide on technologies for the development of our project | | | | |
 
 
 ## Risks
