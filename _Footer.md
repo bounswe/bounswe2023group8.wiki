@@ -1,3 +1,13 @@
+
+[Home](https://github.com/bounswe/bounswe2023group8/wiki) |
+[Milestone 1 Report](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report) |
+[Milestone 2 Report](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-2-Report) |
+[Requirements](https://github.com/bounswe/bounswe2023group8/wiki/Requirements) | 
+[Mockups](https://github.com/bounswe/bounswe2023group8/wiki/Mock-ups) |
+[Use Case Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Use-Case-Diagram) |
+[Class Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Class-Diagrams) |
+[Sequence Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Sequence-Diagram)
+
 <details closed>
   <summary>👥 Team Members</summary>
 
@@ -14,23 +24,3 @@
   - [Sude Konyalıoğlu](/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-About)
   - [Orkun Mahir Kılıç](/bounswe/bounswe2023group8/wiki/Orkun-Mahir-Kılıç-About)
 </details>
-
-
-
-<details closed>
-  <summary>🗄️ Project</summary>
-
-  - [**Milestone 1 Report❗** ](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report) 
-  - [**Milestone 2 Report❗** ](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-2-Report) 
-  - [Requirements Draft](https://github.com/bounswe/bounswe2023group8/wiki/Requirements-Draft) 
-  - [Requirements](https://github.com/bounswe/bounswe2023group8/wiki/Requirements) 
-  - [Mockups](https://github.com/bounswe/bounswe2023group8/wiki/Mock-ups) 
-  - [Use Case Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Use-Case-Diagram)
-  - [Class Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Class-Diagrams)
-  - [Sequence Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Sequence-Diagram)
-  - [Communication Plan](https://github.com/bounswe/bounswe2023group8/wiki/Communication-Plan)
-  - [RAM](https://github.com/bounswe/bounswe2023group8/wiki/RAM-(Responsiblity-Assignment-Matrix))
-  - [Project Plan](https://github.com/bounswe/bounswe2023group8/wiki/Project-Plan)
-  - [Branching Model](https://github.com/bounswe/bounswe2023group8/wiki/Branching-Model)
-
-</details> 
