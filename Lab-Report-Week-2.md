@@ -17,7 +17,7 @@ Each member of the team decided on which part of the development they will work 
 | Reorganize the wiki to accommodate 451 | [#190](../issues/190) | Bahadir | 05.10.2023 | --- | 3hr | 50 min |
 | Each member will vote for course-related roles. | [#191](../issues/191) | All | 05.10.2023 | --- | 1hr | 5 min |
 | Revising requirement specifications. | [#192](../issues/192) | Egemen, Baki, Bahadır | 09.10.2023 | [Requirements](https://github.com/bounswe/bounswe2023group8/wiki/Requirements) | 15hr | 5hr - requires feedback |
-| Revisiting the use-case diagram. | [#193](../issues/193) | Meriç, Bahri | 08.10.2023 | [Use Case Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Use-Case-Diagram) | 3hr | 1hr - requires extension  |
+| Revisiting the use-case diagram. | [#193](../issues/193) | Meriç, Bahri | 08.10.2023 | [Use Case Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Use-Case-Diagram) | 3hr | 1hr - will reopen  |
 | Revisiting the mock-ups. | [#194](../issues/194) | Furkan, Ömer, Begüm, Sude | 08.10.2023 | [Mock-ups](https://github.com/bounswe/bounswe2023group8/wiki/Mock-ups) | 5hr | 1.5hr - will reopen |
 | Revisiting class diagrams. | [#195](../issues/195) | Miraç | 08.10.2023 | --- | 3hr | requires extension |
 | Revisiting sequence diagram. | [#196](../issues/196) | Begüm, Sude, Egemen | 08.10.2023 | [Sequence Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Sequence-Diagram) | 5hr | 2hr - requires extension |
@@ -37,10 +37,12 @@ Each member of the team decided on which part of the development they will work 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Decide on what technologies are going to be used for the front-end | [#5](#) | Front-Team | 02.10.2023 | 1hr |
-| Create resource, user, and action data models together with their CRUD operations | [#10](#) | Ayse | 05.10.2023 | 2hr |
-| Create facilitator, responder, coordinator, and victim data models by extending the user data model | [#11](#) | Ali | 07.10.2023 | 3.5hr |
-| Create an EC2 host machine and write a GitHub action that will sync the host machine when there is a push to the main/release branch | [#12](#) | Alice | 07.10.2023 | 15mins |
+| Revising requirement specifications. | [#192](../issues/192) | Egemen, Baki, Bahadır | 09.10.2023 | 15hr |
+| Revisiting the use-case diagram. | [#193](../issues/193) | Meriç, Bahri | 08.10.2023 | 3hr |
+| Revisiting the mock-ups. | [#194](../issues/194) | Furkan, Ömer, Begüm, Sude | 08.10.2023 | 5hr |
+| Revisiting class diagrams. | [#195](../issues/195) | Miraç | 08.10.2023 | 3hr |
+| Revisiting sequence diagram. | [#196](../issues/196) | Begüm, Sude, Egemen | 08.10.2023 | 5hr |
+
 
 ## Risks
 - Extended user roles (e.g., facilitator, responder) may require additional fields that we did not consider in the initial design. We will address these issues as they arise.
