@@ -118,7 +118,7 @@
   ![Post - Member](https://github.com/bounswe/bounswe2023group8/assets/110811440/22ab3feb-13b6-4632-b580-8074754941b1)
 
 * #### Post - Visitor
-  ![Post - Visitor](https://github.com/bounswe/bounswe2023group8/assets/110811440/bead56f4-0d36-4d46-bd6f-7a64a8e933fc)
+  ![Post - Visitor](https://github.com/bounswe/bounswe2023group8/assets/110811440/a3dbc27c-b1dd-43e1-aafc-97817faff9f7)
 
 * #### Create Post
   ![Create Post](https://github.com/bounswe/bounswe2023group8/assets/110811440/ccf9fd4c-e998-49f7-bffa-f1518cffc413)
