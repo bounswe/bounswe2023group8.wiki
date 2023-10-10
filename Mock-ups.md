@@ -29,7 +29,7 @@
   ![Profile Page](https://github.com/bounswe/bounswe2023group8/assets/110811440/1bba02a7-b1a4-41d0-aec6-cd121a7e1ef0)
 
 * #### Profile Page - Followers
-  ![Profile Page - Followers](https://github.com/bounswe/bounswe2023group8/assets/110811440/f8c9669b-14b3-4400-933f-e7a69510a073)
+  ![Profile Page - Followers](https://github.com/bounswe/bounswe2023group8/assets/110811440/697c0596-e2cc-4da7-8c01-d10e9793f832)
 
 * #### Profile Page - Following
   ![Profile Page - Following](https://github.com/bounswe/bounswe2023group8/assets/110811440/aa58e606-c44a-4e41-833a-9536e2304949)
@@ -43,7 +43,7 @@
   ![Post - Visitor](https://github.com/bounswe/bounswe2023group8/assets/110811440/7e1f73e6-2f8c-472c-927a-588f14143d61)
 
 * #### Create Post
- ![Create Post](https://github.com/bounswe/bounswe2023group8/assets/110811440/e9622d54-dcd2-4446-997d-5e9c209ef5bc)
+  ![Create Post](https://github.com/bounswe/bounswe2023group8/assets/110811440/f161b93c-df10-4fa7-a899-ec23035765e1)
 
 * #### Edit Post 
   ![Edit Post](https://github.com/bounswe/bounswe2023group8/assets/110811440/0ac4c6d1-a1fd-4b5a-9e81-4772690f7e51)
@@ -115,9 +115,10 @@
 ### Post
 
 * #### Post - Member
-  ![Post - Member (1)](https://github.com/bounswe/bounswe2023group8/assets/110811440/22ab3feb-13b6-4632-b580-8074754941b1)
+  ![Post - Member](https://github.com/bounswe/bounswe2023group8/assets/110811440/22ab3feb-13b6-4632-b580-8074754941b1)
+
 * #### Post - Visitor
-  ![Post - Visitor](https://github.com/bounswe/bounswe2023group8/assets/110811440/63829ef9-3c11-4401-a3a3-5174d832532c)
+  ![Post - Visitor](https://github.com/bounswe/bounswe2023group8/assets/110811440/bead56f4-0d36-4d46-bd6f-7a64a8e933fc)
 
 * #### Create Post
   ![Create Post](https://github.com/bounswe/bounswe2023group8/assets/110811440/ccf9fd4c-e998-49f7-bffa-f1518cffc413)
