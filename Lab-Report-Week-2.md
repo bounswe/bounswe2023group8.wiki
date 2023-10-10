@@ -31,7 +31,8 @@ Each member of the team decided on which part of the development they will work 
 | Fix and create folders for the upcoming project | [#199](#199) | Bahadır | 09.10.2023 | [#200](#200) |
 
 ## Planned vs. Actual
-- We planned to decide on the front-end technologies by this week ([#5](#)). Even though we made a very fruitful discussion on the technologies that will be used for the front-end, we did not finalize the decision. Options are reduced to React and Vue. We will finalize the decision next week.
+- We planned to decide on the structure of group organization by voting on the communicator and dividing team members by subgroups. Even if the organizational decisions can change later for practical reasons, organizational issues can said to be complete. 
+- Besides that, the main problems that need to be solved in this week were revision and refactoring of project artifacts. We changed deficient parts of requirements and also took notes about parts that are not completely clear among the group. We arranged the class diagram, the sequence diagram, the use case diagram and the mockups according to mentioned changes in requirements. However, we realized that it is not possible for us to complete the revision of requirements without having another meeting with customer. @bakikucukcakiroglu held a question session with customers after Tuesday's lecture to clarify ambiguous parts. Then, we postponed completion of revision issues to the next week since all revisions are dependent of revision of requirements. 
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
