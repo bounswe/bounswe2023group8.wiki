@@ -1,0 +1,49 @@
+# Project Development Weekly Progress Report
+
+**Team Name:** Web Info Aggregator 
+**Date**: 03.10.2023 
+
+## Progress Summary
+**This week** We did some revisions on our previous design artifacts. Removed some unnecessary requirements and clarified some of the ambiguous requirements. We applied these changes to our mock-ups and use case diagrams. We also refined some parts of our sequence and class diagrams. However, this work is not complete yet since we notice new possible changes to our design as we think on the practical applications of our design points.
+Each member of the team decided on which part of the development they will work (web, back-end, mobile). 
+
+
+## What was planned for the week? How did it go?
+
+| Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration | 
+| -------- | ----- | -------- | --- | --- | --- | --- |
+| Each member will be assigned to at least one group. | [#189](#189) | All | 04.10.2023 | --- | 20 min | --- |
+| Reorganize the wiki to accommodate 451 | [#190](#190) | Bahadir | 05.10.2023 | --- | 3hr | --- |
+| Each member will vote for course-related roles. | [#191](#191) | All | 05.10.2023 | --- | 1hr | --- |
+| Revising requirement specifications. | [#192](#192) | Egemen, Baki, Bahadır | 09.10.2023 | --- | 15hr | --- |
+| Revisiting the use-case diagram. | [#193](#193) | Meriç, Bahri | 08.10.2023 | --- | 3hr | --- |
+| Revisiting the mock-ups. | [#194](#194) | Furkan, Ömer, Begüm, Sude | 08.10.2023 | --- | 5hr | --- |
+| Revisiting class diagrams. | [#195](#195) | Miraç | 08.10.2023 | --- | 3hr | --- |
+| Revisiting sequence diagram. | [#196](#196) | Begüm, Sude, Egemen | 08.10.2023 | --- | 5hr | --- |
+
+
+## Completed tasks that were not planned for the week
+
+| Description  | Issue | Assignee | Due | PR |
+| -------- | ----- | -------- | --- | --- |
+| Set up the initial codebase for the back-end | [#9](#) | Alice | 05.10.2023 | [#29](#) |
+
+## Planned vs. Actual
+- We planned to decide on the front-end technologies by this week ([#5](#)). Even though we made a very fruitful discussion on the technologies that will be used for the front-end, we did not finalize the decision. Options are reduced to React and Vue. We will finalize the decision next week.
+
+## Your plans for the next week
+| Description | Issue | Assignee | Due | Estimated Duration |
+| --- | --- | --- | --- | --- |
+| Decide on what technologies are going to be used for the front-end | [#5](#) | Front-Team | 02.10.2023 | 1hr |
+| Create resource, user, and action data models together with their CRUD operations | [#10](#) | Ayse | 05.10.2023 | 2hr |
+| Create facilitator, responder, coordinator, and victim data models by extending the user data model | [#11](#) | Ali | 07.10.2023 | 3.5hr |
+| Create an EC2 host machine and write a GitHub action that will sync the host machine when there is a push to the main/release branch | [#12](#) | Alice | 07.10.2023 | 15mins |
+
+## Risks
+- Extended user roles (e.g., facilitator, responder) may require additional fields that we did not consider in the initial design. We will address these issues as they arise.
+...
+
+## Participants
+- Alice
+- Ayse
+- Ali
