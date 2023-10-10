@@ -27,8 +27,8 @@ Each member of the team decided on which part of the development they will work 
 
 | Description  | Issue | Assignee | Due | PR |
 | -------- | ----- | -------- | --- | --- |
-| Added lab reports in the repo under `reports` folder | [#197](#197) | Bahadır | 09.10.2023 | [#198](#198) |
-| Fix and create folders for the upcoming project | [#199](#199) | Bahadır | 09.10.2023 | [#200](#200) |
+| Added lab reports in the repo under `reports` folder | [#197](../issues/197) | Bahadır | 09.10.2023 | [#198](../pulls/198) |
+| Fix and create folders for the upcoming project | [#199](../issues/199) | Bahadır | 09.10.2023 | [#200](../pulls/200) |
 
 ## Planned vs. Actual
 - We planned to decide on the structure of group organization by voting on the communicator and dividing team members by subgroups. Even if the organizational decisions can change later for practical reasons, organizational issues can said to be complete. 
