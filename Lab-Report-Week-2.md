@@ -11,10 +11,10 @@ Each member of the team decided on which part of the development they will work 
 
 ## What was planned for the week? How did it go?
 
-| Description | Issue | Assignee | Due | PR | Estimated Duration | Actual Duration | 
+| Description | Issue | Assignee | Due | Artifact | Estimated Duration | Actual Duration | 
 | -------- | ----- | -------- | --- | --- | --- | --- |
-| Each member will be assigned to at least one group. | [#189](#189) | All | 04.10.2023 | --- | 20 min | --- |
-| Reorganize the wiki to accommodate 451 | [#190](#190) | Bahadir | 05.10.2023 | --- | 3hr | --- |
+| Each member will be assigned to at least one group. | [#189](#189) | All | 04.10.2023 | [Who We are](https://github.com/bounswe/bounswe2023group8/wiki#who-we-are) | 20 min | 30 min |
+| Reorganize the wiki to accommodate 451 | [#190](#190) | Bahadir | 05.10.2023 | --- | 3hr | 50 min |
 | Each member will vote for course-related roles. | [#191](#191) | All | 05.10.2023 | --- | 1hr | --- |
 | Revising requirement specifications. | [#192](#192) | Egemen, Baki, Bahadır | 09.10.2023 | --- | 15hr | --- |
 | Revisiting the use-case diagram. | [#193](#193) | Meriç, Bahri | 08.10.2023 | --- | 3hr | --- |
@@ -46,6 +46,18 @@ Each member of the team decided on which part of the development they will work 
 ...
 
 ## Participants
-- Alice
-- Ayse
-- Ali
+
+| Name | Participation |
+| --- | --- |
+| Bahadır Gezer | ✅ |
+| Hasan Baki Küçükçakıroğlu | ✅ |
+| Egemen Kaplan | ✅ |
+| İbrahim Furkan Özçelik | ✅ |
+| Ömer Faruk Çelik | ✅ |
+| Begüm Yivli | ✅ |
+| Enes Yıldız | ✅ |
+| Sude Konyalıoğlu | ✅ |
+| Bahri Alabey | ✅ |
+| Orkun Mahir Kılıç | ❌ |
+| Miraç Öztürk | ✅ |
+| Meriç Keskin | ✅ |
