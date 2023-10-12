@@ -4,12 +4,41 @@
 
 
 <details open>
+  <summary>🗄️ Project</summary>
+
+
+  - [Requirements](https://github.com/bounswe/bounswe2023group8/wiki/Requirements) 
+  - [Mockups](https://github.com/bounswe/bounswe2023group8/wiki/Mock-ups) 
+  - [Use Case Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Use-Case-Diagram)
+  - [Class Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Class-Diagrams)
+  - [Sequence Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Sequence-Diagram)
+  - [Communication Plan](https://github.com/bounswe/bounswe2023group8/wiki/Communication-Plan)
+  - [Branching Model](https://github.com/bounswe/bounswe2023group8/wiki/Branching-Model)
+  - [Project Plan](https://github.com/bounswe/bounswe2023group8/wiki/Project-Plan)
+
+
+</details> 
+
+
+<details open>
   <summary> 🖇️ Lab Reports </summary>
   
   - [1st Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-1)
   - [2nd Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-2)
 
 </details>
+
+<details open>
+  <summary>📑 Templates</summary>
+
+  - [Meetings Template](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-Meetings)
+  - [Research Template](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-research)
+  - [Personal Information Template](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-Personal-Information)
+  - [Requirements Template](https://github.com/bounswe/bounswe2023group8/wiki/Requirements-Template)
+  - [Lab Report Template](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Template)
+
+</details>
+
 
 <details open>
   <summary>👥 Team Members</summary>
@@ -33,24 +62,16 @@
   <summary>CmpE 352</summary>
 
 <details open>
-  <summary>🗄️ Project</summary>
+  <summary>Old Project Files</summary>
 
   - [**Milestone 1 Report❗** ](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report) 
   - [**Milestone 2 Report❗** ](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-2-Report) 
   - [Requirements Draft](https://github.com/bounswe/bounswe2023group8/wiki/Requirements-Draft) 
-  - [Requirements](https://github.com/bounswe/bounswe2023group8/wiki/Requirements) 
-  - [Mockups](https://github.com/bounswe/bounswe2023group8/wiki/Mock-ups) 
-  - [Use Case Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Use-Case-Diagram)
-  - [Class Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Class-Diagrams)
-  - [Sequence Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Sequence-Diagram)
-  - [Communication Plan](https://github.com/bounswe/bounswe2023group8/wiki/Communication-Plan)
-  - [RAM](https://github.com/bounswe/bounswe2023group8/wiki/RAM-(Responsiblity-Assignment-Matrix))
-  - [Project Plan](https://github.com/bounswe/bounswe2023group8/wiki/Project-Plan)
-  - [Branching Model](https://github.com/bounswe/bounswe2023group8/wiki/Branching-Model)
+  - [Project Plan(first term)](https://github.com/bounswe/bounswe2023group8/wiki/Project-Plan-%E2%80%90-1st-Term)
+  - [RAM](https://github.com/bounswe/bounswe2023group8/wiki/RAM-(Responsiblity-Assignment-Matrix)-%E2%80%90-1st-Term)
 
+</details>
 
-
-</details> 
 
 <details open>
   <summary>📅 Meetings</summary>
@@ -69,16 +90,6 @@
 
 </details>
 
-<details open>
-  <summary>📑 Templates</summary>
-
-  - [Meetings Template](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-Meetings)
-  - [Research Template](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-research)
-  - [Personal Information Template](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-Personal-Information)
-  - [Requirements Template](https://github.com/bounswe/bounswe2023group8/wiki/Requirements-Template)
-  - [Lab Report Template](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Template)
-
-</details>
 
 <details open>
   <summary>🔬 Researches</summary>
