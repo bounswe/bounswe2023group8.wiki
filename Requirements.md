@@ -37,13 +37,12 @@ You can find more details about these under item "1.2.1 Content"
       * 1.1.2.3 Users shall be able to update some of the account information.
          * 1.1.2.3.1 Users shall be able to change passwords, email addresses and other account related settings.
          * 1.1.2.3.2 Users shall not be able to change their username and birthday.
-      * 1.1.2.4 Users should be able to link their accounts to social media accounts.
-      * 1.1.2.5 Users shall have control over their own privacy settings such that profiles, posts and IAs may have public, private and invite-only options.
+      * 1.1.2.5 Users shall have control over their own privacy settings such that profiles, posts and IAs may have public, private and personal.
     
    * <h4>1.1.3 User-to-User Interactions</h4>
 
       Users shall be able to:
-      * 1.1.3.1 View other users profiles' and see their publicly viewable data such as their public posts(posts they created in public IAs), names of their public and invite-only IAs, followers, followings, and tags that they are interested in.
+      * 1.1.3.1 View other users profiles' and see their publicly viewable data such as their public posts (posts they created in public IAs), names of their public and private IAs, followers, followings, and tags that they are interested in.
       * 1.1.3.2 Follow other users on the platform.
       * 1.1.3.3 Vote on other users based on their profile, behaviour and activity on the platform which will affect the target's reputation scores (See "1.2.3.2 Reputation system")
 
@@ -62,11 +61,11 @@ You can find more details about these under item "1.2.1 Content"
 
       * 1.1.4.2 Interest Areas: (See "1.2.1.2 Interest Areas")
          * 1.1.4.2.1 Creating an interest area by providing a title, tags defined by [Wikidata](https://www.wikidata.org/) to describe the focus of the IA, the IA's access levels (See item "1.2.1.2.5" about access levels), and the set of IAs that the new IA will consist of in case the new IA is a collection of other IAs.
-         * 1.1.4.2.2 Editing fields of their own interest area.
+         * 1.1.4.2.2 Editing fields of interest areas which they have owner or moderation access level except. (See item "1.2.1.2.5" about access levels)
          * 1.1.4.2.3 Following other interest areas.
-         * 1.1.4.2.4 Joining invite-only interest areas. (See item "1.2.1.2.5" about access levels)
-            * Users shall be able to request to join an invite-only interest area.
-         * 1.1.4.2.5 Creating posts in interest areas. 
+         * 1.1.4.2.4 Joining private interest areas. (See item "1.2.1.2.5" about access levels)
+            * Users shall be able to request to join a private interest area.
+         * 1.1.4.2.5 Creating posts in interest areas which they have an access level higher than viewer. (See item "1.2.1.2.5" about access levels)
          * 1.1.4.2.6 Suggesting additional tags to IAs created by other users.
          * 1.1.4.2.7 Reporting inappropriate IAs to System Administrators.
          * 1.1.4.2.8 Managing roles of other users in their own interest areas. Every role in the role hierarchy below shall have the permissions of all the roles below itself:
@@ -86,9 +85,9 @@ You can find more details about these under item "1.2.1 Content"
         * 1.2.1.1.1 Shall have a title
         * 1.2.1.1.2 Shall have a main body that consists of only a main non-empty link, that is the target of the post in question, and an optional text for the creator to comment on this target link or describe it.      
         * 1.2.1.1.3 Shall contain required relevant metadata: 
-           * At least one semantic label(tag) that utilizes the tagging system on the platform, which uses [Wikidata](https://www.wikidata.org/) knowledge base (See "1.2.3.1 Tags")  
+           * At least one semantic label (tag) that utilizes the tagging system on the platform, which uses [Wikidata](https://www.wikidata.org/) knowledge base (See "1.2.3.1 Tags")  
            * Source - Which source of media does this link originate from?
-           * Creator - Either a person(author, photographer etc.) or an entity in accordance with the utilized tagging system.
+           * Creator - Either a person (author, photographer etc.) or an entity in accordance with the utilized tagging system.
            * Creation date
         * 1.2.1.1.4 Shall contain optional relevant metadata:
            * Geolocation of the subject of the link, which follows the [W3C Recommendation standards](https://www.w3.org/TR/geolocation/).
@@ -103,13 +102,30 @@ You can find more details about these under item "1.2.1 Content"
         * 1.2.1.2.3 Shall obtain at least one semantic label(tag) during their creation. IA tags only show the topic scope of an IA and shall utilize the main tagging system on the platform, which uses [Wikidata](https://www.wikidata.org/) knowledge base (See "1.2.3.1 Tags")
             * Users shall be able to alter the tags of an IA later.
         * 1.2.1.2.4 Shall have a "Recommended IAs" section where it lists other IAs that might interest the user based on their tags.
-        * 1.2.1.2.5 Offers various access levels:
-            * Public: IAs that are open to anyone that visits the platform, guests and users alike.
-            * Private: IAs that are only accessible by their owners.
-            * Invite-only: IAs that are fully accessible only to the users who have been invited by the IA's owners. 
-               * Content of these IAs shall be invisible to the outsiders. 
-               * These IAs shall still be discoverable by outsider users either through a search on the platform(based on tags or title search) or through recommendations made by the system under other IAs. 
-               * Outsider users shall be able to send request to have full access to these IAs.  
+        * 1.2.1.2.5 Offers various access levels: (See 1.1.4.2.8 for managing roles)
+            * Public: 
+                * Owner: Creator of the IA. 
+                * Moderator: Users invited by the owner to administer the IA. 
+                * Creator: Users who meets the necessary requirements set by the owner and moderators for this IA. 
+                * Consumer: Everyone except those who are explicitly blocked.      
+         
+            * Private: 
+                * Owner: Creator of the IA. 
+                * Moderator: Users invited by the owner to administer the IA. 
+                * Creator: Users invited by either the owner or moderators. 
+                * Consumer: Users invited by either the owner or moderators. 
+                
+
+                The private IAs' access level is immutable for privacy and security reasons. 
+            * Personal: 
+                * Owner: Creator of the IA. 
+                * Moderator: Nobody
+                * Creator: Nobody
+                * Consumer: Nobody
+
+
+                Personal IAs are not listed for any user other than the creator. 
+
 
      * 1.2.1.3 Home Page for each user: 
         Each Home Page shall be personalized for its user and shall achieve this by:
@@ -128,7 +144,8 @@ You can find more details about these under item "1.2.1 Content"
 
      * 1.2.2.1 The system shall allow users to search for posts, users, and IAs based on semantic labels, metadata, and interest areas.
      * 1.2.2.2 The system shall enable post filtering by interest areas, date, location, and other metadata.
-     * 1.2.2.3 The system shall be able to sort search results by relevance, date, and popularity.
+     * 1.2.2.3 The system shall enable the user to sort search results by relevance, date, and popularity.
+     * 1.2.2.4 The system shall allow public and private IAs to be searchable. 
 
    * <h4>1.2.3 Labeling</h4>
 
@@ -149,9 +166,9 @@ You can find more details about these under item "1.2.1 Content"
        
      The system shall have two distinct dashboards to review reported content and users.
      * 1.2.4.1 Moderation Dashboard available to IA moderators shall grant abilities for:
-        * 1.2.4.1.1 Removing inappropriate posts from the IA.
-        * 1.2.4.1.2 To warn users that create such inappropriate posts or misbehave under comment sections.
-        * 1.2.4.1.3 Banning users from the IA temporarily or permanently.
+        * 1.2.4.1.1 Removing inappropriate posts from the IA. 
+        * 1.2.4.1.2 To warn users that create such inappropriate posts or misbehave under comment sections. 
+        * 1.2.4.1.3 Banning users from the IA. 
         * 1.2.4.1.4 Reporting issues to System Administrators in case these issues require actions outside the scope of the Moderation Dashboard.
 
      * 1.2.4.2 Administration Dashboard available to System Administrators shall grant abilities for: 
@@ -163,10 +180,9 @@ You can find more details about these under item "1.2.1 Content"
 
       * 1.2.5.1 When a user's account is deleted, all account information including the username, password, phone number and email address shall be deleted from the database.
       * 1.2.5.2 All private IAs created by deleted account shall be deleted along with the posts created in them.
-      * 1.2.5.3 Public posts, comments, invite-only IAs, and public IAs created by deleted account shall remain visible on the platform.
+      * 1.2.5.3 Public posts, comments, private IAs, and public IAs created by deleted account shall remain visible on the platform.
       * 1.2.5.4 The system shall not allow creating more than one account with the same email address. The attempt to do so shall prompt a warning.
-      * 1.2.5.5 The system shall check the birth day of a user during the access to age-restricted content. This information is immutable after account creation.
-      * 1.2.5.6  The system shall log all user authentication attempts and notify users of suspicious login attempts or activity.
+      * 1.2.5.5 The system shall check the birthday of a user during the access to age-restricted content. This information is immutable after account creation.
 
    </details>
 
