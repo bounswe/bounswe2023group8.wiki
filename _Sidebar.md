@@ -15,6 +15,7 @@
   - [Communication Plan](https://github.com/bounswe/bounswe2023group8/wiki/Communication-Plan)
   - [Branching Model](https://github.com/bounswe/bounswe2023group8/wiki/Branching-Model)
   - [Project Plan](https://github.com/bounswe/bounswe2023group8/wiki/Project-Plan)
+  - [Refactored Class Diagram](https://github.com/bounswe/bounswe2023group8/wiki/Refactored-Class-Diagram)
 
 
 </details> 
