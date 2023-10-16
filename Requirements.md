@@ -1,9 +1,9 @@
 ## Glossary
-   * IA: Interest Area
-   * API: Application Programming Interface
-   * GDPR: General Data Protection Regulation
-   * KVKK: Turkish Personal Data Protection Law
-   * W3C: World Wide Web Consortium
+   * **IA**: Interest Area
+   * **API**: Application Programming Interface
+   * **GDPR**: General Data Protection Regulation
+   * **KVKK**: Turkish Personal Data Protection Law
+   * **W3C**: World Wide Web Consortium
 
 ### Visitor Types
    * **Guest**: Visitors without a verified account. They can only explore public IAs on the platform.
@@ -37,7 +37,7 @@ You can find more details about these under item "1.2.1 Content"
       * 1.1.2.3 Users shall be able to update some of the account information.
          * 1.1.2.3.1 Users shall be able to change passwords, email addresses and other account related settings.
          * 1.1.2.3.2 Users shall not be able to change their username and birthday.
-      * 1.1.2.5 Users shall have control over their own privacy settings such that profiles, posts and IAs may have public, private and personal.
+      * 1.1.2.5 Users shall have control over privacy settings of IAs. (e.g. public, private and personal).
     
    * <h4>1.1.3 User-to-User Interactions</h4>
 
@@ -51,7 +51,7 @@ You can find more details about these under item "1.2.1 Content"
       Users shall be able to interact with the platform via:
 
       * 1.1.4.1 Posts: (See "1.2.1.1 Posts")
-         * 1.1.4.1.1 Creating a post by providing a title, a main link that this post refers to, a description, tags that the post relates to defined by [Wikidata](https://www.wikidata.org/), original source of the provided link, and optionally: publication date of the original source, geolocation of the subject in accordance with [W3C Recommendation standards](https://www.w3.org/TR/geolocation/), fact-checking status, and purpose of the post.
+         * 1.1.4.1.1 Creating a post in an IA by providing a title, a main link that this post refers to, a description, tags that the post relates to defined by [Wikidata](https://www.wikidata.org/), original source of the provided link, and optionally: publication date of the original source, geolocation of the subject in accordance with [W3C Recommendation standards](https://www.w3.org/TR/geolocation/), fact-checking status, and purpose of the post.
          * 1.1.4.1.2 Editing fields of their own post.
          * 1.1.4.1.3 Commenting on a post.
          * 1.1.4.1.4 Down/Upvoting a post.
@@ -62,8 +62,8 @@ You can find more details about these under item "1.2.1 Content"
       * 1.1.4.2 Interest Areas: (See "1.2.1.2 Interest Areas")
          * 1.1.4.2.1 Creating an interest area by providing a title, tags defined by [Wikidata](https://www.wikidata.org/) to describe the focus of the IA, the IA's access levels (See item "1.2.1.2.5" about access levels), and the set of IAs that the new IA will consist of in case the new IA is a collection of other IAs.
          * 1.1.4.2.2 Editing fields of interest areas which they have owner or moderation access level except. (See item "1.2.1.2.5" about access levels)
-         * 1.1.4.2.3 Following other interest areas.
-         * 1.1.4.2.4 Joining private interest areas. (See item "1.2.1.2.5" about access levels)
+         * 1.1.4.2.3 Following other IAs.
+         * 1.1.4.2.4 Joining private IAs. (See item "1.2.1.2.5" about access levels)
             * Users shall be able to request to join a private interest area.
          * 1.1.4.2.5 Creating posts in interest areas which they have an access level higher than viewer. (See item "1.2.1.2.5" about access levels)
          * 1.1.4.2.6 Suggesting additional tags to IAs created by other users.
@@ -82,19 +82,20 @@ You can find more details about these under item "1.2.1 Content"
 
      System shall have a certain structure of content and content containers as follows:
      * 1.2.1.1 Post
-        * 1.2.1.1.1 Shall have a title
-        * 1.2.1.1.2 Shall have a main body that consists of only a main non-empty link, that is the target of the post in question, and an optional text for the creator to comment on this target link or describe it.      
-        * 1.2.1.1.3 Shall contain required relevant metadata: 
+        * 1.2.1.1.1 Shall have an IA.
+        * 1.2.1.1.2 Shall have a title
+        * 1.2.1.1.3 Shall have a main body that consists of only a main non-empty link, that is the target of the post in question, and an optional text for the creator to comment on this target link or describe it.      
+        * 1.2.1.1.4 Shall contain required relevant metadata: 
            * At least one semantic label (tag) that utilizes the tagging system on the platform, which uses [Wikidata](https://www.wikidata.org/) knowledge base (See "1.2.3.1 Tags")  
            * Source - Which source of media does this link originate from?
            * Creator - Either a person (author, photographer etc.) or an entity in accordance with the utilized tagging system.
            * Creation date
-        * 1.2.1.1.4 Shall contain optional relevant metadata:
+        * 1.2.1.1.5 Shall contain optional relevant metadata:
            * Geolocation of the subject of the link, which follows the [W3C Recommendation standards](https://www.w3.org/TR/geolocation/).
            * Publication dates
            * Fact-checking status 
-        * 1.2.1.1.5 Shall have comments, upvotes, and downvotes.
-        * 1.2.1.1.6 Shall specify its purpose by labels. (e.g. documentation, learning, research, news, discussion, sharing).
+        * 1.2.1.1.6 Shall have comments, upvotes, and downvotes.
+        * 1.2.1.1.7 Shall specify its purpose by labels. (e.g. documentation, learning, research, news, discussion, sharing).
 
      * 1.2.1.2 Interest Areas (IA):
         * 1.2.1.2.1 Shall consist of posts created by their users or posts created within their nested IAs.
