@@ -36,9 +36,9 @@ We are ahead of our schedule. There is nothing else to add.
 | Initialize web project | [#211](../issues/211), [#215](../issues/215), [#216](../issues/216) | Bahri | 17.10.2023 | 1hr |
 | Initialize mobile project | [#212](../issues/212) | Mobile Team | 17.10.2023 | 1hr | 
 | Improve the branch policy | [#213](../issues/213) |  | 20.10.2023 | 1hr |
-| Mobile Signup Page| [#224](../issues/224) | Furkan, Enes Yıldız | 23.10.2023 | 2hr |
-| Mobile Login Page | [#223](../issues/223) | Ömer Faruk Çelik| 23.10.2023 | 2 hr |
-| Mobile Opening Page | [#222](../issues/222) | Meriç Keskin, Begüm Yivli | 23.10.2023 | 3 hr | 
+| Mobile Signup Page| [#224](../issues/224) | Furkan, Enes | 23.10.2023 | 2hr |
+| Mobile Login Page | [#223](../issues/223) | Ömer Faruk| 23.10.2023 | 2 hr |
+| Mobile Opening Page | [#222](../issues/222) | Meriç, Begüm | 23.10.2023 | 3 hr | 
 | Mobile Forgot Password Page | [#227](../issues/227) | Furkan | 23.10.2023 | 2hr | 
 | Web Signup Page | [#225](../issues/229) | | 23.10.2023 | |
 | Web Login Page | [#228](../issues/228)| | 23.10.2023 | |
