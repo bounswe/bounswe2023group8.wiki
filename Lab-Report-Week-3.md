@@ -41,8 +41,9 @@ We are ahead of our schedule. There is nothing else to add.
 | Mobile Opening Page | [#222](../issues/222) | Meriç, Begüm | 23.10.2023 | 3 hr | 
 | Mobile Forgot Password Page | [#227](../issues/227) | Furkan | 23.10.2023 | 2hr | 
 | Web Signup Page | [#225](../issues/229) | Egemen | 23.10.2023 | 3hr |
-| Web Login Page | [#228](../issues/228)| | 23.10.2023 | |
-| Web Forgot Password Page | [#229](../issues/229)| | 23.10.2023 | | 
+| Web Login Page | [#228](../issues/228)| Sude | 23.10.2023 | 3hr |
+| Web Forgot Password Page | [#229](../issues/229)| Bahri | 23.10.2023 | 3hr | 
+| Web Opening Page | [#233](../issues/233)| Miraç | 23.10.2023 | 3hr | 
 | Backend - Add user service and authentication | [#226](../issues/226)| Baki, Bahadır | 23.10.2023 | 4h | 
 | Backend - Develop a working version of the interest area model | [#230](../issues/230)| Baki, Bahadır | 23.10.2023 | 4h | 
 | Backend - Develop a working version of the post model | [#231](../issues/231)| Baki, Bahadır | 23.10.2023 | 4h | 
