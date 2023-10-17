@@ -36,10 +36,10 @@ We are ahead of our schedule. There is nothing else to add.
 | Initialize web project | [#211](../issues/211), [#215](../issues/215), [#216](../issues/216) | Bahri | 17.10.2023 | 1hr |
 | Initialize mobile project | [#212](../issues/212) | Mobile Team | 17.10.2023 | 1hr | 
 | Improve the branch policy | [#213](../issues/213) |  | 20.10.2023 | 1hr |
-| Mobile Signup Page| [#224](../issues/224) | | 23.10.2023 | |
+| Mobile Signup Page| [#224](../issues/224) | Furkan | 23.10.2023 | 2hr |
 | Mobile Login Page | [#223](../issues/223) | | 23.10.2023 | |
 | Mobile Opening Page | [#222](../issues/222) | | 23.10.2023 | | 
-| Mobile Forgot Password Page | [#227](../issues/227) | | 23.10.2023 | | 
+| Mobile Forgot Password Page | [#227](../issues/227) | Furkan | 23.10.2023 | 2hr | 
 | Web Signup Page | [#225](../issues/229) | | 23.10.2023 | |
 | Web Login Page | [#228](../issues/228)| | 23.10.2023 | |
 | Web Forgot Password Page | [#229](../issues/229)| | 23.10.2023 | | 
