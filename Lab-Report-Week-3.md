@@ -5,6 +5,7 @@
 
 ## Progress Summary
 **This week** We have revised most of our design, created a basic project plan to have some sort of understanding of our roadmap and prepared ourselves for the implementation of the project. We have decided on which technologies to use and initialized parts of our project. 
+
 **Next week** We will 
 
 ## What was planned for the week? How did it go?
@@ -32,7 +33,7 @@ We are ahead of our schedule. There is nothing else to add.
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Initialize web project | [#211](../issues/211) | Bahri | 17.10.2023 | 1hr |
+| Initialize web project | [#211](../issues/211), [#215](../issues/215), [#216](../issues/216) | Bahri | 17.10.2023 | 1hr |
 | Initialize mobile project | [#212](../issues/212) | Mobile Team | 17.10.2023 | 1hr | 
 | Improve the branch policy | [#213](../issues/213) |  | 20.10.2023 | 1hr |
 | | | | | |
