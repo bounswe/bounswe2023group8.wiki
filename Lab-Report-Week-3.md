@@ -5,6 +5,7 @@
 
 ## Progress Summary
 **This week** We have revised most of our design, created a basic project plan to have some sort of understanding of our roadmap and prepared ourselves for the implementation of the project. We have decided on which technologies to use and initialized parts of our project. 
+**Next week** We will 
 
 ## What was planned for the week? How did it go?
 
