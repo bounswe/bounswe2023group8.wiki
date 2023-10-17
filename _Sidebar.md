@@ -16,6 +16,7 @@
   - [Branching Model](https://github.com/bounswe/bounswe2023group8/wiki/Branching-Model)
   - [Project Plan](https://github.com/bounswe/bounswe2023group8/wiki/Project-Plan)
   - [Refactored Class Diagram](https://github.com/bounswe/bounswe2023group8/wiki/Refactored-Class-Diagram)
+  - [Technologies to be Used](https://github.com/bounswe/bounswe2023group8/wiki/Technologies-to-be-Used)
 
 
 </details> 
