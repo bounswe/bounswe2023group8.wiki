@@ -43,9 +43,9 @@ We are ahead of our schedule. There is nothing else to add.
 | Web Signup Page | [#225](../issues/229) | | 23.10.2023 | |
 | Web Login Page | [#228](../issues/228)| | 23.10.2023 | |
 | Web Forgot Password Page | [#229](../issues/229)| | 23.10.2023 | | 
-| Add user service and authentication | [#226](../issues/226)| | 23.10.2023 | | 
-| Develop a working version of the interest area model | [#230](../issues/230)| | 23.10.2023 | | 
-| Develop a working version of the post model | [#231](../issues/231)| | 23.10.2023 | | 
+| Add user service and authentication | [#226](../issues/226)| Baki, Bahadır | 23.10.2023 | 4h | 
+| Develop a working version of the interest area model | [#230](../issues/230)| Baki, Bahadır | 23.10.2023 | 4h | 
+| Develop a working version of the post model | [#231](../issues/231)| Baki, Bahadır | 23.10.2023 | 4h | 
 
 
 ## Risks
