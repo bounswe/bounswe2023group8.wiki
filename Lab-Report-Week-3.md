@@ -1,0 +1,59 @@
+# Project Development Weekly Progress Report
+
+**Team Name:** Web Info Aggregator   
+**Date:** 17.10.2023
+
+## Progress Summary
+**This week** We have revised most of our design, created a basic project plan to have some sort of understanding of our roadmap and prepared ourselves for the implementation of the project. We have decided on which technologies to use and initialized parts of our project. 
+
+## What was planned for the week? How did it go?
+
+| Description | Issue | Assignee | Due | Artifact | Estimated Duration | Actual Duration | 
+| -------- | ----- | -------- | --- | --- | --- | --- |
+| Revising requirement specifications. | [#192](../issues/192) | Egemen, Baki, Bahadır, Meriç | 13.10.2023 | [Requirement Specifications](https://github.com/bounswe/bounswe2023group8/wiki/Requirements) | 4hr | 4hr |
+| Revisiting the use-case diagram. | [#193](../issues/193) | Meriç, Enes | 16.10.2023 |[Use Case Diagram](https://github.com/bounswe/bounswe2023group8/wiki/Use-Case-Diagram) | 3hr | 2hr |
+| Revisiting the mock-ups. | [#194](../issues/194) | Begüm, Sude, Bahri | 16.10.2023 | [Mock-ups](https://github.com/bounswe/bounswe2023group8/wiki/Mock-ups) | 4hr | 3hr |
+| Revisiting class diagrams | [#195](../issues/195) | Bahadır, Baki, Furkan | 16.10.2023 | [Refactored Class Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Refactored-Class-Diagram) | 5hr| 3hr |
+| Revisiting sequence diagram. | [#196](../issues/196) | Miraç, Egemen, Ömer Faruk, Begüm, Sude| 16.10.2023 | [Sequence Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Sequence-Diagram) | 7hr | 1hr |
+| Decide on technologies for the development of our project | [#202](../issues/202), [#203](../issues/203), [#204](../issues/204)| All Members | 16.10.2023 | [Technologies to be Used](https://github.com/bounswe/bounswe2023group8/wiki/Technologies-to-be-Used) | 30min | 15 min |
+
+
+## Completed tasks that were not planned for the week
+
+| Description  | Issue | Assignee | Due | Artifact |
+| -------- | ----- | -------- | --- | --- |
+| Initialize Backend Spring Project | [#207](../issues/207) | Bahadır, Baki | 17.10.2023 | [#214](../pull/214) |
+| Create and Document DB Details | [#209](../issues/209) | Bahadır, Baki | 17.10.2023 | Comments under [#209](../issues/209) |
+
+## Planned vs. Actual
+We are ahead of our schedule. There is nothing else to add.
+
+## Your plans for the next week
+| Description | Issue | Assignee | Due | Estimated Duration |
+| --- | --- | --- | --- | --- |
+| Initialize web project | [#211](../issues/211) | Bahri | 17.10.2023 | 1hr |
+| Initialize mobile project | [#212](../issues/212) | Mobile Team | 17.10.2023 | 1hr | 
+| Improve the branch policy | [#213](../issues/213) |  | 20.10.2023 | 1hr |
+| | | | | |
+
+
+## Risks
+Initially we made plans for doing singular tasks each week until the end of the term. For example, if the mobile team is supposed to create Views for Authentication flow during a week, there will be -most probably- 3 views to create. This means that for a team with 5 members, 2 people will have no work to do since working on a single file with more than one person will complicate the process. We might need to replan our weekly tasks and complete them in parallel.
+
+
+## Participants
+
+| Name | Participation |
+| --- | --- |
+| Bahadır Gezer | ✅ |
+| Hasan Baki Küçükçakıroğlu | ✅ |
+| Egemen Kaplan | ✅ |
+| İbrahim Furkan Özçelik | ✅ |
+| Ömer Faruk Çelik | ✅ |
+| Begüm Yivli | ✅ |
+| Enes Yıldız | ✅ |
+| Sude Konyalıoğlu | ✅ |
+| Bahri Alabey | ✅ |
+| Orkun Mahir Kılıç | ❌ |
+| Miraç Öztürk | ✅ |
+| Meriç Keskin | ✅ |
