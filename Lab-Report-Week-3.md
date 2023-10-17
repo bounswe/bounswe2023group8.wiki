@@ -6,7 +6,7 @@
 ## Progress Summary
 **This week** We have revised most of our design, created a basic project plan to have some sort of understanding of our roadmap and prepared ourselves for the implementation of the project. We have decided on which technologies to use and initialized parts of our project. 
 
-**Next week** We will 
+**Next week** We will be implementing our Authentication flow on mobile, web and backend sides. 
 
 ## What was planned for the week? How did it go?
 
@@ -36,11 +36,20 @@ We are ahead of our schedule. There is nothing else to add.
 | Initialize web project | [#211](../issues/211), [#215](../issues/215), [#216](../issues/216) | Bahri | 17.10.2023 | 1hr |
 | Initialize mobile project | [#212](../issues/212) | Mobile Team | 17.10.2023 | 1hr | 
 | Improve the branch policy | [#213](../issues/213) |  | 20.10.2023 | 1hr |
-| | | | | |
+| Mobile Signup Page| [#224](../issues/224) | | 23.10.2023 | |
+| Mobile Login Page | [#223](../issues/223) | | 23.10.2023 | |
+| Mobile Opening Page [#222](../issues/222) | | 23.10.2023 | | 
+| Mobile Forgot Password Page [#227](../issues/227) | | 23.10.2023 | | 
+| Web Signup Page | [#225](../issues/229) | | 23.10.2023 | |
+| Web Login Page | [#228](../issues/228)| | 23.10.2023 | |
+| Web Forgot Password Page | [#229](../issues/229)| | 23.10.2023 | | 
+| Add user service and authentication | [#226](../issues/226)| | 23.10.2023 | | 
+| Develop a working version of the interest area model | [#230](../issues/230)| | 23.10.2023 | | 
+| Develop a working version of the post model | [#231](../issues/231)| | 23.10.2023 | | 
 
 
 ## Risks
-Initially we made plans for doing singular tasks each week until the end of the term. For example, if the mobile team is supposed to create Views for Authentication flow during a week, there will be -most probably- 3 views to create. This means that for a team with 5 members, 2 people will have no work to do since working on a single file with more than one person will complicate the process. We might need to replan our weekly tasks and complete them in parallel.
+Initially we made plans for doing singular tasks each week until the end of the term. For example, if the mobile team is supposed to create Views for Authentication flow during a week, there will be -most probably- 3 views to create. This means that for a team with 5 members, 2 people will have no work to do since working on a single file with more than one person will complicate the process. We might need to replan our weekly tasks and complete them in parallel so that we can utilize this unused source of manpower. 
 
 
 ## Participants
