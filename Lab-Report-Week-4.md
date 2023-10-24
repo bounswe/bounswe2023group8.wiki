@@ -53,19 +53,17 @@ We are ahead of our plans.
 | Backend - Dockerize | [#268](https://github.com/bounswe/bounswe2023group8/issues/268) | Bahadır | 31.10.2023 | 3hr |
 | Backend - Deployment | [#269](https://github.com/bounswe/bounswe2023group8/issues/269) | Baki | 31.10.2023 | 5hr |
 | Mobile - Implement Bottom Navigation Bar| [#262](https://github.com/bounswe/bounswe2023group8/issues/262) | Faruk | 31.10.2023 |  |
-| Mobile - Create Post Model / Widget| [#263](https://github.com/bounswe/bounswe2023group8/issues/263) | Furkan | 31.10.2023 |  |
+| Mobile - Post Model / Widget| [#263](https://github.com/bounswe/bounswe2023group8/issues/263) | Furkan | 31.10.2023 |  |
 | Mobile - Follower Pop Up | [#266](https://github.com/bounswe/bounswe2023group8/issues/266) | Begüm | 31.10.2023 |  |
 | Mobile - Dockerize | [#267](https://github.com/bounswe/bounswe2023group8/issues/267) | Enes | 31.10.2023 |  |
 | Mobile - Profile Header| [#270](https://github.com/bounswe/bounswe2023group8/issues/270) | Begüm, Enes| 31.10.2023 |  |
 | Mobile - Combine Components Finalize Profile View| [#272](https://github.com/bounswe/bounswe2023group8/issues/272) | Faruk | 31.10.2023 |  |
 | Mobile - Following Pop Up| [#273](https://github.com/bounswe/bounswe2023group8/issues/273) | Meriç | 31.10.2023 |  |
 | Create Mock Data for Posts| [#264](https://github.com/bounswe/bounswe2023group8/issues/264) | Furkan | 31.10.2023 |  |
-| Web - Integrate Oauth Pages with Related Endpoints| [#265](https://github.com/bounswe/bounswe2023group8/issues/265) | Bahri | 31.10.2023 |  |
+| Web - Integrate Oauth Pages with Related Endpoints| [#265](https://github.com/bounswe/bounswe2023group8/issues/265) | Bahri | 31.10.2023 | 3hr |
 | Web - Dockerize| [#261](https://github.com/bounswe/bounswe2023group8/issues/261) | Bahri, Egemen | 31.10.2023 | 2hr |
-| | [#261](https://github.com/bounswe/bounswe2023group8/issues/261) | | 31.10.2023 |  |
-| | [#261](https://github.com/bounswe/bounswe2023group8/issues/261) | | 31.10.2023 |  |
-| | [#261](https://github.com/bounswe/bounswe2023group8/issues/261) | | 31.10.2023 |  |
-| | [#261](https://github.com/bounswe/bounswe2023group8/issues/261) | | 31.10.2023 |  |
+| Web - Wrappers| [#274](https://github.com/bounswe/bounswe2023group8/issues/274) | Egemen | 31.10.2023 | 2hr |
+| Web - Profile View| [#271](https://github.com/bounswe/bounswe2023group8/issues/271) | Egemen, Sude| 31.10.2023 | 7hr |
 
 ## Risks
 
