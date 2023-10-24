@@ -19,9 +19,9 @@
 | Mobile Login Page | [#223](../issues/223) | Ömer Faruk| 23.10.2023 | -- | 2 hr | -- |
 | Mobile Opening Page | [#222](../issues/222) | Meriç, Begüm | 23.10.2023 | -- | 3 hr | -- | 
 | Mobile Forgot Password Page | [#227](../issues/227) | Furkan | 23.10.2023 | -- | 2hr | -- | 
-| Web Signup Page | [#225](../issues/225) | Egemen, Bahri | 23.10.2023 | -- | 3hr | -- |
-| Web Login Page | [#228](../issues/228)| Sude | 23.10.2023 | -- | 3hr | -- |
-| Web Forgot Password Page | [#229](../issues/229)| Bahri, Egemen | 23.10.2023 | -- | 3hr | -- | 
+| Web Signup Page | [#225](../issues/225) | Egemen, Bahri | 23.10.2023 | [#250](../pull/250) | 3hr | 2hr |
+| Web Login Page | [#228](../issues/228)| Sude | 23.10.2023 | [#251](../pull/251) | 3hr | 45min |
+| Web Forgot Password Page | [#229](../issues/229)| Bahri, Egemen | 23.10.2023 | [#252](../pull/252) | 3hr |45 min | 
 | Web Opening Page | [#233](../issues/233)| Miraç | 23.10.2023 | -- | 3hr | -- | 
 | Backend - Add user service and authentication | [#226](../issues/226)| Baki, Bahadır | 23.10.2023 | -- | 4h | -- | 
 | Backend - Develop a working version of the interest area model | [#230](../issues/230)| Baki, Bahadır | 23.10.2023 | -- | 4h | -- | 
