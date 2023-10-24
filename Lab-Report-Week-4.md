@@ -15,32 +15,32 @@
 
 | Description | Issue | Assignee | Due | Artifact | Estimated Duration | Actual Duration | 
 | -------- | ----- | -------- | --- | --- | --- | --- |
-| Initialize web project | [#211](../issues/211), [#215](../issues/215), [#216](../issues/216) | Bahri | 17.10.2023 | [#220](../pull/220) | 1hr | 1hr |
-| Initialize mobile project | [#212](../issues/212) | Mobile Team | 17.10.2023 | -- | 1hr | 2hr |
-| Improve the branch policy | [#213](../issues/213) | Meriç | 20.10.2023 | [Branching Policy](https://github.com/bounswe/bounswe2023group8/wiki/Branching-Model) | 1hr | 1hr |
-| Mobile Signup Page| [#224](../issues/224) | Furkan, Enes | 23.10.2023 | [#254](../pull/254) | 2hr | 2hr |
-| Mobile Login Page | [#223](../issues/223) | Ömer Faruk| 23.10.2023 | [#238](../pull/238) | 2 hr | 3hr |
-| Mobile Opening Page | [#222](../issues/222) | Meriç, Begüm | 23.10.2023 | -- | 3 hr | | 
-| Mobile Forgot Password Page | [#227](../issues/227) | Furkan | 23.10.2023 | [#253](../pull/253) | 2hr | 1hr | 
-| Web Signup Page | [#225](../issues/225) | Egemen, Bahri | 23.10.2023 | [#250](../pull/250) | 3hr | 2hr |
-| Web Login Page | [#228](../issues/228)| Sude | 23.10.2023 | [#251](../pull/251) | 3hr | 45min |
-| Web Forgot Password Page | [#229](../issues/229)| Bahri, Egemen | 23.10.2023 | [#252](../pull/252) | 3hr |45 min | 
-| Web Opening Page | [#233](../issues/233)| Miraç | 23.10.2023 | [#260](../pull/260) | 3hr | -- | 
-| Backend - Add user service and authentication | [#226](../issues/226)| Baki, Bahadır | 23.10.2023 | [#249](../pull/249) | 4hr | 8hr | 
-| Backend - Develop a working version of the interest area model | [#230](../issues/230)| Bahadır | 23.10.2023 | [#249](../pull/249) | 4h | 4hr | 
-| Backend - Develop a working version of the post model | [#231](../issues/231)| Baki | 23.10.2023 | [#249](../pull/249) | 4h | 4hr | 
+| Initialize web project | [#211](https://github.com/bounswe/bounswe2023group8/issues/211), [#215](https://github.com/bounswe/bounswe2023group8/issues/215), [#216](https://github.com/bounswe/bounswe2023group8/issues/216) | Bahri | 17.10.2023 | [#220](https://github.com/bounswe/bounswe2023group8/pull/220) | 1hr | 1hr |
+| Initialize mobile project | [#212](https://github.com/bounswe/bounswe2023group8/issues/212) | Mobile Team | 17.10.2023 | -- | 1hr | 2hr |
+| Improve the branch policy | [#213](https://github.com/bounswe/bounswe2023group8/issues/213) | Meriç | 20.10.2023 | [Branching Policy](https://github.com/bounswe/bounswe2023group8/wiki/Branching-Model) | 1hr | 1hr |
+| Mobile Signup Page| [#224](https://github.com/bounswe/bounswe2023group8/issues/224) | Furkan, Enes | 23.10.2023 | [#254](https://github.com/bounswe/bounswe2023group8/pull/254) | 2hr | 2hr |
+| Mobile Login Page | [#223](https://github.com/bounswe/bounswe2023group8/issues/223) | Ömer Faruk| 23.10.2023 | [#238](https://github.com/bounswe/bounswe2023group8/pull/238) | 2 hr | 3hr |
+| Mobile Opening Page | [#222](https://github.com/bounswe/bounswe2023group8/issues/222) | Meriç, Begüm | 23.10.2023 | -- | 3 hr | | 
+| Mobile Forgot Password Page | [#227](https://github.com/bounswe/bounswe2023group8/issues/227) | Furkan | 23.10.2023 | [#253](https://github.com/bounswe/bounswe2023group8/pull/253) | 2hr | 1hr | 
+| Web Signup Page | [#225](https://github.com/bounswe/bounswe2023group8/issues/225) | Egemen, Bahri | 23.10.2023 | [#250](https://github.com/bounswe/bounswe2023group8/pull/250) | 3hr | 2hr |
+| Web Login Page | [#228](https://github.com/bounswe/bounswe2023group8/issues/228)| Sude | 23.10.2023 | [#251](https://github.com/bounswe/bounswe2023group8/pull/251) | 3hr | 45min |
+| Web Forgot Password Page | [#229](https://github.com/bounswe/bounswe2023group8/issues/229)| Bahri, Egemen | 23.10.2023 | [#252](https://github.com/bounswe/bounswe2023group8/pull/252) | 3hr |45 min | 
+| Web Opening Page | [#233](https://github.com/bounswe/bounswe2023group8/issues/233)| Miraç | 23.10.2023 | [#260](https://github.com/bounswe/bounswe2023group8/pull/260) | 3hr | -- | 
+| Backend - Add user service and authentication | [#226](https://github.com/bounswe/bounswe2023group8/issues/226)| Baki, Bahadır | 23.10.2023 | [#249](https://github.com/bounswe/bounswe2023group8/pull/249) | 4hr | 8hr | 
+| Backend - Develop a working version of the interest area model | [#230](https://github.com/bounswe/bounswe2023group8/issues/230)| Bahadır | 23.10.2023 | [#249](https://github.com/bounswe/bounswe2023group8/pull/249) | 4h | 4hr | 
+| Backend - Develop a working version of the post model | [#231](https://github.com/bounswe/bounswe2023group8/issues/231)| Baki | 23.10.2023 | [#249](https://github.com/bounswe/bounswe2023group8/pull/249) | 4h | 4hr | 
 
 
 ## Completed tasks that were not planned for the week
 
 | Description  | Issue | Assignee | Due | Artifact |
 | -------- | ----- | -------- | --- | --- |
-| Web - improve the base project structure | [#237](../issues/237) | Egemen, Bahri | 20.10.2023 | [#245](../pull/245) |
-| Backend- Global Exception Handler Mechanism|[#246](../issues/246)| Baki ||[#249](../pull/249)|
-| Configure Backend for Local Development by the Front Teams|[#236](../issues/236)| Bahadır | 24.10.2023 |[#249](../pull/249)|
-| Add a license for the App|[#241](../issues/241)| Bahadır | 24.10.2023 |[#249](../pull/249)|
-| Configure the Enigma Project for Different Development Workflows |[#243](../issues/243)| Bahadır | 24.10.2023 |[#249](../pull/249)| 
-| Initialize Repository Structure and Implement User Related Classes | [#248](../issues/248)| Baki | 24.10.2023 |[#249](../pull/249)|
+| Web - improve the base project structure | [#237](https://github.com/bounswe/bounswe2023group8/issues/237) | Egemen, Bahri | 20.10.2023 | [#245](https://github.com/bounswe/bounswe2023group8/pull/245) |
+| Backend- Global Exception Handler Mechanism|[#246](https://github.com/bounswe/bounswe2023group8/issues/246)| Baki ||[#249](https://github.com/bounswe/bounswe2023group8/pull/249)|
+| Configure Backend for Local Development by the Front Teams|[#236](https://github.com/bounswe/bounswe2023group8/issues/236)| Bahadır | 24.10.2023 |[#249](https://github.com/bounswe/bounswe2023group8/pull/249)|
+| Add a license for the App|[#241](https://github.com/bounswe/bounswe2023group8/issues/241)| Bahadır | 24.10.2023 |[#249](https://github.com/bounswe/bounswe2023group8/pull/249)|
+| Configure the Enigma Project for Different Development Workflows |[#243](https://github.com/bounswe/bounswe2023group8/issues/243)| Bahadır | 24.10.2023 |[#249](https://github.com/bounswe/bounswe2023group8/pull/249)| 
+| Initialize Repository Structure and Implement User Related Classes | [#248](https://github.com/bounswe/bounswe2023group8/issues/248)| Baki | 24.10.2023 |[#249](https://github.com/bounswe/bounswe2023group8/pull/249)|
 
 ## Planned vs. Actual
 We are ahead of our plans.
@@ -48,10 +48,10 @@ We are ahead of our plans.
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | -------- | ----- | -------- | --- | --- |
-| Backend - /auth/logout | [#259](../issues/259) | Bahadır | 31.10.2023 | 3hr |
-| Backend - /auth/forgot-password | [#258](../issues/258) | Baki | 31.10.2023 | 5hr |
-| Backend - Dockerize | [#268](../issues/268) | Bahadır | 31.10.2023 | 3hr |
-| Backend - Deployment | [#269](../issues/269) | Baki | 31.10.2023 | 5hr |
+| Backend - /auth/logout | [#259](https://github.com/bounswe/bounswe2023group8/issues/259) | Bahadır | 31.10.2023 | 3hr |
+| Backend - /auth/forgot-password | [#258](https://github.com/bounswe/bounswe2023group8/issues/258) | Baki | 31.10.2023 | 5hr |
+| Backend - Dockerize | [#268](https://github.com/bounswe/bounswe2023group8/issues/268) | Bahadır | 31.10.2023 | 3hr |
+| Backend - Deployment | [#269](https://github.com/bounswe/bounswe2023group8/issues/269) | Baki | 31.10.2023 | 5hr |
 
 
 ## Risks
