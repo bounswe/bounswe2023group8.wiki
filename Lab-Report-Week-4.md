@@ -1,12 +1,12 @@
 # Project Development Weekly Progress Report
 
 **Team Name:** Web Info Aggregator   
-**Date:** 17.10.2023
+**Date:** 24.10.2023
 
 ## Progress Summary
-**This week** We have revised most of our design, created a basic project plan to have some sort of understanding of our roadmap and prepared ourselves for the implementation of the project. We have decided on which technologies to use and initialized parts of our project. 
+**This week** 
 
-**Next week** We will be implementing our Authentication flow on mobile, web and backend sides. 
+**Next week** 
 
 ## What was planned for the week? How did it go?
 
@@ -32,16 +32,14 @@
 
 | Description  | Issue | Assignee | Due | Artifact |
 | -------- | ----- | -------- | --- | --- |
-| Initialize Backend Spring Project | [#207](../issues/207) | Bahadır, Baki | 17.10.2023 | [#214](../pull/214) |
-| Create and Document DB Details | [#209](../issues/209) | Bahadır, Baki | 17.10.2023 | Comments under [#209](../issues/209) |
+| Web - improve the base project structure | [#237](../issues/237) | Egemen, Bahri | 20.10.2023 | [#245](../pull/245) |
 
 ## Planned vs. Actual
-We are ahead of our schedule. There is nothing else to add.
 
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Initialize web project | [#211](../issues/211), [#215](../issues/215), [#216](../issues/216) | Bahri | 17.10.2023 | 1hr |
+| -- | -- | -- | -- | -- |
 
 ## Risks
 
