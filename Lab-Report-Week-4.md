@@ -27,8 +27,8 @@
 | Web Forgot Password Page | [#229](../issues/229)| Bahri, Egemen | 23.10.2023 | [#252](../pull/252) | 3hr |45 min | 
 | Web Opening Page | [#233](../issues/233)| Miraç | 23.10.2023 | [#260](../pull/260) | 3hr | -- | 
 | Backend - Add user service and authentication | [#226](../issues/226)| Baki, Bahadır | 23.10.2023 | [#249](../pull/249) | 4hr | 8hr | 
-| Backend - Develop a working version of the interest area model | [#230](../issues/230)| Baki, Bahadır | 23.10.2023 | [#249](../pull/249) | 4h | 4hr | 
-| Backend - Develop a working version of the post model | [#231](../issues/231)| Baki, Bahadır | 23.10.2023 | [#249](../pull/249) | 4h | 4hr | 
+| Backend - Develop a working version of the interest area model | [#230](../issues/230)| Bahadır | 23.10.2023 | [#249](../pull/249) | 4h | 4hr | 
+| Backend - Develop a working version of the post model | [#231](../issues/231)| Baki | 23.10.2023 | [#249](../pull/249) | 4h | 4hr | 
 
 
 ## Completed tasks that were not planned for the week
