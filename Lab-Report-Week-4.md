@@ -17,7 +17,7 @@
 | -------- | ----- | -------- | --- | --- | --- | --- |
 | Initialize web project | [#211](../issues/211), [#215](../issues/215), [#216](../issues/216) | Bahri | 17.10.2023 | [#220](../pull/220) | 1hr | 1hr |
 | Initialize mobile project | [#212](../issues/212) | Mobile Team | 17.10.2023 | -- | 1hr | 2hr |
-| Improve the branch policy | [#213](../issues/213) | Meriç | 20.10.2023 | [Branching](https://github.com/bounswe/bounswe2023group8/wiki/Branching-Model) | 1hr | 1hr |
+| Improve the branch policy | [#213](../issues/213) | Meriç | 20.10.2023 | [Branching Policy](https://github.com/bounswe/bounswe2023group8/wiki/Branching-Model) | 1hr | 1hr |
 | Mobile Signup Page| [#224](../issues/224) | Furkan, Enes | 23.10.2023 | [#254](../pull/254) | 2hr | 2hr |
 | Mobile Login Page | [#223](../issues/223) | Ömer Faruk| 23.10.2023 | [#238](../pull/238) | 2 hr | 3hr |
 | Mobile Opening Page | [#222](../issues/222) | Meriç, Begüm | 23.10.2023 | -- | 3 hr | | 
@@ -67,5 +67,5 @@ We are ahead of our plans.
 | Enes Yıldız | ✅ |
 | Sude Konyalıoğlu | ✅ |
 | Bahri Alabey | ✅ |
-| Miraç Öztürk | ✅ |
+| Miraç Öztürk | ❌  |
 | Meriç Keskin | ✅ |
