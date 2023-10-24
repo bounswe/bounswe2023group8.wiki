@@ -27,44 +27,65 @@ This GitHub wiki page outlines the guidelines for the branching strategy and rel
 
 When the source code in the develop branch is stable and ready to be released, all changes should be merged back into main and tagged with a release number. This is further discussed in the "Release Branches" subsection.
 
-## Supporting Branches
+## Branch Organization
 
-Apart from the main branches (`main` and `dev`), our development model uses several supporting branches to enable parallel development between team members, track features, prepare for production releases, and address live production issues. These branches have a limited lifespan as they will eventually be removed.
+### Projects
+
+As main and dev branches are our collaborated project branches, we need separation for different projects (practice-app and web-info-aggregator). To achieve this separation in our branch system, branch names will start with [PROJECT]/... and will continue with team information or supporting branch information depending on the project. For the practice-app, as there are no separated teams, branch name will continue with supporting branches directly, however, for the web-info-aggregator project, different teams must be indicated first.
+
+### Teams
+
+For the web-info-aggregator project, we need separation for different teams (backend, frontend and mobile). To achieve this separation branch names will continue with .../[TEAM]/... after project information. Branch name will further continue with supporting branch information. Every team will have a master branch that will be named as /[PROJECT]/[TEAM]/master-[TEAM]. The master branch will serve to assemble different supporting branches of the team.
+
+### Supporting Branches
+
+Apart from the project and team separation, all branches will continue with supporting branches information. Our development model uses several supporting branches to enable parallel development between members, track features, and address live production issues. These branches have a limited lifespan as they will eventually be removed.
 
 The different types of branches we may use are:
 
-* Feature branches
-* Release branches
-* Hotfix branches
+* #### Feature Branches 
 
-Although they are not technically "special," we categorize them by how we use them.
-
-### Feature Branches 
+Feature branches are used to develop new features for the upcoming or a distant future release. When starting development of a feature, the target release may be unknown. A feature branch exists as long as the feature is in development but will eventually be merged back into develop to add the new feature to the upcoming release or discarded if it is not satisfactory.
 
 May branch off from:
 
 ```dev```
+```master-<TEAM>```
 
 Must merge back into:
 
 ```dev```
+```master-<TEAM>```
 
-Branch naming convention: `<project-name>-<issue-number>` e.g. PA-141 (Practice App, issue #141 for this repository)
+Branch name will continue with .../feature/...
 
-Project Names:
-* PA - Practice App
-* WA - Web Info Aggregator
-
-Feature branches (or topic branches) are used to develop new features for the upcoming or a distant future release. When starting development of a feature, the target release may be unknown. A feature branch exists as long as the feature is in development but will eventually be merged back into develop to add the new feature to the upcoming release or discarded if it is not satisfactory. 
-
-To create feature branches, branch off from `dev` and use a proper name that incorporates the issue number in the branch name.
-
-Finished features should be merged back to `dev` through a pull request between the feature branch and `dev`. The pull request should include a link to the issue that the branch is open for and can be opened as soon as changes are pushed to origin. 
+The pull request should include a link to the issue that the branch is open for and can be opened as soon as changes are pushed to origin. 
 
 Issues about the codebase should be created considering the feature branching policy in place. Each issue should correspond to one feature branch. So codebase issues should not be over inflated, thus allowing meaningful progress in the `dev` branch. To link issues with branches and commits, either use the issue link in your commit message, or add a link to the commit in the issue as a comment. This is not required but is very appreciated. Issues should be closed when the feature branch is merged into `dev`, or if the feature is not required anymore and no further work will be done on the branch. These branches should be pushed to origin and linked to the issue and pull requests should be created as soon as changes are made on the branch. The pull request and issue should also be linked together for easy access. 
 
+* #### Fix Branches 
 
-### Release Branches 
+Fix branches are used to fix bugs or issues in production quickly. They are created from the corresponding tag on the main branch that marks the production version when a critical bug in a production version must be resolved immediately.
+
+While team members continue working on the develop branch, another person can prepare a quick production fix using a hotfix branch.
+
+May branch off from:
+
+```dev```
+```master-<TEAM>```
+
+Must merge back into:
+
+```dev```
+```master-<TEAM>```
+
+Branch name will continue with .../fix/...
+
+To create a hotfix branch, branch off from `main` and merge back into `main` and `dev`. A new version number is required for the merge into main, obtained by incrementing the current version by 0.0.1.
+
+Hotfix branches are not frequently used but included in this guide for completeness.
+
+#### Release Branches 
 
 May branch off from:
 
@@ -83,26 +104,6 @@ A new release branch should be created from develop when it almost reflects the 
 At the start of a release branch, the upcoming release is assigned a version number. Version number bumping is done in increments of 0.1. For example, the initial release will be release-0.1, and release-0.2 for the next one, etc. The version number may change based on the requirements of the release and its impact on the application state.
 
 To create a release branch, branch off from `dev`. After the release operations are complete, merge the release branch back into `dev` and `main`. The merge into `main` denotes a release, and after this merge, we have effectively created a release, so the release branch created can be deleted. The `main` branch should be tagged with the release version number. 
-
-### Hotfix Branches 
-
-May branch off from:
-
-`main`
-
-Must merge back into:
-
-`dev` and `main`
-
-Branch naming convention: hotfix-*
-
-Hotfix branches are used to fix critical bugs or issues in production quickly. They are created from the corresponding tag on the main branch that marks the production version when a critical bug in a production version must be resolved immediately.
-
-While team members continue working on the develop branch, another person can prepare a quick production fix using a hotfix branch.
-
-To create a hotfix branch, branch off from `main` and merge back into `main` and `dev`. A new version number is required for the merge into main, obtained by incrementing the current version by 0.0.1.
-
-Hotfix branches are not frequently used but included in this guide for completeness.
 
 ## Lastly
 
