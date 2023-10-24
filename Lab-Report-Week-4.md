@@ -20,12 +20,12 @@
 | Improve the branch policy | [#213](https://github.com/bounswe/bounswe2023group8/issues/213) | Meriç | 20.10.2023 | [Branching Policy](https://github.com/bounswe/bounswe2023group8/wiki/Branching-Model) | 1hr | not completed |
 | Mobile Signup Page| [#224](https://github.com/bounswe/bounswe2023group8/issues/224) | Furkan, Enes | 23.10.2023 | [#254](https://github.com/bounswe/bounswe2023group8/pull/254) | 2hr | 2hr |
 | Mobile Login Page | [#223](https://github.com/bounswe/bounswe2023group8/issues/223) | Ömer Faruk| 23.10.2023 | [#238](https://github.com/bounswe/bounswe2023group8/pull/238) | 2 hr | 3hr |
-| Mobile Opening Page | [#222](https://github.com/bounswe/bounswe2023group8/issues/222) | Meriç, Begüm | 23.10.2023 | -- | 3 hr | | 
+| Mobile Opening Page | [#222](https://github.com/bounswe/bounswe2023group8/issues/222) | Meriç, Begüm | 23.10.2023 | [#260](https://github.com/bounswe/bounswe2023group8/pull/260) | 3 hr | | 
 | Mobile Forgot Password Page | [#227](https://github.com/bounswe/bounswe2023group8/issues/227) | Furkan | 23.10.2023 | [#253](https://github.com/bounswe/bounswe2023group8/pull/253) | 2hr | 1hr | 
 | Web Signup Page | [#225](https://github.com/bounswe/bounswe2023group8/issues/225) | Egemen, Bahri | 23.10.2023 | [#250](https://github.com/bounswe/bounswe2023group8/pull/250) | 3hr | 2hr |
 | Web Login Page | [#228](https://github.com/bounswe/bounswe2023group8/issues/228)| Sude | 23.10.2023 | [#251](https://github.com/bounswe/bounswe2023group8/pull/251) | 3hr | 45min |
 | Web Forgot Password Page | [#229](https://github.com/bounswe/bounswe2023group8/issues/229)| Bahri, Egemen | 23.10.2023 | [#252](https://github.com/bounswe/bounswe2023group8/pull/252) | 3hr |45 min | 
-| Web Opening Page | [#233](https://github.com/bounswe/bounswe2023group8/issues/233)| Miraç | 23.10.2023 | [#260](https://github.com/bounswe/bounswe2023group8/pull/260) | 3hr | -- | 
+| Web Opening Page | [#233](https://github.com/bounswe/bounswe2023group8/issues/233)| Miraç | 23.10.2023 | -- | 3hr | -- | 
 | Backend - Add user service and authentication | [#226](https://github.com/bounswe/bounswe2023group8/issues/226)| Baki, Bahadır | 23.10.2023 | [#249](https://github.com/bounswe/bounswe2023group8/pull/249) | 4hr | 8hr | 
 | Backend - Develop a working version of the interest area model | [#230](https://github.com/bounswe/bounswe2023group8/issues/230)| Bahadır | 23.10.2023 | [#249](https://github.com/bounswe/bounswe2023group8/pull/249) | 4h | 4hr | 
 | Backend - Develop a working version of the post model | [#231](https://github.com/bounswe/bounswe2023group8/issues/231)| Baki | 23.10.2023 | [#249](https://github.com/bounswe/bounswe2023group8/pull/249) | 4h | 4hr | 
