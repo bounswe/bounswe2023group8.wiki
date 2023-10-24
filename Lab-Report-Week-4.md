@@ -17,7 +17,7 @@
 | -------- | ----- | -------- | --- | --- | --- | --- |
 | Initialize web project | [#211](https://github.com/bounswe/bounswe2023group8/issues/211), [#215](https://github.com/bounswe/bounswe2023group8/issues/215), [#216](https://github.com/bounswe/bounswe2023group8/issues/216) | Bahri | 17.10.2023 | [#220](https://github.com/bounswe/bounswe2023group8/pull/220) | 1hr | 1hr |
 | Initialize mobile project | [#212](https://github.com/bounswe/bounswe2023group8/issues/212) | Mobile Team | 17.10.2023 | -- | 1hr | 2hr |
-| Improve the branch policy | [#213](https://github.com/bounswe/bounswe2023group8/issues/213) | Meriç | 20.10.2023 | [Branching Policy](https://github.com/bounswe/bounswe2023group8/wiki/Branching-Model) | 1hr | 1hr |
+| Improve the branch policy | [#213](https://github.com/bounswe/bounswe2023group8/issues/213) | Meriç | 20.10.2023 | [Branching Policy](https://github.com/bounswe/bounswe2023group8/wiki/Branching-Model) | 1hr | not completed |
 | Mobile Signup Page| [#224](https://github.com/bounswe/bounswe2023group8/issues/224) | Furkan, Enes | 23.10.2023 | [#254](https://github.com/bounswe/bounswe2023group8/pull/254) | 2hr | 2hr |
 | Mobile Login Page | [#223](https://github.com/bounswe/bounswe2023group8/issues/223) | Ömer Faruk| 23.10.2023 | [#238](https://github.com/bounswe/bounswe2023group8/pull/238) | 2 hr | 3hr |
 | Mobile Opening Page | [#222](https://github.com/bounswe/bounswe2023group8/issues/222) | Meriç, Begüm | 23.10.2023 | -- | 3 hr | | 
@@ -64,9 +64,10 @@ We are ahead of our plans.
 | Web - Dockerize| [#261](https://github.com/bounswe/bounswe2023group8/issues/261) | Bahri, Egemen | 31.10.2023 | 2hr |
 | Web - Wrappers| [#274](https://github.com/bounswe/bounswe2023group8/issues/274) | Egemen | 31.10.2023 | 2hr |
 | Web - Profile View| [#271](https://github.com/bounswe/bounswe2023group8/issues/271) | Egemen, Sude| 31.10.2023 | 7hr |
+| Improve the branch policy | [#213](https://github.com/bounswe/bounswe2023group8/issues/213) | Meriç | 20.10.2023 | 2hr |
 
 ## Risks
-
+Implementing too many new features right before a customer milestone will create some problems with time management. We need to implement and test everything together and make sure that they work and then prepare milestone artifacts for everything we have done so far. Running on constant deadlines is becoming our lifestyle
 
 
 ## Participants
