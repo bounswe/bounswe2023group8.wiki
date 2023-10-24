@@ -48,10 +48,10 @@ We are ahead of our plans.
 ## Your plans for the next week
 | Description | Issue | Assignee | Due | Estimated Duration |
 | -------- | ----- | -------- | --- | --- |
-| Backend - /auth/logout | [#259](../issues/259) | Baki,Bahadır | 31.10.2023 | 3hr |
-| Backend - /auth/forgot-password | [#258](../issues/258) | Baki,Bahadır | 31.10.2023 | 5hr |
-| Backend - Dockerize | [#268](../issues/268) | Baki,Bahadır | 31.10.2023 | 3hr |
-| Backend - Deployment | [#269](../issues/269) | Baki,Bahadır | 31.10.2023 | 5hr |
+| Backend - /auth/logout | [#259](../issues/259) | Bahadır | 31.10.2023 | 3hr |
+| Backend - /auth/forgot-password | [#258](../issues/258) | Baki | 31.10.2023 | 5hr |
+| Backend - Dockerize | [#268](../issues/268) | Bahadır | 31.10.2023 | 3hr |
+| Backend - Deployment | [#269](../issues/269) | Baki | 31.10.2023 | 5hr |
 
 
 ## Risks
