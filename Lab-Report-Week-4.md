@@ -56,7 +56,7 @@ We are ahead of our plans.
 | Mobile - Post Model / Widget| [#263](https://github.com/bounswe/bounswe2023group8/issues/263) | Furkan | 31.10.2023 | 2hr |
 | Mobile - Follower Pop Up | [#266](https://github.com/bounswe/bounswe2023group8/issues/266) | Begüm | 31.10.2023 | 3hr |
 | Mobile - Dockerize | [#267](https://github.com/bounswe/bounswe2023group8/issues/267) | Enes | 31.10.2023 | 1hr |
-| Mobile - Profile Header| [#270](https://github.com/bounswe/bounswe2023group8/issues/270) | Begüm, Enes| 31.10.2023 | 3 |
+| Mobile - Profile Header| [#270](https://github.com/bounswe/bounswe2023group8/issues/270) | Begüm, Enes| 31.10.2023 | 3hr |
 | Mobile - Combine Components Finalize Profile View| [#272](https://github.com/bounswe/bounswe2023group8/issues/272) | Ömer | 231.10.2023 | 1hr |
 | Mobile - Following Pop Up| [#273](https://github.com/bounswe/bounswe2023group8/issues/273) | Meriç | 31.10.2023 | 3hr |
 | Create Mock Data for Posts| [#264](https://github.com/bounswe/bounswe2023group8/issues/264) | Furkan | 31.10.2023 | 1hr |
