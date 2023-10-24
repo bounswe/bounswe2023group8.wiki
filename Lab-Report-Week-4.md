@@ -67,7 +67,7 @@ We are ahead of our plans.
 | Improve the branch policy | [#213](https://github.com/bounswe/bounswe2023group8/issues/213) | Meriç | 20.10.2023 | 2hr |
 
 ## Risks
-Implementing too many new features right before a customer milestone will create some problems with time management. We need to implement and test everything together and make sure that they work and then prepare milestone artifacts for everything we have done so far. Running on constant deadlines is becoming our lifestyle
+Implementing too many new features right before a customer milestone will create some problems with time management. We need to implement and test everything together and make sure that they work. Furthermore, we need to prepare milestone artifacts for everything we have done so far. Running on constant deadlines is becoming our lifestyle
 
 
 ## Participants
