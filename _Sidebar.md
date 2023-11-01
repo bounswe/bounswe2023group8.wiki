@@ -59,7 +59,6 @@
   - [Bahadır Gezer](/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-About)
   - [Hasan Baki Küçükçakıroğlu](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About)
   - [Sude Konyalıoğlu](/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-About)
-  - [Orkun Mahir Kılıç](/bounswe/bounswe2023group8/wiki/Orkun-Mahir-Kılıç-About)
 </details>
 
 
