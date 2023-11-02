@@ -1,3 +1,5 @@
+<h2 align="center">CMPE451 - Project Development In Software Engineering<h3> 
+<h3 align="center">Group 8 - Web Info Aggregator<h4>
 
 ##  Deliverables
 
@@ -23,9 +25,6 @@ You can see our requirement specifications below.
    * **Post**: Main entities that users create when they want to save links. 
    * **Interest Area(IA)**: Main container of posts on the platform. Users create IAs in order to categorize their posts and share them with other users on the platform should they desire.
 
-You can find more details about these under item "1.2.1 Content"
-
-
 ## 1. 
 
 
@@ -33,68 +32,31 @@ You can find more details about these under item "1.2.1 Content"
 
 </details>
 
-<details><summary><h3>Mock-ups</h3></summary>
+<details><summary><h3>Software Design (UML diagrams)</h3></summary>
 
-You can see our mock-ups below.
 
 ***
 </details>
 
-<details><summary><h3>Mock-ups</h3></summary>
+<details><summary><h3>Scenarios and Mockups</h3></summary>
 
-You can see our mock-ups below.
 
 ***
 </details>
 
-<details><summary><h3>Mock-ups</h3></summary>
+<details><summary><h3>Project Plan, Communication Plan, Responsibility Assignment Matrixs</h3></summary>
 
-You can see our mock-ups below.
 
 ***
 </details>
 
-<details><summary><h3>Mock-ups</h3></summary>
+<details><summary><h3>Weekly reports and any additional meeting notes</h3></summary>
 
-You can see our mock-ups below.
 
 ***
 </details>
 
-<details><summary><h3>Mock-ups</h3></summary>
-
-You can see our mock-ups below.
-
-***
-</details>
-
-<details><summary><h3>Mock-ups</h3></summary>
-
-You can see our mock-ups below.
-
-***
-</details>
-
-<details><summary><h3>Mock-ups</h3></summary>
-
-You can see our mock-ups below.
-
-***
-</details>
-
-<details><summary><h3>Mock-ups</h3></summary>
-
-You can see our mock-ups below.
-
-***
-
-
-***
-
-<h1 align="center">Milestone 2 Report</h2>
-
-<h2 align="center">CMPE451 - Project Development In Software Engineering<h3> 
-<h3 align="center">Group 8 - Web Info Aggregator<h4>
+<details><summary><h3>Milestone Review</h3></summary>
 
 # 1. A Summary of the Project Status and Any Changes That Are Planned for Moving Forward
  ## 1.1. 
@@ -114,8 +76,19 @@ You can see our mock-ups below.
 # 6. The Requirements Addressed in This Milestone
  ## 6.1. 
 
-## 7. Individual Contribution Reports
+## 7. Individual Contributions
 * []()
+
+***
+</details>
+
+<details><summary><h3>Individual Contributions //bunu neden iki yerde yazmış</h3></summary>
+
+
+***
+</details>
+
+<details><summary><h3>A pre-release version of the software</h3></summary>
 
 
 
