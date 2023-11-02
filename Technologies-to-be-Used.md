@@ -12,3 +12,6 @@
 - IntellijIDEA as IDE
 
 ## Mobile
+- Flutter (Dart) Framework with Getx library
+- VSCode for IDE
+- Xcode and Android Studio for emulator
