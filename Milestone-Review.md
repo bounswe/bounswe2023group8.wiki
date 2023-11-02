@@ -1,5 +1,13 @@
 ### 1. Project status and any changes that are planned for moving forward.
 
+As we reach the initial milestone of our Web Info Aggregator project, we have taken significant steps to establish the fundamental elements of the concrete application. To enhance our project's efficiency and productivity, we have organized our development efforts into three distinct teams: backend, web, and mobile. This division allows us to work collaboratively in parallel, fostering a conducive environment for producing high-quality results through specialized task focus and the utilization of specialized frameworks.
+
+Following the initiation of our project components, our primary focus has been on refining the authentication processes. Authentication holds paramount importance within our project, given that each user possesses a unique account, and it is imperative to ensure the secure storage of user activities within the application. Accordingly, we have devoted considerable attention to the development of our authentication system, resulting in a coherent, well-defined, and fully functional system with intricate features such as email verification and a "forgot password" option.
+
+Subsequently, we have shifted our focus towards enhancing the user experience post-authentication, starting with the first in-application use case of our project: the Profile page. This page serves as a foundational element in demonstrating the basic structures of our project, providing simplified examples of posts and interest areas.
+
+We have maintained a diligent and determined pace since the inception of the Web Info Aggregator project. As we progress to the next phases, our project will continue to undergo numerous improvements and implementations, particularly with regard to essential structures requiring more comprehensive refinement. The strong foundation established by our well-executed authentication system instills confidence in the remainder of our project's development. We are poised and prepared to advance further, with unwavering determination, to finalize all the critical components of our project in a consistent and resolute manner.
+
 <details open ><summary><h3>2. Customer Feedback and Reflections</h3></summary>
 
 <details open ><summary><h3>Summary</h3></summary>
