@@ -17,6 +17,12 @@ Coded followings and followers modals. [#282](https://github.com/bounswe/bounswe
 
 Created use case scenarios. [#311](https://github.com/bounswe/bounswe2023group8/issues/311)
 
+Contributed partially to the creation of the milestone report 1. [#322](https://github.com/bounswe/bounswe2023group8/issues/322)
+
+Compiled and detailed the accumulated group data, notes, and ideas on customer feedback and reflections to prepare a summary. [#320](https://github.com/bounswe/bounswe2023group8/issues/320)
+
+Created individual contirbution report for the milestone 1. [#314](https://github.com/bounswe/bounswe2023group8/issues/314)
+
 ### Management-related significant issues:
 
 Attended meeting on project plan. [#206](https://github.com/bounswe/bounswe2023group8/issues/206)
