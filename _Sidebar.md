@@ -18,6 +18,7 @@
   - [Project Plan](https://github.com/bounswe/bounswe2023group8/wiki/Project-Plan)
   - [Refactored Class Diagram](https://github.com/bounswe/bounswe2023group8/wiki/Refactored-Class-Diagram)
   - [Technologies to be Used](https://github.com/bounswe/bounswe2023group8/wiki/Technologies-to-be-Used)
+  - [Responsibility Assigment Matrix](https://github.com/bounswe/bounswe2023group8/wiki/RAM(Responsibility-Assigment-Matrix))
   - [Customer Milestone 1 Deliverables](https://github.com/bounswe/bounswe2023group8/wiki/Customer-Milestone-1-Deliverables)
 
 </details> 
