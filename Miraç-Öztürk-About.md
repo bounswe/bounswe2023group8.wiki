@@ -12,5 +12,4 @@ It's fun for me to read nonfiction.
 
 ## Contact Information 
 * [Mail](mailto:mrcozturk@hotmail.com)
-* [Linkedin](https://www.linkedin.com/in/https://www.linkedin.com/in/mira%C3%A7-%C3%B6zt%C3%BCrk-990657256/)
 * [Github](https://github.com/ozturkMirac)
