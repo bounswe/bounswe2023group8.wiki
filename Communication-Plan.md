@@ -1,6 +1,6 @@
 | Subject  | Participators | Channel | Time |
 | ------------- | ------------- |------------- |------------- |
-| Discussing about weekly tasks under related channel  | All | Slack | Anytime |
+| Discussing about weekly tasks under related channel  | All | Discord | Anytime |
 | For questions and feedbacks from TA/Lecturer  | All | Discord | Anytime |
 | Weekly Meeting  | All | Zoom | 19:00 - 23:00 Tuesday |
 | Improving project  | All | Github | Anytime |
