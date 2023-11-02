@@ -18,6 +18,7 @@ There are resources across the web that are distributed across multiple websites
   - [Project Plan](https://github.com/bounswe/bounswe2023group8/wiki/Project-Plan)
   - [Refactored Class Diagram](https://github.com/bounswe/bounswe2023group8/wiki/Refactored-Class-Diagram)
   - [Technologies to be Used](https://github.com/bounswe/bounswe2023group8/wiki/Technologies-to-be-Used)
+  - [Milestone 1 Report](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-2-Report-(CMPE451))
 
 ## Who We Are
 **Frontend Team**
