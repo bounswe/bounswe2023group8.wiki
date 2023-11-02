@@ -20,9 +20,25 @@
   - [Technologies to be Used](https://github.com/bounswe/bounswe2023group8/wiki/Technologies-to-be-Used)
   - [Milestone 1 Report](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-2-Report-(CMPE451))
 
-
 </details> 
 
+<details open>
+  <summary> 👤 Individual Contribution Reports </summary>
+
+  - [Bahadır Gezer - Milestone 1]()
+  - [Bahri Alabey - Milestone 1]()
+  - [Begüm Yivli - Milestone 1]()
+  - [Egemen Kaplan - Milestone 1]()
+  - [Enes Yıldız - Milestone 1]()
+  - [Baki Küçükçakıroğlu - Milestone 1]()
+  - [İbrahim Furkan Özçelik - Milestone 1]()
+  - [Meriç Keskin - Milestone 1]()
+  - [Miraç Öztürk - Milestone 1]()
+  - [Sude Konyalıoğlu - Milestone 1]()
+  - [Ömer Faruk Çelik - Milestone 1]()
+
+
+</details>
 
 <details open>
   <summary> 🖇️ Lab Reports </summary>
