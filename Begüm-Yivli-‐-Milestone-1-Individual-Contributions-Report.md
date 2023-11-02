@@ -12,6 +12,7 @@ First weeks, my responsibilities were revising the diagram that I contributed la
 6. Created Opening Page for Mobile App [#222](../issues/222)
 7. Created Followings&Followers Pop-Up for Mobile App [#266](../issues/266)
 8. Edited Sidebar and Added Everybody for Individual Contribution Reports [#312](../issues/312)
+9. Evaluated of the status of deliverables and its impact on our project [#325](../issues/325)
 
 
 
@@ -23,6 +24,7 @@ First weeks, my responsibilities were revising the diagram that I contributed la
 **Management-related significant issues:** 
 1. Decided on Technologies for Mobile [#203](../issues/203)
 2. Created Project Plan [#293](../issues/293) 
+3. Evaluated of the status of deliverables and its impact on our project [#325](../issues/325)
 
 **Pull requests:** 
 I haven't had any conflict.
