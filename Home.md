@@ -10,6 +10,7 @@ There are resources across the web that are distributed across multiple websites
   - [Requirements](https://github.com/bounswe/bounswe2023group8/wiki/Requirements) 
   - [Mockups](https://github.com/bounswe/bounswe2023group8/wiki/Mock-ups) 
   - [Use Case Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Use-Case-Diagram)
+  - [Use Case Scenarios](https://github.com/bounswe/bounswe2023group8/wiki/Use-Case-Scenarios)
   - [Class Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Class-Diagrams)
   - [Sequence Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Sequence-Diagram)
   - [Communication Plan](https://github.com/bounswe/bounswe2023group8/wiki/Communication-Plan)
