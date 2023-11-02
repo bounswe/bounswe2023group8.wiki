@@ -28,12 +28,12 @@ The primary focus is on user-centric design, emphasizing a simple and accessible
 
 #### App Element Naming and Legal Considerations
 
--Naming elements within the application should be done with meticulous care. Correct designations have legal implications. 
+- Naming elements within the application should be done with meticulous care. Correct designations have legal implications. 
 - For instance, it's essential to use "shared" instead of "created" for posts and avoid generic terms like 'Post' in favor of 'Shared' or an appropriate alternative.
 
 #### Comprehensive Examples for Aggregatable Content
 
--When discussing content aggregation, it's important to provide comprehensive examples. We should avoid relying solely on text and strive to offer samples for everything we promise to customers. A diverse set of examples should illustrate the application's features, making it more engaging. 
+- When discussing content aggregation, it's important to provide comprehensive examples. We should avoid relying solely on text and strive to offer samples for everything we promise to customers. A diverse set of examples should illustrate the application's features, making it more engaging. 
 - Examples may include a variety of content sources like a song link from Spotify, an article from Academia, a video from YouTube, a movie review from IMDB, and more.
 
 #### Real-Life Scenarios and Convincing the Customer
