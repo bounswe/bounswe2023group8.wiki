@@ -27,13 +27,13 @@ I haven't had any conflict.
 
 
 Created:
-1. [#260] (../pull/260)
-2. [#260] (../pull/260)
-3. [#303] (../pull/303)
+1. [#260](https://github.com/bounswe/bounswe2023group8/pull/238)
+2. [#293](https://github.com/bounswe/bounswe2023group8/pull/293)
+3. [#303](https://github.com/bounswe/bounswe2023group8/pull/303)
 
 Reviewed:
-1. [#238] (../pull/238)
-2. [#277] (../pull/277)
+1. [#238](https://github.com/bounswe/bounswe2023group8/pull/238)
+2. [#277](https://github.com/bounswe/bounswe2023group8/pull/277)
 
 **Additional information:**
 I joined every lab session and brainstorm to create ideas for our mobile app.
