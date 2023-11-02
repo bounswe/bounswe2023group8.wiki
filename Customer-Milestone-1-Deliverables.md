@@ -52,7 +52,7 @@
  
 </details>
 
-### 6. [Milestone Review](https://github.com/bounswe/bounswe2023group8/wiki/Milstone-Review)
+### 6. [Milestone Review](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-Review)
 
 
 <details open>
