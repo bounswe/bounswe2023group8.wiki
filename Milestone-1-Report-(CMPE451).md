@@ -1,6 +1,19 @@
 <h2 align="center">CMPE451 - Project Development In Software Engineering<h3> 
 <h3 align="center">Group 8 - Web Info Aggregator<h4>
 
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahad%C4%B1r-Gezer-About">Bahadır Gezer</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-About">Begüm Yivli</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyal%C4%B1o%C4%9Flu-About">Sude Konyalıoğlu</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-About">Egemen Kaplan</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Enes-Y%C4%B1ld%C4%B1z-About">Enes Yıldız</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Ibrahim-Furkan-Ozcelik-About">Furkan Özçelik</a> (Communicator)</p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About">Hasan Baki Küçükçakıroğlu</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-About">Meriç Keskin</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About">Miraç Öztürk</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/%C3%96mer-Faruk-%C3%87elik-About">Ömer Faruk Çelik</a></p>
+<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-K%C4%B1l%C4%B1%C3%A7-About">Orkun Kılıç</a> (Withdrawal)</p>
+
 ##  Deliverables
 
 <details><summary><h3>Software Requirement Specification</h3></summary>
@@ -46,26 +59,6 @@ You can see our requirement specifications below.
 
 <details open><summary>Contents</summary>
 
-<h3 align="center">CMPE451 - Project Development In Software Engineering<h3> 
-<h4 align="center">Group 8 - Web Info Aggregator<h4>
-
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahad%C4%B1r-Gezer-About">Bahadır Gezer</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-About">Begüm Yivli</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyal%C4%B1o%C4%9Flu-About">Sude Konyalıoğlu</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-About">Egemen Kaplan</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Enes-Y%C4%B1ld%C4%B1z-About">Enes Yıldız</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Ibrahim-Furkan-Ozcelik-About">Furkan Özçelik</a> (Communicator)</p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About">Hasan Baki Küçükçakıroğlu</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-About">Meriç Keskin</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About">Miraç Öztürk</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/%C3%96mer-Faruk-%C3%87elik-About">Ömer Faruk Çelik</a></p>
-<p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Orkun-Mahir-K%C4%B1l%C4%B1%C3%A7-About">Orkun Kılıç</a></p>
-
-</details>
-
-Milestone Review
-
 1. [A Summary of the Project Status and Any Changes That Are Planned for Moving Forward]()
 
 2. [A Summary of the Customer Feedback and Reflections]()
@@ -79,6 +72,39 @@ Milestone Review
 6. [The Requirements Addressed in This Milestone]()
 
 7. [Individual Contributions]()
+
+</details>
+
+<details><summary><h3>1. A Summary of the Project Status and Any Changes That Are Planned for Moving Forward</h3></summary>
+
+</details>
+
+<details><summary><h3>2. A Summary of the Customer Feedback and Reflections</h3></summary>
+
+</details>
+
+<details><summary><h3>3. List and Status of Deliverables</h3></summary>
+
+</details>
+
+<details><summary><h3>4. Evaluation of the Status of Deliverables and Its Impact on Our Project Plan (Reflection)</h3></summary>
+
+</details>
+
+<details><summary><h3>5. Evaluation of Tools and Processes We Have Used to Manage Our Team Project</h3></summary>
+
+</details>
+
+<details><summary><h3>6. The Requirements Addressed in This Milestone</h3></summary>
+
+</details>
+
+<details><summary><h3>7. Individual Contributions</h3></summary>
+
+</details>
+
+
+
 
 </details>
 
