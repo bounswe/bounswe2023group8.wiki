@@ -24,6 +24,8 @@ First weeks, my responsibilities were revising the diagram that I contributed la
 
 **Pull requests:** 
 I haven't had any conflict.
+
+
 Created:
 1. [#260] (../pull/260)
 2. [#260] (../pull/260)
