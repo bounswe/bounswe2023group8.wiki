@@ -11,6 +11,8 @@ First weeks, my responsibilities were revising the diagram that I contributed la
 5. Initialized Mobile Flutter Project [#212](../issues/212)
 6. Created Opening Page for Mobile App [#222](../issues/222)
 7. Created Followings&Followers Pop-Up for Mobile App [#266](../issues/266)
+8. Edited Sidebar and Added Everybody for Individual Contribution Reports [#312](../issues/312)
+
 
 
 **Code-related significant issues:** 
@@ -27,13 +29,13 @@ I haven't had any conflict.
 
 
 Created:
-1. [#260](https://github.com/bounswe/bounswe2023group8/pull/238)
-2. [#293](https://github.com/bounswe/bounswe2023group8/pull/293)
-3. [#303](https://github.com/bounswe/bounswe2023group8/pull/303)
+1. Implementing Opening Page [#260](https://github.com/bounswe/bounswe2023group8/pull/238)
+2. Implementing Follower Pop-Up [#293](https://github.com/bounswe/bounswe2023group8/pull/293)
+3. Mobile Master Branch [#303](https://github.com/bounswe/bounswe2023group8/pull/303)
 
 Reviewed:
-1. [#238](https://github.com/bounswe/bounswe2023group8/pull/238)
-2. [#277](https://github.com/bounswe/bounswe2023group8/pull/277)
+1. Implementing Login Page [#238](https://github.com/bounswe/bounswe2023group8/pull/238)
+2. Implementing Navigation Bar [#277](https://github.com/bounswe/bounswe2023group8/pull/277)
 
 **Additional information:**
 I joined every lab session and brainstorm to create ideas for our mobile app.
