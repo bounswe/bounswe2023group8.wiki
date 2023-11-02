@@ -73,7 +73,20 @@ The primary focus is on user-centric design, emphasizing a simple and accessible
 ### 3. List and status of deliverables.
 ### 4. Evaluation of the status of deliverables and its impact on the project plan.
 
-While developing our project, we used mockups a lot especially in frontend and mobile teams. We revised and edited them first week with a fresh eye, now they are in the latest version. We tried to remain largely faithful to the design in mockups, and we generally succeeded in doing so. Complying with the designs in the mockup enabled the frontend and mobile teams to design compatible pages without the need for separate communication. Also, we revised and edited UML diagrams, while creating our project we used that diagrams, we used sequence diagrams to establish logic of our functions, and especially backend team used class diagrams. Also, we revised the requirements and complied with them so far. Writing the requirements in detail enabled us to complete them quickly. We followed the project plan and completed what needed to be done on time, in Responsibility Assignment Matrix that can be seen. In addition, making a project plan allowed us to better understand the size of the work we will do and the effort required and move forward realistically. Weekly reports enabled us to work in an agile manner. However, sometimes we had difficulty complying with the communication plan, we strive to communicate more effectively.
+During the development of our project, we made a lot of use of mockups, especially in the frontend and mobile teams. In the initial week, we carefully reviewed and updated these mockups with a fresh perspective, resulting in the most up-to-date versions. We made an effort to stick closely to the designs in the mockups, and for the most part, we were successful in doing so. This commitment to following the mockup designs made it easier for the frontend and mobile teams to create web pages and mobile apps that worked well together without needing constant separate communication.
+
+Additionally, we also made revisions and updates to UML diagrams. These diagrams played a significant role in our project's development. Sequence diagrams helped us establish the logical flow of our functions, while class diagrams were particularly useful for our backend team.
+
+Furthermore, we took the time to review and adjust our project requirements, and we have been diligent in following them thus far. Writing these requirements in detail helped us complete them efficiently.
+
+Our adherence to the project plan and our ability to complete tasks on time were facilitated by our Responsibility Assignment Matrix. This document outlined who was responsible for what, ensuring a smoother workflow.
+
+Moreover, creating a project plan was a key step that allowed us to gain a better understanding of the overall scope of the work and the effort required to proceed realistically.
+
+We maintained a system of weekly reports, which supported an agile approach to our work. These reports kept us informed and allowed us to adapt to changing circumstances effectively.
+
+Nonetheless, we did encounter some challenges in sticking to our communication plan. We are actively working on improving our communication for more effective collaboration.
+
 
 ### 5. Evaluation of tools and processes we have used to manage the team project.
 ### 6. [The requirements addressed in this milestone.](https://github.com/bounswe/bounswe2023group8/wiki/The-requirements-addressed-in-this-milestone.)
