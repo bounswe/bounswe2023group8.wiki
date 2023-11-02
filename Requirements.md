@@ -35,8 +35,8 @@ You can find more details about these under item "1.2.1 Content"
       * 1.1.2.1 Guests shall verify their account via email before they can be considered as users.
       * 1.1.2.2 Users shall be able to delete their accounts.
       * 1.1.2.3 Users shall be able to update some of the account information.
-         * 1.1.2.3.1 Users shall be able to change passwords, email addresses and other account related settings.
-         * 1.1.2.3.2 Users shall not be able to change their username and birthday.
+         * 1.1.2.3.1 Users shall be able to change passwords and other account related settings.
+         * 1.1.2.3.2 Users shall not be able to change their username, email address and birthday.
       * 1.1.2.5 Users shall have control over privacy settings of IAs. (e.g. public, private and personal).
     
    * <h4>1.1.3 User-to-User Interactions</h4>
