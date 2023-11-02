@@ -1,11 +1,11 @@
 ### 1. Project status and any changes that are planned for moving forward.
 ### 2. Customer feedback and reflections.
 
-### 2.1 Summary
+#### 2.1 Summary
 
 The primary focus is on user-centric design, emphasizing a simple and accessible interface. Key aspects include justifying user data requests, adhering to design principles, highlighting the application's capabilities, ensuring legal naming conventions, providing engaging content examples, using real-life scenarios, maintaining hierarchical content organization, considering diverse user opinions, optimizing mobile user experience, and concentrating on functional utility.
 
-### 2.2 Details
+#### 2.2 Details
 
 #### User Data Request Justification
 
