@@ -30,7 +30,7 @@
   - [Begüm Yivli - Milestone 1]()
   - [Egemen Kaplan - Milestone 1]()
   - [Enes Yıldız - Milestone 1]()
-  - [Baki Küçükçakıroğlu - Milestone 1]()
+  - [Hasan Baki Küçükçakıroğlu - Milestone 1](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-%E2%80%90-Milestone-1)
   - [İbrahim Furkan Özçelik - Milestone 1]()
   - [Meriç Keskin - Milestone 1]()
   - [Miraç Öztürk - Milestone 1]()
