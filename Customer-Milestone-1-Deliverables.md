@@ -1,6 +1,5 @@
 <h2 align="center">CMPE451 - Project Development In Software Engineering<h3> 
 <h3 align="center">Group 8 - Web Info Aggregator<h4>
-
 <p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahad%C4%B1r-Gezer-About">Bahadır Gezer</a></p>
 <p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-About">Bahri Alabey</a></p>
 <p align="center"><a href="https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-About">Begüm Yivli</a></p>
@@ -16,107 +15,64 @@
 
 ##  Deliverables
 
-<details><summary><h3>Software Requirement Specification</h3></summary>
+### 1. [Software Requirement Specification](https://github.com/bounswe/bounswe2023group8/wiki/Requirements)
 
-You can see our requirement specifications below.
+<details open>
+   <summary><h3>2. Software Design (UML diagrams)</h3></summary>
 
-## Glossary
-   * IA: Interest Area
-   * API: Application Programming Interface
-   * GDPR: General Data Protection Regulation
-   * KVKK: Turkish Personal Data Protection Law
-   * W3C: World Wide Web Consortium
+  - [Use Case Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Use-Case-Diagram)
+  - [Class Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Refactored-Class-Diagram)
+  - [Sequence Diagrams](https://github.com/bounswe/bounswe2023group8/wiki/Sequence-Diagram)
+</details>
 
-### Visitor Types
-   * **Guest**: Visitors without a verified account. They can only explore public IAs on the platform.
-   * **Registered User**: Visitors with verified accounts. They will be referred to as "Users" throughout this document.
-   * **System Administrator**: Site administrative users which have access to administrative dashboard. 
+<details open>
+   <summary><h3>3. Scenarios and Mockups</h3></summary>
+  
+  - [Use Case Scenerios](https://github.com/bounswe/bounswe2023group8/wiki/Use-Case-Scenarios)
+  - [Mockups](https://github.com/bounswe/bounswe2023group8/wiki/Mock-ups)
+    
+</details>
 
-### Content Types
-   * **Post**: Main entities that users create when they want to save links. 
-   * **Interest Area(IA)**: Main container of posts on the platform. Users create IAs in order to categorize their posts and share them with other users on the platform should they desire.
+<details open>
+  <summary><h3>4. Project Plan, Communication Plan, Responsibility Assignment Matrix</h3></summary>
+  
+  - [Project Plan](https://github.com/bounswe/bounswe2023group8/wiki/Project-Plan)
+  - [Communication Plan](https://github.com/bounswe/bounswe2023group8/wiki/Communication-Plan)
+  - [Responsibility Assigment Matrix](https://github.com/bounswe/bounswe2023group8/wiki/RAM(Responsibility-Assigment-Matrix))
 
 </details>
 
-<details><summary><h3>Software Design (UML diagrams)</h3></summary>
+<details open>
+  <summary><h3>5. Weekly reports and any additional meeting notes</h3></summary>
+  
+  - [Week 1](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-1)
+  - [Week 2](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-2)
+  - [Week 3](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-3)
+  - [Week 4](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-4)
+ 
+</details>
+
+### 6. [Milestone Review](https://github.com/bounswe/bounswe2023group8/wiki/Milstone-Review)
+
+
+<details open>
+  <summary><h3>7. Individual Contribution Reports</h3> </summary>
+
+  - [Bahadır Gezer - Milestone 1]()
+  - [Bahri Alabey - Milestone 1]()
+  - [Begüm Yivli - Milestone 1](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-%E2%80%90-Milestone-1-Individual-Contributions-Report)
+  - [Egemen Kaplan - Milestone 1]()
+  - [Enes Yıldız - Milestone 1]()
+  - [Hasan Baki Küçükçakıroğlu - Milestone 1](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-%E2%80%90-Milestone-1)
+  - [İbrahim Furkan Özçelik - Milestone 1]()
+  - [Meriç Keskin - Milestone 1]()
+  - [Miraç Öztürk - Milestone 1]()
+  - [Sude Konyalıoğlu - Milestone 1]()
+  - [Ömer Faruk Çelik - Milestone 1]()
 
 </details>
 
-
-<details><summary><h3>Scenarios and Mockups</h3></summary>
-
-</details>
-
-<details><summary><h3>Project Plan, Communication Plan, Responsibility Assignment Matrixs</h3></summary>
-
-</details>
-
-<details><summary><h3>Weekly reports and any additional meeting notes</h3></summary>
-
-</details>
-
-<details><summary><h3>Milestone Review</h3></summary>
-
-<details open><summary>Contents</summary>
-
-1. [A Summary of the Project Status and Any Changes That Are Planned for Moving Forward]()
-
-2. [A Summary of the Customer Feedback and Reflections]()
-
-3. [List and Status of Deliverables]()
-
-4. [Evaluation of the Status of Deliverables and Its Impact on Our Project Plan (Reflection)]()
-
-5. [Evaluation of Tools and Processes We Have Used to Manage Our Team Project]()
-
-6. [The Requirements Addressed in This Milestone]()
-
-7. [Individual Contributions]()
-
-</details>
-
-<details><summary><h3>1. A Summary of the Project Status and Any Changes That Are Planned for Moving Forward</h3></summary>
-
-</details>
-
-<details><summary><h3>2. A Summary of the Customer Feedback and Reflections</h3></summary>
-
-</details>
-
-<details><summary><h3>3. List and Status of Deliverables</h3></summary>
-
-</details>
-
-<details><summary><h3>4. Evaluation of the Status of Deliverables and Its Impact on Our Project Plan (Reflection)</h3></summary>
-
-</details>
-
-<details><summary><h3>5. Evaluation of Tools and Processes We Have Used to Manage Our Team Project</h3></summary>
-
-</details>
-
-<details><summary><h3>6. The Requirements Addressed in This Milestone</h3></summary>
-
-</details>
-
-<details><summary><h3>7. Individual Contributions</h3></summary>
-
-</details>
-
-
-
-
-</details>
-
-
-<details><summary><h3>Individual Contributions //bunu neden iki yerde yazmış</h3></summary>
-
-</details>
-
-<details><summary><h3>A pre-release version of the software</h3></summary>
-
-</details>
-
+### 8. [A pre-release version of the software](https://github.com/bounswe/bounswe2023group8/releases/tag/customer-milestone-1)
 
 
 
