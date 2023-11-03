@@ -20,7 +20,7 @@ I was included to the Mobile team and contributed to the development process. I 
 
 ### Code Related Issues:
 
-1. [#212](https://github.com/bounswe/bounswe2023group8/issues/212) - Created the first version of our Flutter project with Mobile team.
+1. [#212](https://github.com/bounswe/bounswe2023group8/issues/212) - Creating the first version of our Flutter project with Mobile team.
 2. [#222](https://github.com/bounswe/bounswe2023group8/issues/222) - Creating and completing the opening page of our Mobile project with Begüm.
 2. [#266](https://github.com/bounswe/bounswe2023group8/issues/266) - Creating and completing the follower pop up view of our Mobile project with Begüm.
 3. [#273](https://github.com/bounswe/bounswe2023group8/issues/273) - Creating and completing the following pop up view of our Mobile project with Begüm.
@@ -37,7 +37,23 @@ I was included to the Mobile team and contributed to the development process. I 
 
 ### All my pull requests:
 
+#### Created:
 
+1. [#260](https://github.com/bounswe/bounswe2023group8/pull/260) - Created this branch to merge the opening page into Mobile project.
+2. [#293](https://github.com/bounswe/bounswe2023group8/pull/293) - Created this branch to merge the follower and following pop up views into Mobile project. Occurred a conflict which I solved by reviewing and editing on GitHub.
+3. [#303](https://github.com/bounswe/bounswe2023group8/pull/303) - Created this branch to merge the Mobile development into our main project.
+
+#### Reviewed:
+
+1. [#238](https://github.com/bounswe/bounswe2023group8/pull/238)
+2. [#275](https://github.com/bounswe/bounswe2023group8/pull/275)
+3. [#276](https://github.com/bounswe/bounswe2023group8/pull/276)
+4. [#294](https://github.com/bounswe/bounswe2023group8/pull/294)
+5. [#296](https://github.com/bounswe/bounswe2023group8/pull/296)
+6. [#297](https://github.com/bounswe/bounswe2023group8/pull/297)
+7. [#299](https://github.com/bounswe/bounswe2023group8/pull/299)
+8. [#300](https://github.com/bounswe/bounswe2023group8/pull/300)
 
 ### Additional Information
 
+Additionally, for the Dockerization and Deployment, I contributed by reviewing docker and docker-compose files, debugging the deployment processes and trying to fix the bugs by searching on the Internet. With Baki and Egemen, we spend many hours working on this task even it was getting late in the night, sacrificing from our sleep time. Regardingly, I salute them for working hard and taking initiative for this project.
