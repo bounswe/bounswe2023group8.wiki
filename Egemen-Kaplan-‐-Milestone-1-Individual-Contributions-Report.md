@@ -50,7 +50,8 @@ I became part of the web team and led the development process. After Bahri initi
 8. [#284](https://github.com/bounswe/bounswe2023group8/pull/284) - Created this PR
 9. [#291](https://github.com/bounswe/bounswe2023group8/pull/291) - Reviewed this PR
 10. [#297](https://github.com/bounswe/bounswe2023group8/pull/297) - I did the work mentioned in the issue [#290](https://github.com/bounswe/bounswe2023group8/issues/290) and created this PR. A conflict occurred during this merge due to another branch, split off from the same base as mine, being merged back into the base before my own. Both of these child branches did some changes to some common files. So, I pulled the branch to my local, resolved conflicts there and directly pushed the changes to the base branch.
-11. [#308](https://github.com/bounswe/bounswe2023group8/pull/308) - Reviewed this PR. There were tiny conflicts with routing that I could just solve with the online git editor and I made some suggestions to my team mate for the future. You can see more under the comments of the PR.
+11. [#303](https://github.com/bounswe/bounswe2023group8/pull/303) - Reviewed this PR
+12. [#308](https://github.com/bounswe/bounswe2023group8/pull/308) - Reviewed this PR. There were tiny conflicts with routing that I could just solve with the online git editor and I made some suggestions to my team mate for the future. You can see more under the comments of the PR.
 
 ### Additional Information
 
