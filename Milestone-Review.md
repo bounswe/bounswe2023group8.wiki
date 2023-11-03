@@ -125,7 +125,7 @@ Nonetheless, we did encounter some challenges in sticking to our communication p
 
 ## Teams
 
-### Frontend
+### Web
 
 - **ReactJS framework for development:** The utilization of the ReactJS framework allowed us to recycle components, resulting in time savings as we didn't have to write distinct code for identical features. Moreover, modifications to a particular section didn't impact other parts of the application.
 
