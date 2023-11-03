@@ -126,22 +126,46 @@ Nonetheless, we did encounter some challenges in sticking to our communication p
 
 ### Frontend
 - **ReactJS framework for development:** The utilization of the ReactJS framework allowed us to recycle components, resulting in time savings as we didn't have to write distinct code for identical features. Moreover, modifications to a particular section didn't impact other parts of the application.
+
 - **React Bootstrap for styling:** Employing pre-existing templates considerably decreased the time we spent coding. We opted for designs seen in mockups from a wide array of alternatives.
+
 - **ESLint:** It guaranteed that our team conformed to coding standards.
+
 - **IntelliJ IDEA as IDE:** IntelliJ IDEA IDE boosted our past productivity with excellent code tools, streamlined collaboration, smart analysis, and a friendly interface. It's our top choice.
 
 ### Mobile
-- **Flutter (Dart) Framework with Getx library**
-- **VSCode for IDE**
-- **Xcode and Android Studio for emulator**
+
+- **Flutter (Dart) Framework with Getx Library:**
+  Utilizing Flutter with the Getx library streamlined our mobile app development process. It enabled the creation of cross-platform apps from a single codebase, saving both time and effort in development.
+
+- **VSCode for IDE:**
+  Leveraging VSCode as our Integrated Development Environment (IDE) proved highly efficient. Its lightweight and extensible nature, along with strong community support, made coding and debugging smooth and productive.
+
+- **Xcode and Android Studio for Emulators:**
+  We benefited from using Xcode and Android Studio emulators for testing and fine-tuning our mobile applications. These tools provided reliable environments for ensuring cross-platform compatibility and quick issue resolution, contributing to the overall quality of our mobile apps.
+
 
 ### Backend
-- **Spring (Java) Framework**
-- **MySQL for Database**
-- **Postman for testing endpoints**
-- **MySQL Workbench for monitoring the database**
-- **Docker for containerization**
-- **IntelliJ IDEA as IDE**
+**Backend Development:**
+
+- **Spring (Java) Framework:**
+  Our selection of the Spring (Java) Framework greatly improved our backend development process. This robust framework simplified the creation of powerful and scalable applications.
+
+- **MySQL for Database:**
+  We employed MySQL for efficient and reliable database management, ensuring seamless data storage and retrieval.
+
+- **Postman for Testing Endpoints:**
+  Postman served as a valuable tool for endpoint testing, streamlining the process of verifying the functionality of our APIs.
+
+- **MySQL Workbench for Database Monitoring:**
+  We utilized MySQL Workbench to monitor and manage our database, allowing us to closely monitor database performance and data integrity.
+
+- **Docker for Containerization:**
+  Docker's containerization capabilities simplified deployment and scalability, making our application more adaptable.
+
+- **IntelliJ IDEA as IDE:**
+  Employing IntelliJ IDEA as our integrated development environment (IDE) significantly boosted our productivity, offering a wide array of features and tools for efficient backend development.
+
 
 
 ### 6. [The requirements addressed in this milestone.](https://github.com/bounswe/bounswe2023group8/wiki/The-requirements-addressed-in-this-milestone.)
