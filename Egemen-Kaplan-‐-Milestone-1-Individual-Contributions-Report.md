@@ -15,6 +15,7 @@ My responsibilities were:
 At the start of the semester, I revised our project requirements and sequence diagrams and played a big part in the creation of the project plan. Every week, I worked intensively on the creation of the lab report, gathering information from the team as they discussed their plans. Later in the week I kept reminding the team about the tasks that need to be completed using our communication channels. I tried to review as many pull requests as possible in the areas of the project, where I had sufficient knowledge.
 
 I became part of the web team and led the development process. After Bahri initialized the web project, I improved its structure and defined some conventions using Eslint. I implemented our routing system and the wrappers that will cover our entire app. I implemented some parts of our Oauth modals, a significant portion of our profile view and our toast mechanism (notification pop ups on the side of the screen).
+Finally I helped deploying the project. I wrote the dockerfile for Web project, joined Baki and Meriç in order to bring every part of project together and deploy it on EC2
 
 ### Code Related Issues:
 
