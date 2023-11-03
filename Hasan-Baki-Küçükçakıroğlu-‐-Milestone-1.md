@@ -99,6 +99,8 @@ As a key member of the backend team for our project, I have been entrusted with 
 9. **Create Customer Milestone Report**: Managing client relations by documenting and reporting on project milestones, keeping the customer informed of progress and any changes to the project plan. ([Issue #322](https://github.com/bounswe/bounswe2023group8/issues/322))
 
 **Pull requests.**
+
+We haven't have any conflict issue since we divided tasks into small independent tasks. PR names and commits are self expilanatory.
 <details open><summary>Author</summary>
 
 1. [Create lab_report_2.md](https://github.com/bounswe/bounswe2023group8/pull/232)
