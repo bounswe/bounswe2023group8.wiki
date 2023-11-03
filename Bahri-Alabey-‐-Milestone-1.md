@@ -36,5 +36,5 @@ I initialized the web project and played a role in the decision-making process f
 * [#218](https://github.com/bounswe/bounswe2023group8/pull/218) - Dev branch was not up-to-date, with Bahadır and Baki, we fixed that in this PR.
 * [#278](https://github.com/bounswe/bounswe2023group8/pull/278) - I've reviewed this PR.
 * [#283](https://github.com/bounswe/bounswe2023group8/pull/283) - Added auth context to use it among the web project, also added the registration confirm page.
-Additional Information
-I joined every lab session and mostly helped the web team, and sometimes other teams too.
+### Additional Information
+I attended each lab session and tried to help my team members, mostly the web team. I shared various documentation links and information related to our tech stack of the web team.
