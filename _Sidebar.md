@@ -27,7 +27,7 @@
   <summary> 👤 Individual Contribution Reports </summary>
 
   - [Bahadır Gezer - Milestone 1]()
-  - [Bahri Alabey - Milestone 1]()
+  - [Bahri Alabey - Milestone 1](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-%E2%80%90-Milestone-1)
   - [Begüm Yivli - Milestone 1](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-%E2%80%90-Milestone-1-Individual-Contributions-Report)
   - [Egemen Kaplan - Milestone 1](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-%E2%80%90-Milestone-1-Individual-Contributions-Report)
   - [Enes Yıldız - Milestone 1](https://github.com/bounswe/bounswe2023group8/wiki/Enes-Yıldız-%E2%80%90-Milestone-1)
