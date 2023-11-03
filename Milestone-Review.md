@@ -8,13 +8,13 @@ Subsequently, we have shifted our focus towards enhancing the user experience po
 
 We have maintained a diligent and determined pace since the inception of the Web Info Aggregator project. As we progress to the next phases, our project will continue to undergo numerous improvements and implementations, particularly with regard to essential structures requiring more comprehensive refinement. The strong foundation established by our well-executed authentication system instills confidence in the remainder of our project's development. We are poised and prepared to advance further, with unwavering determination, to finalize all the critical components of our project in a consistent and resolute manner.
 
-<details open ><summary><h3>2. Customer Feedback and Reflections</h3></summary>
+### 2. Customer Feedback and Reflections
 
-<details open ><summary><h3>Summary</h3></summary>
+<details open ><summary><h3>2.1 Summary</h3></summary>
 The primary focus is on user-centric design, emphasizing a simple and accessible interface. Key aspects include justifying user data requests, adhering to design principles, highlighting the application's capabilities, ensuring legal naming conventions, providing engaging content examples, using real-life scenarios, maintaining hierarchical content organization, considering diverse user opinions, optimizing mobile user experience, and concentrating on functional utility.
 </details>
 
-<details open ><summary><h3>Details</h3></summary>
+<details open ><summary><h3>2.2 Details</h3></summary>
 
 #### User Data Request Justification
 
@@ -75,7 +75,6 @@ The primary focus is on user-centric design, emphasizing a simple and accessible
 
 - For mobile users who are logged in, consider relocating tags to a more accessible position under the title, enhancing the mobile user experience and usability.
 
-</details>
 </details>
 
 ### 3. List and status of deliverables.
