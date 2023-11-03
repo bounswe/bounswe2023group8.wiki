@@ -53,5 +53,23 @@
 3. [Update Communication Plan](https://github.com/bounswe/bounswe2023group8/issues/310) 
 
 **Pull requests.**
+<details open><summary>Author</summary>
+
+1. [Create lab_report_2.md](https://github.com/bounswe/bounswe2023group8/pull/232)
+2. [Create lab_report_3.md](https://github.com/bounswe/bounswe2023group8/pull/234)
+3. [add global exception handler mechanism for enigma](https://github.com/bounswe/bounswe2023group8/pull/247)
+4. [initialize repository structure and add User classes](https://github.com/bounswe/bounswe2023group8/pull/249)
+5. [Wa 258 - Add verify, forgot-password, reset-password end points](https://github.com/bounswe/bounswe2023group8/pull/285)
+6. [Wa 259 - All Auth Endpoints for Milestone 1](https://github.com/bounswe/bounswe2023group8/pull/296)
+7. [Web Final Version For Milestone 1](https://github.com/bounswe/bounswe2023group8/pull/297)
+</details>
+<details open><summary>Reviewer</summary>
+
+1. [Delete practice-app/.idea directory ](https://github.com/bounswe/bounswe2023group8/pull/208)
+2. [Initialize Backend Project](https://github.com/bounswe/bounswe2023group8/pull/214)
+3. [dev-to-main merge](https://github.com/bounswe/bounswe2023group8/pull/218)
+4. [main-to-dev merge](https://github.com/bounswe/bounswe2023group8/pull/219)
+5. [add JUnit tests to the backend project](https://github.com/bounswe/bounswe2023group8/pull/305)
+</details>
 
 **Additional information.**
