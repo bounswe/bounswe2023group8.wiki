@@ -61,7 +61,7 @@
   - [Bahadır Gezer - Milestone 1]()
   - [Bahri Alabey - Milestone 1]()
   - [Begüm Yivli - Milestone 1](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-%E2%80%90-Milestone-1-Individual-Contributions-Report)
-  - [Egemen Kaplan - Milestone 1]()
+  - [Egemen Kaplan - Milestone 1](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-%E2%80%90-Milestone-1-Individual-Contributions-Report)
   - [Enes Yıldız - Milestone 1]()
   - [Hasan Baki Küçükçakıroğlu - Milestone 1](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-%E2%80%90-Milestone-1)
   - [İbrahim Furkan Özçelik - Milestone 1]()
