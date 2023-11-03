@@ -45,3 +45,28 @@ Beware! These contributions are in chronological order.
 
 19. **Add Unit Tests For The Auth Endpoints**: Added unit tests for WA-1, WA-2, and WA-3 endpoints. Required by the PO. ([Issue #304](https://github.com/bounswe/bounswe2023group8/issues/304))
 
+20. **Code Reviews For The Backend Project**: Reviewed all code pushed to the backend project. Hand fixed every line of newly pushed code so that it adheres to best practices regarding Spring, and general Backend development. 
+
+
+**Pull requests.**
+
+1. [Create Lab Report #1](https://github.com/bounswe/bounswe2023group8/pull/198)
+2. [Fix Repository Structure](https://github.com/bounswe/bounswe2023group8/pull/200)
+3. [Dockerize the Backend for Frontend Use](https://github.com/bounswe/bounswe2023group8/pull/235)
+4. [GCS MySQL Work](https://github.com/bounswe/bounswe2023group8/pull/240)
+5. [Create License](https://github.com/bounswe/bounswe2023group8/pull/242)
+6. [Configure the Enigma Project for Different Workflows](https://github.com/bounswe/bounswe2023group8/pull/244)
+7. [backend-master sync with the main branch](https://github.com/bounswe/bounswe2023group8/pull/276)
+8. [Delete unnecessary directory](https://github.com/bounswe/bounswe2023group8/pull/208)
+9. [Initialize Backend Project](https://github.com/bounswe/bounswe2023group8/pull/214)
+10. [dev-to-main](https://github.com/bounswe/bounswe2023group8/pull/218) and [main-to-dev](https://github.com/bounswe/bounswe2023group8/pull/219) merge
+11. [Add JUnit Tests for Backend](https://github.com/bounswe/bounswe2023group8/pull/305)
+
+Our development workflow was not very good so **all** of our changes are in a single PR: 
+[BACKEND](https://github.com/bounswe/bounswe2023group8/pull/249) just backend. 
+
+**Additional information.**
+
+I have been a bit absent in management related work in this first milestone. I tried to focus on actually delivering a working project on time. 
+
+
