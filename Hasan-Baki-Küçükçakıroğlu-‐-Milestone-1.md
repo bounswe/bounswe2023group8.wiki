@@ -119,3 +119,5 @@ As a key member of the backend team for our project, I have been entrusted with 
 </details>
 
 **Additional information.**
+
+This was a useful milstone for me. Even if we had some difficulties during our presentations, we did a good job as a group. 
