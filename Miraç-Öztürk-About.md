@@ -7,9 +7,6 @@ I'm computer engineering student at Boğaziçi University and a member of this s
 Theological and philosophical issues are topics that I enjoy contemplating.
 It's fun for me to read nonfiction.
 
-## Skills
-* Java
-
 ## Contact Information 
 * [Mail](mailto:mrcozturk@hotmail.com)
 * [Github](https://github.com/ozturkMirac)
