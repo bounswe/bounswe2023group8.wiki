@@ -1,6 +1,6 @@
 # Miraç Öztürk
 
-<img align="right" src="https://png.pngitem.com/pimgs/s/274-2748514_profile-icon-material-design-hd-png-download.png" width="200" height="200">
+<img align="right" src="https://img.freepik.com/premium-vector/hijab-icon-graphic-design-illustration-vector_11554-1151.jpg?w=360" width="200" height="200">
 I'm computer engineering student at Boğaziçi University and a member of this software development group project.
 
 ## About
