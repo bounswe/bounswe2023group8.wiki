@@ -17,6 +17,8 @@ At the start of the semester, I revised our project requirements and sequence di
 I became part of the web team and led the development process. After Bahri initialized the web project, I improved its structure and defined some conventions using Eslint. I implemented our routing system and the wrappers that will cover our entire app. I implemented some parts of our Oauth modals, a significant portion of our profile view and our toast mechanism (notification pop ups on the side of the screen).
 Finally I helped deploying the project. I wrote the dockerfile for Web project, joined Baki and Meriç in order to bring every part of project together and deploy it on EC2
 
+Finally I helped deploying the project. I wrote the dockerfile for Web project, joined Baki and Meriç in order to bring every part of project together and deploy it on EC2, which was quite a taxing issue with countless unrecognizable error messages and endless search for the fixes.
+
 ### Code Related Issues:
 
 1. [#225](https://github.com/bounswe/bounswe2023group8/issues/225) - Web - Together with Bahri, we designed our first modal and later he added some styling to it through the React framework we are using, Bootstrap.
