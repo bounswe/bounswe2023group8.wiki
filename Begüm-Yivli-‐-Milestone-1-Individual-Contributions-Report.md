@@ -10,16 +10,17 @@ First weeks, my responsibilities were revising the diagram that I contributed la
 4. Created Project Plan [#206](../issues/206)
 5. Initialized Mobile Flutter Project [#212](../issues/212)
 6. Created Opening Page for Mobile App [#222](../issues/222)
-7. Created Followings&Followers Pop-Up for Mobile App [#266](../issues/266)
-8. Edited Sidebar and Added Everybody for Individual Contribution Reports [#312](../issues/312)
-9. Evaluated of the status of deliverables and its impact on our project [#325](../issues/325)
-
+7. Created Followers Pop-Up for Mobile App [#266](../issues/266)
+8. Created Followings Pop-Up for Mobile App [#273](../issues/273)
+9. Edited Sidebar and Added Everybody for Individual Contribution Reports [#312](../issues/312)
+10. Evaluated of the status of deliverables and its impact on our project [#325](../issues/325)
 
 
 **Code-related significant issues:** 
 1. Initialized Mobile Flutter Project [#212](../issues/212)
 2. Created Opening Page for Mobile App [#222](../issues/222)
-3. Created Followings&Followers Pop-Up for Mobile App [#266](../issues/266)
+3. Created Followers Pop-Up for Mobile App [#266](../issues/266)
+4. Created Followings Pop-Up for Mobile App [#273](../issues/273)
 
 **Management-related significant issues:** 
 1. Decided on Technologies for Mobile [#203](../issues/203)
