@@ -10,11 +10,10 @@ We have maintained a diligent and determined pace since the inception of the Web
 
 ### 2. Customer Feedback and Reflections
 
-<details open ><summary><h3>2.1 Summary</h3></summary>
+#### 2.1 Summary
 The primary focus is on user-centric design, emphasizing a simple and accessible interface. Key aspects include justifying user data requests, adhering to design principles, highlighting the application's capabilities, ensuring legal naming conventions, providing engaging content examples, using real-life scenarios, maintaining hierarchical content organization, considering diverse user opinions, optimizing mobile user experience, and concentrating on functional utility.
-</details>
 
-<details open ><summary><h3>2.2 Details</h3></summary>
+#### 2.2 Details
 
 #### User Data Request Justification
 
@@ -74,8 +73,6 @@ The primary focus is on user-centric design, emphasizing a simple and accessible
 #### Optimizing Mobile User Experience
 
 - For mobile users who are logged in, consider relocating tags to a more accessible position under the title, enhancing the mobile user experience and usability.
-
-</details>
 
 ### 3. List and status of deliverables.
 
