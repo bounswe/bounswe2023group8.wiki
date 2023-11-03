@@ -146,7 +146,6 @@ Nonetheless, we did encounter some challenges in sticking to our communication p
 
 
 ### Backend
-**Backend Development:**
 
 - **Spring (Java) Framework:**
   Our selection of the Spring (Java) Framework greatly improved our backend development process. This robust framework simplified the creation of powerful and scalable applications.
