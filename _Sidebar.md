@@ -35,7 +35,7 @@
   - [İbrahim Furkan Özçelik - Milestone 1]()
   - [Meriç Keskin - Milestone 1]()
   - [Miraç Öztürk - Milestone 1]()
-  - [Sude Konyalıoğlu - Milestone 1]()
+  - [Sude Konyalıoğlu - Milestone 1](https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyal%C4%B1o%C4%9Flu-%E2%80%90-Milestone-1-Individual-Contributions-Report)
   - [Ömer Faruk Çelik - Milestone 1]()
 
 
