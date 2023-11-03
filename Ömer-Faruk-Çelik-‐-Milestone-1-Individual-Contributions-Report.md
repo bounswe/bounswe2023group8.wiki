@@ -44,4 +44,4 @@ Initially, I actively contributed to the decision-making process regarding the t
 </details>
 
 **Additional information:**
-I actively participated in all lab sessions and presentation. 
+I actively participated in all lab sessions and presentation. I tried to take as much responsibility as I could, especially on the mobile side.
