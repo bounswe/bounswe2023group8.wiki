@@ -33,8 +33,24 @@
 
 
 **Code-related significant issues.**
+1. [Initialize Backend Spring Project](https://github.com/bounswe/bounswe2023group8/issues/207) 
+2. [Backend - Add User Service and Authentication](https://github.com/bounswe/bounswe2023group8/issues/226) 
+3. [Backend - Develop the First Version of the Post Model](https://github.com/bounswe/bounswe2023group8/issues/231) 
+4. [Backend- Global Exception Handler Mechanism](https://github.com/bounswe/bounswe2023group8/issues/246) 
+5. [Initialize Repository Structure and Implement User Related Classes](https://github.com/bounswe/bounswe2023group8/issues/248) 
+6. [Backend - /auth/login](https://github.com/bounswe/bounswe2023group8/issues/256) 
+7. [Backend - /auth/register](https://github.com/bounswe/bounswe2023group8/issues/257) 
+8. [Backend - /auth/forgot-password](https://github.com/bounswe/bounswe2023group8/issues/258) 
+9. [Backend - Deployment](https://github.com/bounswe/bounswe2023group8/issues/269) 
+10. [Backend: Email Verification for User Registration](https://github.com/bounswe/bounswe2023group8/issues/280) 
+11. [Backend - Implementation of /auth/reset-password Endpoint for Password Renewal](https://github.com/bounswe/bounswe2023group8/issues/288) 
+12. [Web - Connect forget password flow to backend and other small fixes ](https://github.com/bounswe/bounswe2023group8/issues/290) 
+13. [Integrate parts of the application and deploy all](https://github.com/bounswe/bounswe2023group8/issues/301) 
 
 **Management-related significant issues.**
+1. [Deciding on Technologies for Backend](https://github.com/bounswe/bounswe2023group8/issues/202) 
+2. [Project Plan First Draft](https://github.com/bounswe/bounswe2023group8/issues/206) 
+3. [Update Communication Plan](https://github.com/bounswe/bounswe2023group8/issues/310) 
 
 **Pull requests.**
 
