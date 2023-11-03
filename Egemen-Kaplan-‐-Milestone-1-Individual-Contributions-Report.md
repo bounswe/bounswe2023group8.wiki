@@ -54,4 +54,4 @@ I became part of the web team and led the development process. After Bahri initi
 
 ### Additional Information
 
-I believe I listed everything above and mentioned everything I did, which doesn’t have its own issue in git, under the “Main contributions” part of my report.
+I believe I listed everything above and mentioned everything I did, which doesn’t have its own issue in git, under the [Main Contributions](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-%E2%80%90-Milestone-1-Individual-Contributions-Report#main-contributions) part of my report.
