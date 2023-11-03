@@ -78,7 +78,7 @@ The primary focus is on user-centric design, emphasizing a simple and accessible
 </details>
 
 ### 3. List and status of deliverables.
-### 4. Evaluation of the status of deliverables and its impact on the project plan.
+### 4. Evaluation of the deliverables and its impact on the project plan.
 
 During the development of our project, we made a lot of use of mockups, especially in the frontend and mobile teams. In the initial week, we carefully reviewed and updated these mockups with a fresh perspective, resulting in the most up-to-date versions. We made an effort to stick closely to the designs in the mockups, and for the most part, we were successful in doing so. This commitment to following the mockup designs made it easier for the frontend and mobile teams to create web pages and mobile apps that worked well together without needing constant separate communication.
 
