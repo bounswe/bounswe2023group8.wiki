@@ -114,14 +114,19 @@ Nonetheless, we did encounter some challenges in sticking to our communication p
 ### 5. Evaluation of tools and processes we have used to manage the team project.
 
 ## General
+
 - **Git:** Having the version control system Git and utilizing the branching system contributed significantly to maintaining our project in an organized manner and ensuring error-free development.
+
 - **Discord:** The presence of Discord text and voice channels, along with the screen sharing option, facilitated our work efficiently. We conducted discussions with the participation of those available.
+
 - **Google Meet:** Having separate Google Meet options for teams contributed to organization and planning.
+
 - **Face-to-Face:** Face-to-face meetings during labs and spare time were also highly productive. They created a direct environment for discussing problems and provided instant feedback.
 
 ## Teams
 
 ### Frontend
+
 - **ReactJS framework for development:** The utilization of the ReactJS framework allowed us to recycle components, resulting in time savings as we didn't have to write distinct code for identical features. Moreover, modifications to a particular section didn't impact other parts of the application.
 
 - **React Bootstrap for styling:** Employing pre-existing templates considerably decreased the time we spent coding. We opted for designs seen in mockups from a wide array of alternatives.
