@@ -43,11 +43,11 @@ I became part of the web team and led the development process. After Bahri initi
 1. [#245](https://github.com/bounswe/bounswe2023group8/pull/245) - Created this PR for my branch that is related to the issue [#237](https://github.com/bounswe/bounswe2023group8/issues/237)
 2. [#250](https://github.com/bounswe/bounswe2023group8/pull/250) - Reviewed this PR after we worked on the code together with Bahri. Later, I discovered a problem with package names that prevented our Eslint from working correctly and handled it.
 3. [#251](https://github.com/bounswe/bounswe2023group8/pull/251) - Reviewed this PR. Pull request was to merge the feature branch with our “main” branch, which is against our branching policy. I fixed the destination to our “web-master” branch
-4. [#252](https://github.com/bounswe/bounswe2023group8/pull/252) - Created this PR after the implementation
-5. [#278](https://github.com/bounswe/bounswe2023group8/pull/278) - Created this PR after the implementation
+4. [#252](https://github.com/bounswe/bounswe2023group8/pull/252) - Created this PR after the implementation of issue [#229](https://github.com/bounswe/bounswe2023group8/issues/229)
+5. [#278](https://github.com/bounswe/bounswe2023group8/pull/278) - Created this PR after the implementation of issue [#274](https://github.com/bounswe/bounswe2023group8/issues/274)
 6. [#279](https://github.com/bounswe/bounswe2023group8/pull/279) - Created this PR in order to transfer the new code from backend to the web so that we could start implementing the REST requests on our web side.
 7. [#283](https://github.com/bounswe/bounswe2023group8/pull/283) - Reviewed this PR
-8. [#284](https://github.com/bounswe/bounswe2023group8/pull/284) - Created this PR
+8. [#284](https://github.com/bounswe/bounswe2023group8/pull/284) - Created this PR after implementation of issue [#281](https://github.com/bounswe/bounswe2023group8/issues/281)
 9. [#291](https://github.com/bounswe/bounswe2023group8/pull/291) - Reviewed this PR
 10. [#297](https://github.com/bounswe/bounswe2023group8/pull/297) - I did the work mentioned in the issue [#290](https://github.com/bounswe/bounswe2023group8/issues/290) and created this PR. A conflict occurred during this merge due to another branch, split off from the same base as mine, being merged back into the base before my own. Both of these child branches did some changes to some common files. So, I pulled the branch to my local, resolved conflicts there and directly pushed the changes to the base branch.
 11. [#303](https://github.com/bounswe/bounswe2023group8/pull/303) - Reviewed this PR
