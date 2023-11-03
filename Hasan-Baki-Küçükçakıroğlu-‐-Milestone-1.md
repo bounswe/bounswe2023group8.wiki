@@ -17,6 +17,8 @@
 10. [](https://github.com/bounswe/bounswe2023group8/issues/192) 
 10. [](https://github.com/bounswe/bounswe2023group8/issues/192) 
 10. [](https://github.com/bounswe/bounswe2023group8/issues/192) 
+10. [](https://github.com/bounswe/bounswe2023group8/issues/192) 
+10. [](https://github.com/bounswe/bounswe2023group8/issues/192) 
 
 
 **Code-related significant issues.**
