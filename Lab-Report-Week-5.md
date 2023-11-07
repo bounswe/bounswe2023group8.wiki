@@ -41,15 +41,15 @@ Improve the branch policy | [#213](https://github.com/bounswe/bounswe2023group8/
 
 | Description | Issue | Assignee | Due | Artifact |
 | --- | --- | --- | --- | --- |
-| Web - Follower/Following Pop Up | https://github.com/bounswe/bounswe2023group8/issues/282 | Miraç | 31.10.2023 | https://github.com/bounswe/bounswe2023group8/pull/308 |
-| Backend: Email Verification for User Registration | https://github.com/bounswe/bounswe2023group8/issues/280 | Baki | 31.10.2023 | https://github.com/bounswe/bounswe2023group8/pull/285 |
-| Backend - Implementation of /auth/reset-password Endpoint for Password Renewal | https://github.com/bounswe/bounswe2023group8/issues/288 | Baki | 31.10.2023 | https://github.com/bounswe/bounswe2023group8/pull/285 |
-| Create Milestone-1 | https://github.com/bounswe/bounswe2023group8/issues/286 | Baki | 31.10.2023 | https://www.notion.so/Team-Standup-1ca39b74396f4ae0a62c125ab202ccf3?pvs=21 |
-| Integrate parts of the application and deploy all | https://github.com/bounswe/bounswe2023group8/issues/301 | Baki, Egemen | 31.10.2023 | http://bunchup.com.tr/ |
-| add assetlinks.json file and configure web server to serve it | https://github.com/bounswe/bounswe2023group8/issues/302 | Baki | 31.10.2023 | http://www.bunchup.com.tr/.well-known/assetlinks.json  |
-| Create new release | https://github.com/bounswe/bounswe2023group8/issues/307 | Baki, Egemen | 31.10.2023 | https://github.com/bounswe/bounswe2023group8/releases/tag/customer-milestone-1 |
-| Update Communication Plan | https://github.com/bounswe/bounswe2023group8/issues/310 | Baki | 31.10.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Communication-Plan |
-| Create Individual Contribution Report | https://github.com/bounswe/bounswe2023group8/issues/315 | Baki | 31.10.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-About |
+| Web - Follower/Following Pop Up | [#282](https://github.com/bounswe/bounswe2023group8/issues/282) | Miraç | 31.10.2023 | [#308](https://github.com/bounswe/bounswe2023group8/pull/308) |
+| Backend: Email Verification for User Registration | [#280](https://github.com/bounswe/bounswe2023group8/issues/280) | Baki | 31.10.2023 | [#285](https://github.com/bounswe/bounswe2023group8/pull/285) |
+| Backend - Implementation of /auth/reset-password Endpoint for Password Renewal | [#288](https://github.com/bounswe/bounswe2023group8/issues/288) | Baki | 31.10.2023 | [#285](https://github.com/bounswe/bounswe2023group8/pull/285) |
+| Create Milestone-1 | [#286](https://github.com/bounswe/bounswe2023group8/issues/286) | Baki | 31.10.2023 | [Milestone - 1](https://github.com/bounswe/bounswe2023group8/milestone/5) |
+| Integrate parts of the application and deploy all | [#301](https://github.com/bounswe/bounswe2023group8/issues/301) | Baki, Egemen | 31.10.2023 | http://bunchup.com.tr/ |
+| add assetlinks.json file and configure web server to serve it | [#302](https://github.com/bounswe/bounswe2023group8/issues/302) | Baki | 31.10.2023 | http://www.bunchup.com.tr/.well-known/assetlinks.json  |
+| Create new release | [#307](https://github.com/bounswe/bounswe2023group8/issues/307)| Baki, Egemen | 31.10.2023 | [Alpha Release](https://github.com/bounswe/bounswe2023group8/releases/tag/customer-milestone-1) |
+| Update Communication Plan | [#310](https://github.com/bounswe/bounswe2023group8/issues/310) | Baki | 31.10.2023 | [Communication Plan](https://github.com/bounswe/bounswe2023group8/wiki/Communication-Plan) |
+| Create Individual Contribution Report | [#315](https://github.com/bounswe/bounswe2023group8/issues/315) | Baki | 31.10.2023 | [Report](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-%E2%80%90-Milestone-1) |
 | Create Customer Milestone Report 1 | https://github.com/bounswe/bounswe2023group8/issues/322 | Baki | 31.10.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Customer-Milestone-1-Deliverables |
 | Adding Technologies to Be Used for Mobile | https://github.com/bounswe/bounswe2023group8/issues/316 | Meriç | 03.11.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Technologies-to-be-Used |
 | Adding Summary of the Project Status to Milestone Review | https://github.com/bounswe/bounswe2023group8/issues/319 | Meriç | 03.11.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Milestone-Review |
