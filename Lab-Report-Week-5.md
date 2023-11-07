@@ -50,26 +50,26 @@ Improve the branch policy | [#213](https://github.com/bounswe/bounswe2023group8/
 | Create new release | [#307](https://github.com/bounswe/bounswe2023group8/issues/307)| Baki, Egemen | 31.10.2023 | [Alpha Release](https://github.com/bounswe/bounswe2023group8/releases/tag/customer-milestone-1) |
 | Update Communication Plan | [#310](https://github.com/bounswe/bounswe2023group8/issues/310) | Baki | 31.10.2023 | [Communication Plan](https://github.com/bounswe/bounswe2023group8/wiki/Communication-Plan) |
 | Create Individual Contribution Report | [#315](https://github.com/bounswe/bounswe2023group8/issues/315) | Baki | 31.10.2023 | [Report](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-%E2%80%90-Milestone-1) |
-| Create Customer Milestone Report 1 | https://github.com/bounswe/bounswe2023group8/issues/322 | Baki | 31.10.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Customer-Milestone-1-Deliverables |
-| Adding Technologies to Be Used for Mobile | https://github.com/bounswe/bounswe2023group8/issues/316 | Meriç | 03.11.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Technologies-to-be-Used |
-| Adding Summary of the Project Status to Milestone Review | https://github.com/bounswe/bounswe2023group8/issues/319 | Meriç | 03.11.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Milestone-Review |
-| Add Unit Tests For The Auth Endpoints | https://github.com/bounswe/bounswe2023group8/issues/304 | Bahadır | 31.10.2023 | https://github.com/bounswe/bounswe2023group8/pull/305 |
-| Fixing Project Plan | https://github.com/bounswe/bounswe2023group8/issues/309 | Egemen | 03.11.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Project-Plan |
-| Add list and status of deliverables | https://github.com/bounswe/bounswe2023group8/issues/329 | Egemen | 03.11.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Milestone-Review |
-| Creating Individual Contributions Page and Editing Sidebar | https://github.com/bounswe/bounswe2023group8/issues/312 | Begüm | 03.11.2023 | - - - |
-| Create Individual Contribution Report | https://github.com/bounswe/bounswe2023group8/issues/313 | Meriç | 03.11.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-Individual-Contribution-Report-for-Milestone-1 |
-| Create Individual Contribution Report | https://github.com/bounswe/bounswe2023group8/issues/314 | Miraç | 03.11.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-Individual-Report-for-Customer-Milestone-1-Deliverables |
-| Create Individual Contribution Report | https://github.com/bounswe/bounswe2023group8/issues/328 | Egemen | 03.11.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-%E2%80%90-Milestone-1-Individual-Contributions-Report |
-| Create Individual Contribution Report | https://github.com/bounswe/bounswe2023group8/issues/327 | Ömer | 03.11.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-%E2%80%90-Milestone-1-Individual-Contributions-Report |
-| Create Individual Contribution Report | https://github.com/bounswe/bounswe2023group8/issues/326 | Sude | 03.11.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-%E2%80%90-Milestone-1-Individual-Contributions-Report |
-| Create Individual Contribution Report | https://github.com/bounswe/bounswe2023group8/issues/324 | Furkan | 03.11.2023 | https://github.com/bounswe/bounswe2023group8/wiki/İbrahim-Furkan-Özçelik-%E2%80%90-Milestone-1-Individual-Contributions-Report |
-| Create Individual Contribution Report | https://github.com/bounswe/bounswe2023group8/issues/317 | Enes | 03.11.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Enes-Yıldız-%E2%80%90-Milestone-1 |
-| Create Individual Contribution Report | https://github.com/bounswe/bounswe2023group8/issues/331 | Bahri | 03.11.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-%E2%80%90-Milestone-1 |
-| Create Individual Contribution Report | https://github.com/bounswe/bounswe2023group8/issues/332 | Bahadır Gezer | 03.11.2023 | https://github.com/bounswe/bounswe2023group8/wiki/Bahad%C4%B1r-Gezer-%E2%80%90-Milestone-1 |
-| Mobile - Integrating Authentication Endpoints | https://github.com/bounswe/bounswe2023group8/issues/292 | Ömer | 31.10.2023 | https://github.com/bounswe/bounswe2023group8/pull/300 |
-| The requirements addressed in this milestone. | https://github.com/bounswe/bounswe2023group8/issues/321 | Enes | 3.11.2023 | Milestone 1 |
-| Create Responsibility Assignment Matrix | https://github.com/bounswe/bounswe2023group8/issues/318 | Furkan | 3.11.2023 | https://github.com/bounswe/bounswe2023group8/wiki/RAM(Responsibility-Assigment-Matrix) |
-| Create APK | https://github.com/bounswe/bounswe2023group8/issues/306 | Furkan | 3.11.2023 | https://github.com/bounswe/bounswe2023group8/releases/tag/customer-milestone-1 |
+| Create Customer Milestone Report 1 | [#322](https://github.com/bounswe/bounswe2023group8/issues/322) | Baki | 31.10.2023 | [Deliverables](https://github.com/bounswe/bounswe2023group8/wiki/Customer-Milestone-1-Deliverables) |
+| Adding Technologies to Be Used for Mobile | [#316](https://github.com/bounswe/bounswe2023group8/issues/316) | Meriç | 03.11.2023 | [Technologies](https://github.com/bounswe/bounswe2023group8/wiki/Technologies-to-be-Used) |
+| Adding Summary of the Project Status to Milestone Review | [#319](https://github.com/bounswe/bounswe2023group8/issues/319) | Meriç | 03.11.2023 | [Milestone Review](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-Review)|
+| Add Unit Tests For The Auth Endpoints | [#304](https://github.com/bounswe/bounswe2023group8/issues/304) | Bahadır | 31.10.2023 | [#305](https://github.com/bounswe/bounswe2023group8/pull/305) |
+| Fixing Project Plan | [#309](https://github.com/bounswe/bounswe2023group8/issues/309) | Egemen | 03.11.2023 | [Project Plan](https://github.com/bounswe/bounswe2023group8/wiki/Project-Plan) |
+| Add list and status of deliverables | [#329](https://github.com/bounswe/bounswe2023group8/issues/329) | Egemen | 03.11.2023 | [Milestone Review](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-Review) |
+| Creating Individual Contributions Page and Editing Sidebar | [#312](https://github.com/bounswe/bounswe2023group8/issues/312) | Begüm | 03.11.2023 | - - - |
+| Create Individual Contribution Report | [#313](https://github.com/bounswe/bounswe2023group8/issues/313) | Meriç | 03.11.2023 | [Report](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-Individual-Contribution-Report-for-Milestone-1) |
+| Create Individual Contribution Report | [#314](https://github.com/bounswe/bounswe2023group8/issues/314) | Miraç | 03.11.2023 | [Report](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-Individual-Report-for-Customer-Milestone-1-Deliverables) |
+| Create Individual Contribution Report | [#328](https://github.com/bounswe/bounswe2023group8/issues/328) | Egemen | 03.11.2023 | [Report](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-%E2%80%90-Milestone-1-Individual-Contributions-Report) |
+| Create Individual Contribution Report | [#327](https://github.com/bounswe/bounswe2023group8/issues/327) | Ömer | 03.11.2023 | [Report](https://github.com/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-%E2%80%90-Milestone-1-Individual-Contributions-Report) |
+| Create Individual Contribution Report | [#326](https://github.com/bounswe/bounswe2023group8/issues/326) | Sude | 03.11.2023 | [Report](https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-%E2%80%90-Milestone-1-Individual-Contributions-Report) |
+| Create Individual Contribution Report | [#324](https://github.com/bounswe/bounswe2023group8/issues/324) | Furkan | 03.11.2023 | [Report](https://github.com/bounswe/bounswe2023group8/wiki/İbrahim-Furkan-Özçelik-%E2%80%90-Milestone-1-Individual-Contributions-Report) |
+| Create Individual Contribution Report | [#317](https://github.com/bounswe/bounswe2023group8/issues/317) | Enes | 03.11.2023 | [Report](https://github.com/bounswe/bounswe2023group8/wiki/Enes-Yıldız-%E2%80%90-Milestone-1) |
+| Create Individual Contribution Report | [#331](https://github.com/bounswe/bounswe2023group8/issues/331) | Bahri | 03.11.2023 | [Report](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-%E2%80%90-Milestone-1) |
+| Create Individual Contribution Report | [#332](https://github.com/bounswe/bounswe2023group8/issues/332) | Bahadır Gezer | 03.11.2023 | [Report](https://github.com/bounswe/bounswe2023group8/wiki/Bahad%C4%B1r-Gezer-%E2%80%90-Milestone-1) |
+| Mobile - Integrating Authentication Endpoints | [#292](https://github.com/bounswe/bounswe2023group8/issues/292) | Ömer | 31.10.2023 | [#300](https://github.com/bounswe/bounswe2023group8/pull/300) |
+| The requirements addressed in this milestone. | [#321](https://github.com/bounswe/bounswe2023group8/issues/321) | Enes | 3.11.2023 | [Milestone Review](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-Review) |
+| Create Responsibility Assignment Matrix | [#318](https://github.com/bounswe/bounswe2023group8/issues/318) | Furkan | 3.11.2023 | [RAM](https://github.com/bounswe/bounswe2023group8/wiki/RAM(Responsibility-Assigment-Matrix)) |
+| Create APK | [#306](https://github.com/bounswe/bounswe2023group8/issues/306) | Furkan | 3.11.2023 | [Release](https://github.com/bounswe/bounswe2023group8/releases/tag/customer-milestone-1) |
 
 ## Planned vs. Actual
 
@@ -77,24 +77,24 @@ Improve the branch policy | [#213](https://github.com/bounswe/bounswe2023group8/
 
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
-| Backend - Tag Options API | https://github.com/bounswe/bounswe2023group8/issues/352 | Baki | 14.11.2023 | 3hr |
-| Backend - Create Post CRUD APIs | https://github.com/bounswe/bounswe2023group8/issues/334 | Bahadır | 14.11.2023 | 3hr |
-| Backend - Create Interest Area CRUD APIs | https://github.com/bounswe/bounswe2023group8/issues/335 | Baki | 14.11.2023 | 3hr |
-| Backend - Tag Options API | https://github.com/bounswe/bounswe2023group8/issues/352 | Baki | 14.11.2023 | 4hr |
-| Mobile - Visitor Bottom Bar | https://github.com/bounswe/bounswe2023group8/issues/344 | Ömer | 14.11.2023 | 1hr |
-| Mobile - Member Home Page | https://github.com/bounswe/bounswe2023group8/issues/345 | Furkan | 14.11.2023 | 4hr |
-| Mobile - Visitor Explore Page | https://github.com/bounswe/bounswe2023group8/issues/346 | Begüm | 14.11.2023 | 4hr |
-| Mobile - Create Post Page | https://github.com/bounswe/bounswe2023group8/issues/348 | Furkan | 14.11.2023 | 4hr |
-| Mobile - Edit Post Page | https://github.com/bounswe/bounswe2023group8/issues/349 | Enes | 14.11.2023 | 4hr |
-| Mobile - Post Details | https://github.com/bounswe/bounswe2023group8/issues/351 | Meriç | 14.11.2023 | 4hr |
-| Mobile - Member Post Page | https://github.com/bounswe/bounswe2023group8/issues/353 | Ömer | 14.11.2023 | 3hr |
-| Mobile - Visitor Post Page | https://github.com/bounswe/bounswe2023group8/issues/354 | Ömer | 14.11.2023 | 3hr |
-| Web - Create Post View | https://github.com/bounswe/bounswe2023group8/issues/338 | Bahri | 14.11.2023 | 3hr |
-| Web - Detailed Post View | https://github.com/bounswe/bounswe2023group8/issues/339 | Sude | 14.11.2023 | 3hr |
-| Web - Update Post View | https://github.com/bounswe/bounswe2023group8/issues/343 | Egemen | 14.11.2023 | 2hr |
-| Web - Geolocation View | https://github.com/bounswe/bounswe2023group8/issues/347 | Egemen | 14.11.2023 | 2hr |
-| Web - Timeline View | https://github.com/bounswe/bounswe2023group8/issues/340 | Miraç | 14.11.2023 | 1hr |
-| Add Geolocation UI to Mockups | https://github.com/bounswe/bounswe2023group8/issues/350 | Sude | 11.11.2023 | 2hr |
+| Backend - Tag Options API | [#352](https://github.com/bounswe/bounswe2023group8/issues/352) | Baki | 14.11.2023 | 3hr |
+| Backend - Create Post CRUD APIs | [#334](https://github.com/bounswe/bounswe2023group8/issues/334) | Bahadır | 14.11.2023 | 3hr |
+| Backend - Create Interest Area CRUD APIs | [#335](https://github.com/bounswe/bounswe2023group8/issues/335) | Baki | 14.11.2023 | 3hr |
+| Backend - Tag Options API | [#352](https://github.com/bounswe/bounswe2023group8/issues/352) | Baki | 14.11.2023 | 4hr |
+| Mobile - Visitor Bottom Bar | [#344](https://github.com/bounswe/bounswe2023group8/issues/344) | Ömer | 14.11.2023 | 1hr |
+| Mobile - Member Home Page | [#345](https://github.com/bounswe/bounswe2023group8/issues/345) | Furkan | 14.11.2023 | 4hr |
+| Mobile - Visitor Explore Page | [#346](https://github.com/bounswe/bounswe2023group8/issues/346) | Begüm | 14.11.2023 | 4hr |
+| Mobile - Create Post Page | [#348](https://github.com/bounswe/bounswe2023group8/issues/348) | Furkan | 14.11.2023 | 4hr |
+| Mobile - Edit Post Page | [#349](https://github.com/bounswe/bounswe2023group8/issues/349) | Enes | 14.11.2023 | 4hr |
+| Mobile - Post Details | [#351](https://github.com/bounswe/bounswe2023group8/issues/351) | Meriç | 14.11.2023 | 4hr |
+| Mobile - Member Post Page | [#353](https://github.com/bounswe/bounswe2023group8/issues/353) | Ömer | 14.11.2023 | 3hr |
+| Mobile - Visitor Post Page | [#354](https://github.com/bounswe/bounswe2023group8/issues/354) | Ömer | 14.11.2023 | 3hr |
+| Web - Create Post View | [#338](https://github.com/bounswe/bounswe2023group8/issues/338) | Bahri | 14.11.2023 | 3hr |
+| Web - Detailed Post View | [#339](https://github.com/bounswe/bounswe2023group8/issues/339) | Sude | 14.11.2023 | 3hr |
+| Web - Update Post View | [#343](https://github.com/bounswe/bounswe2023group8/issues/343) | Egemen | 14.11.2023 | 2hr |
+| Web - Geolocation View | [#347](https://github.com/bounswe/bounswe2023group8/issues/347) | Egemen | 14.11.2023 | 2hr |
+| Web - Timeline View | [#340](https://github.com/bounswe/bounswe2023group8/issues/340) | Miraç | 14.11.2023 | 1hr |
+| Add Geolocation UI to Mockups | [#350](https://github.com/bounswe/bounswe2023group8/issues/350)| Sude | 11.11.2023 | 2hr |
 
 ## Risks
 
