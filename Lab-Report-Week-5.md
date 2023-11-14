@@ -19,9 +19,9 @@
 
 Description | Issue | Assignee | Due | Artifact | Estimated Duration | Actual Duration
 -- | -- | -- | -- | -- | -- | --
-Backend - /auth/logout | [#259](https://github.com/bounswe/bounswe2023group8/issues/259) | Bahadır | 31.10.2023 | [#249](https://github.com/bounswe/bounswe2023group8/pull/249) | 3hr |  
+Backend - /auth/logout | [#259](https://github.com/bounswe/bounswe2023group8/issues/259) | Bahadır | 31.10.2023 | [#249](https://github.com/bounswe/bounswe2023group8/pull/249) | 3hr | 6hr
 Backend - /auth/forgot-password | [#258](https://github.com/bounswe/bounswe2023group8/issues/258) | Baki | 31.10.2023 | [285](https://github.com/bounswe/bounswe2023group8/pull/285) | 5hr | 5hr
-Backend - Dockerize | [#268](https://github.com/bounswe/bounswe2023group8/issues/268) | Bahadır | 31.10.2023 | [#235](https://github.com/bounswe/bounswe2023group8/pull/235), [#269](https://github.com/bounswe/bounswe2023group8/issues/269) | 3hr |  
+Backend - Dockerize | [#268](https://github.com/bounswe/bounswe2023group8/issues/268) | Bahadır | 31.10.2023 | [#235](https://github.com/bounswe/bounswe2023group8/pull/235), [#269](https://github.com/bounswe/bounswe2023group8/issues/269) | 3hr |  4hr
 Backend - Deployment | [269](https://github.com/bounswe/bounswe2023group8/issues/269) | Baki | 31.10.2023 | http://api.bunchup.com.tr | 5hr | 5hr
 Mobile - Implement Bottom Navigation Bar | [#262](https://github.com/bounswe/bounswe2023group8/issues/262) | Ömer | 31.10.2023 | [#277](https://github.com/bounswe/bounswe2023group8/pull/277) | 2hr | 1.5hr
 Mobile - Post Model / Widget | [#263](https://github.com/bounswe/bounswe2023group8/issues/263) | Furkan | 31.10.2023 | [#289](https://github.com/bounswe/bounswe2023group8/pull/289) | 2hr | 1.5hr
@@ -78,7 +78,8 @@ Improve the branch policy | [#213](https://github.com/bounswe/bounswe2023group8/
 | Description | Issue | Assignee | Due | Estimated Duration |
 | --- | --- | --- | --- | --- |
 | Backend - Tag Options API | [#352](https://github.com/bounswe/bounswe2023group8/issues/352) | Baki | 14.11.2023 | 3hr |
-| Backend - Create Post CRUD APIs | [#334](https://github.com/bounswe/bounswe2023group8/issues/334) | Bahadır | 14.11.2023 | 3hr |
+| Backend - Create Comment Model and CRUD APIs | [#334](https://github.com/bounswe/bounswe2023group8/issues/334) | Bahadır | 14.11.2023 | 3hr |
+| Backend - Create Post CRUD APIs | [#334](https://github.com/bounswe/bounswe2023group8/issues/337) | Bahadır | 14.11.2023 | 3hr |
 | Backend - Create Interest Area CRUD APIs | [#335](https://github.com/bounswe/bounswe2023group8/issues/335) | Baki | 14.11.2023 | 3hr |
 | Backend - Tag Options API | [#352](https://github.com/bounswe/bounswe2023group8/issues/352) | Baki | 14.11.2023 | 4hr |
 | Mobile - Visitor Bottom Bar | [#344](https://github.com/bounswe/bounswe2023group8/issues/344) | Ömer | 14.11.2023 | 1hr |
