@@ -64,7 +64,7 @@ Mobile -Custom Appbar | [#341](https://github.com/bounswe/bounswe2023group8/issu
 <html>
 <body>
 <!--StartFragment--><h2>Planned vs. Actual</h2>
-<p> On the web side, geolocation views took more time than expected due to some problems. This caused some delays in our plans. We will need to work harder moving forward. On backedn</p>
+<p> In the web side, geolocation views took more time than expected due to some problems. This caused some delays in our plans. We will need to work harder moving forward. On backend side everything was on plan. We neither did less nor more. We created CRUD APIs and models for Interest Areas and Posts which are two main components of the project. This week was an important milestone for backend side and we successfully accomplished our tasks. </p>
 <h2>Your plans for the next week</h2>
 
 
