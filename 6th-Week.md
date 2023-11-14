@@ -71,6 +71,8 @@ Mobile -Custom Appbar | [#341](https://github.com/bounswe/bounswe2023group8/issu
 Description | Issue | Assignee | Due | Estimated Duration
 -- | -- | -- | -- | --
 Backend - Add Access Level Management | [#350](https://github.com/bounswe/bounswe2023group8/issues/350) | Bahadır | 21.11.2023 | 8hr
+Backend - Profile Page API | [#387](https://github.com/bounswe/bounswe2023group8/issues/387) | Baki | 21.11.2023 | 4hr
+Backend - Create Search Mechanism | [#388](https://github.com/bounswe/bounswe2023group8/issues/388) | Baki | 21.11.2023 | 6hr
 Mobile - Create Interest Area Page | [#377](https://github.com/bounswe/bounswe2023group8/issues/377) | Meriç | 21.11.2023 | 5hr
 Mobile - Edit Interest Area Page | [#374](https://github.com/bounswe/bounswe2023group8/issues/374) | Furkan | 21.11.2023 | 3hr
 Mobile - Interest Area - Member | [#375](https://github.com/bounswe/bounswe2023group8/issues/375) | Begüm | 21.11.2023 | 4hr
