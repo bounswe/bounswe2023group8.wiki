@@ -1,6 +1,6 @@
 # Enes Yıldız
 
-Hi, I am Enes. Junior in Bogazici computer engineering, a part-time developer and most importantly a part of this wonderful group.
+Hi, I am Enes. Senior in Bogazici computer engineering, a part-time developer and most importantly a part of this wonderful group.
 
 ### Contact
 
