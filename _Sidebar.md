@@ -60,7 +60,7 @@
   - [İbrahim Furkan Özçelik - Milestone 2]()
   - [Meriç Keskin - Milestone 2]()
   - [Miraç Öztürk - Milestone 2]()
-  - [Sude Konyalıoğlu - Milestone 2]()
+  - [Sude Konyalıoğlu - Milestone 2](https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-Milestone-2-Individual-Contributions-Report)
   - [Ömer Faruk Çelik - Milestone 2]()
 
 </details>
