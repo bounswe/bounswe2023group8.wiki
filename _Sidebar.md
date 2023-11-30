@@ -27,7 +27,7 @@
   
   - [🚀 Customer Milestone 1 Deliverables](https://github.com/bounswe/bounswe2023group8/wiki/Customer-Milestone-1-Deliverables)
   - [Milestone Review 1](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-Review)
-  - [Milestone Review 2](https://github.com/bounswe/bounswe2023group8/wiki/_new)
+  - [Milestone Review 2](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-2-Review)
 
 </details>
 
