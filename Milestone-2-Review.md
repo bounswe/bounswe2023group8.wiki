@@ -30,9 +30,9 @@ Weekly reports and any additional meeting notes | Delivered / Complete
 ### 5. Progress of Requirements
 
 ### 6. API endpoints (both public or private access):
-#### 6.1 The API documentation. 
-#### 6.2 The link to the API.
-#### 6.3 One or more example API calls for each API function, showcasing how they would be utilized in an expected use-case scenario. (You may skip this if you already have such examples within your API documentation.)
+You can find API documentation and example API calls in the link below.
+
+https://documenter.getpostman.com/view/30817138/2s9YRGy9fA
 
 ### 7. Generated unit test reports (for backend, frontend, and mobile).
 
