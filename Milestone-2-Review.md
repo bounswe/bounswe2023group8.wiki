@@ -8,7 +8,7 @@ Before adding a spot to our platform, it should be mandatory to provide a web li
 
 **Obscuring Portions of Source Links for Aesthetics**
 
-Currently, source links are displayed in their entirety, including all characters and numbers, which can be visually cluttering. For example, in a link has 1A7uMu7PWMtXejvXvy5ZW4zzCm5f-P7beCTQGhsCkM8s/ part, obscuring this part would enhance the aesthetic appeal. We need to make adjustments to partially hide these elements of the URL for a cleaner display.
+Currently, source links are displayed in their entirety, including all characters and numbers, which can be visually cluttering. For example, in a link has "/1A7uMu7PWMtXejvXvy5ZW4zzCm5f-P7beCTQGhsCkM8s" part, obscuring this part would enhance the aesthetic appeal. We need to make adjustments to partially hide these elements of the URL for a cleaner display.
 
 **Customizable Labels**
 
@@ -24,6 +24,7 @@ Deliverable | Status
 Milestone Review | Delivered / Complete
 Individual Contributions | Delivered / Complete
 A pre-release of your software | Delivered / Complete
+Weekly reports and any additional meeting notes | Delivered / Complete
 
 
 ### 5. Progress of Requirements
