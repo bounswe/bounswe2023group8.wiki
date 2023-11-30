@@ -5,7 +5,13 @@
 ### 3. Changes that are Planned for Moving Forward
 We made changes in [mock-ups](https://github.com/bounswe/bounswe2023group8/wiki/Mock-ups) according to feedback we got in the first milestone. We solved some issues with colors and added more images to UI. We will implement these changes in the software. 
 
-### 4. Status of Deliverables
+### 4. List and Status of Deliverables
+Deliverable | Status
+-- | --
+Milestone Review | Delivered / Complete
+Individual Contributions | Delivered / Complete
+A pre-release of your software | Delivered / Complete
+
 
 ### 5. Progress of Requirements
 
