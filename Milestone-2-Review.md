@@ -1,12 +1,12 @@
-### 1. A summary of the project status.
+### 1. Project Status
 
-### 2. A summary of the customer feedback and reflections.
+### 2. Customer Feedback and Reflections
 
-### 3. Describe any changes your team has made since Milestone 1 or planned for the future to improve the development process. Explain how these changes impacted or will impact your process.
+### 3. Changes that are Planned for Moving Forward
 
-### 4. List and status of deliverables.
+### 4. Status of Deliverables
 
-### 5. Provide progress according to requirements: being either not started, in progress, or completed (completed = implemented, tested, documented, and deployed).
+### 5. Progress of Requirements
 
 ### 6. API endpoints (both public or private access):
 #### 6.1 The API documentation. 
