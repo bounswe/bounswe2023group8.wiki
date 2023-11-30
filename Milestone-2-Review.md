@@ -2,6 +2,19 @@
 
 ### 2. Customer Feedback and Reflections
 
+**Web Link as a Source Prerequisite for Platform Spot Addition**
+
+Before adding a spot to our platform, it should be mandatory to provide a web link as the source. This ought to have been an essential prerequisite, but we seem to have overlooked its implementation. It's necessary to incorporate this feature to ensure that all spots have a verifiable source.
+
+**Obscuring Portions of Source Links for Aesthetics**
+
+Currently, source links are displayed in their entirety, including all characters and numbers, which can be visually cluttering. For example, in a link has 1A7uMu7PWMtXejvXvy5ZW4zzCm5f-P7beCTQGhsCkM8s/ part, obscuring this part would enhance the aesthetic appeal. We need to make adjustments to partially hide these elements of the URL for a cleaner display.
+
+**Customizable Labels**
+
+We directly use Wikidata for labeling, but users should have the option to customize these labels. This flexibility is crucial since our platform should be open to clickbait-like strategies to facilitate finding content. Users might want to use specific, memorable labels for easy retrieval of spots, which could also aid others in discovering the same content. Allowing label customization will enhance user experience and content discoverability.
+
+
 ### 3. Changes that are Planned for Moving Forward
 We made changes in [mock-ups](https://github.com/bounswe/bounswe2023group8/wiki/Mock-ups) according to feedback we got in the first milestone. We solved some issues with colors and added more images to UI. We will implement these changes in the software. 
 
