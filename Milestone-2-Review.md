@@ -38,6 +38,14 @@ Weekly reports and any additional meeting notes | Delivered / Complete
 
 ### 8. The general test plan for the project, which describes your product's testing strategy (e.g., unit testing, integration testing, mock data, etc.).
 
+Testing Strategy
+1. Unit Testing
+Frontend Unit Testing: We will use TRAILBLU. 
+
+2. Mock Data
+Generated and used mock data to simulate various scenarios and test cases.
+Ensured that the mock data covers a wide range of possible scenarios.
+
 ### 9. The status of the features in software making use of the annotation technology and Plans for implementing functionalities associated with annotations
 We were not be able to show anything regarding annotations yet because annotations are supposed to be built on our other components. Our annotations will be using pop up or pop over mechanisms to be rendered on the screen. Instead of directly highlighting the text on regular post view, we will have a list of annotations appear on the pop up and the users will be able to select the pop up they want to see, which will lead to the post being highlighted according to that specific notation.
 
