@@ -1,9 +1,4 @@
 ### 1. Project Status
-We worked on completing our project requirements as many as we could. To summarize the project’s current status:
-
-Functional requirements related to user interactions, account management, and system features such as spots and bunches have been mainly completed.
-The account management section, including user registration and login, has been completed, and account deletion is still in progress. Content-related functionalities, such as spots and bunches, have been implemented. Additionally, search and filtering capabilities, labeling mechanisms like tags and a reputation system, and reporting and moderation features are all implemented. 
-The team is actively working on refining the system, and overall, our project is on track to meet its objectives, with ongoing testing and improvements.
 
 ### 2. Customer Feedback and Reflections
 
