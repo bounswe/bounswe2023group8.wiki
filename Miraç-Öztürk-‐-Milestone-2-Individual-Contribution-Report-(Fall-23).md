@@ -1,4 +1,9 @@
 ## Member: Miraç Öztürk
+
+**Note: This report exclusively covers the activities undertaken post Milestone 1.**
+
+_[Contributions I made until Milestone 1 can be reviewed here.](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-Individual-Report-for-Customer-Milestone-1-Deliverables)_
+
 ### Responsibilities
 
 My main responsibility is being a member of the web team and contributing to the web app code base.
