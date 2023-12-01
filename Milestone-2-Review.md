@@ -170,7 +170,7 @@ We were not be able to show anything regarding annotations yet because annotatio
   - [Bahadır Gezer]()
   - [Bahri Alabey]()
   - [Begüm Yivli](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-%E2%80%90-Milestone-2-Individual-Contributions-Report)
-  - [Egemen Kaplan]()
+  - [Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-Milestone-2-Individual-Contributions-Report)
   - [Enes Yıldız]()
   - [Hasan Baki Küçükçakıroğlu]()
   - [İbrahim Furkan Özçelik](https://github.com/bounswe/bounswe2023group8/wiki/%C4%B0brahim-Furkan-%C3%96z%C3%A7elik-%E2%80%90-Milestone-2-Individual-Contributions-Report)
