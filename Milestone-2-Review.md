@@ -156,11 +156,9 @@ https://documenter.getpostman.com/view/30817138/2s9YRGy9fA
 
 ### 7. Generated unit test reports (for backend, frontend, and mobile).
 
-### 8. The general test plan for the project, which describes your product's testing strategy (e.g., unit testing, integration testing, mock data, etc.).
-
-Testing Strategy
+### 8. Testing Strategy
 1. Unit Testing
-Frontend Unit Testing: We will use TRAILBLU. 
+Web Unit Testing: We will use [Trailblu](https://www.trailblu.com/) to test our web app. Trailblu is a test automation service which allows developers to test their application by using it just like a normal user would do. Developers install a desktop application, configure it and then start using their application. Trailblu will record their actions and create automated tests according to them.
 
 2. Mock Data
 Generated and used mock data to simulate various scenarios and test cases.
