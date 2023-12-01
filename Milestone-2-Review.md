@@ -1,4 +1,5 @@
 ### 1. Project Status
+In this milestone we mainly focused on user-related functionalities. Users can register, log in, and manage privacy settings. Features creating and following of bunches, have been implemented. Our system allows for the creation of spots within bunches, incorporating relevant metadata. Additionally, users can view profiles, follow each other, and interact on the platform. The search and filtering capabilities are implemented and users can find of spots, users, and bunches based on semantic labels and metadata. The platform is accessible on both web and Android platforms. Also, features concerning user privacy and confidentiality, such as private bunches with controlled access levels is implemented. Our team is actively working on refining the system, and overall, our project is on track to meet its objectives, with ongoing testings and improvements.
 
 ### 2. Customer Feedback and Reflections
 
