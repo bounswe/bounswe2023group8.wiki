@@ -178,7 +178,7 @@ We were not be able to show anything regarding annotations yet because annotatio
   - [Enes Yıldız]()
   - [Hasan Baki Küçükçakıroğlu]()
   - [İbrahim Furkan Özçelik](https://github.com/bounswe/bounswe2023group8/wiki/%C4%B0brahim-Furkan-%C3%96z%C3%A7elik-%E2%80%90-Milestone-2-Individual-Contributions-Report)
-  - [Meriç Keskin]()
+  - [Meriç Keskin](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-Individual-Contribution-Report-for-Milestone-2)
   - [Miraç Öztürk](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-%E2%80%90-Milestone-2-Individual-Contribution-Report-(Fall-23))
   - [Sude Konyalıoğlu](https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-Milestone-2-Individual-Contributions-Report)
   - [Ömer Faruk Çelik]()
