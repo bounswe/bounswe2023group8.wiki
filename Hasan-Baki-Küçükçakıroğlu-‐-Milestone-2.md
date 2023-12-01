@@ -70,3 +70,33 @@
 1. **Create customer-milstone-2 release**:([Issue #484](https://github.com/bounswe/bounswe2023group8/issues/484))
 
 2. **Create Individual Contribution Report for Milestone 2**:([Issue #508](https://github.com/bounswe/bounswe2023group8/issues/508))
+
+**Pull requests.**
+
+We haven't had any conflict issues since we divided tasks into small independent tasks. PR names and commits are self-explanatory.
+<details open><summary>Author</summary>
+
+1. [Backend - Tag Options API #363 solves: #352](https://github.com/bounswe/bounswe2023group8/pull/363)
+2. [Create Interest Area CRUD APIs and Tag Model And Repository #386 solves: #335, #342](https://github.com/bounswe/bounswe2023group8/pull/386)
+3. [Create lab_report_6.md #389](https://github.com/bounswe/bounswe2023group8/pull/389)
+4. [WA-387, 388, 399, 400 #401 solves: #387, #388, #399, #400](https://github.com/bounswe/bounswe2023group8/pull/401)
+5. [Backend - Interest Area Search API #431 solves: #425](https://github.com/bounswe/bounswe2023group8/pull/431)
+6. [Backend - Create Post CRUD APIs #432 solves: #334](https://github.com/bounswe/bounswe2023group8/pull/432)
+7. [Backend - Arrange Exceptions and Exception Handlings #434 solves: #433](https://github.com/bounswe/bounswe2023group8/pull/434)
+8. [Backend - Refactor Big Services #436 solves: #435](https://github.com/bounswe/bounswe2023group8/pull/436)
+9. [Backend - Interest Area Page API & Backend - Refactor Big Services #438 solves: #414, #435](https://github.com/bounswe/bounswe2023group8/pull/438)
+10. [Backend - Home(Feed) Page API #441 solves: #416](https://github.com/bounswe/bounswe2023group8/pull/441)
+11. [Merge 'backend-master' into 'main' #467](https://github.com/bounswe/bounswe2023group8/pull/467)
+12. [Backend WA-17 and WA-32 bug fixes. #471](https://github.com/bounswe/bounswe2023group8/pull/471)
+13. [Add nested interest areas' posts to interest area's posts. #473](https://github.com/bounswe/bounswe2023group8/pull/473)
+14. [Interest area posts bug fix! #476](https://github.com/bounswe/bounswe2023group8/pull/476)
+15. [Merge 'backend-master' into 'main' #479](https://github.com/bounswe/bounswe2023group8/pull/479)
+16. [docker-compose file change #483 solves: #482](https://github.com/bounswe/bounswe2023group8/pull/483)
+</details>
+<details open><summary>Reviewer</summary>
+
+1. [Create lab_report_7.md #430](https://github.com/bounswe/bounswe2023group8/pull/430)
+2. [Mobile master #478](https://github.com/bounswe/bounswe2023group8/pull/478)
+3. [Post Create and View CRUDs implemented #480](https://github.com/bounswe/bounswe2023group8/pull/480)
+4. [Web master #481](https://github.com/bounswe/bounswe2023group8/pull/481)
+</details>
