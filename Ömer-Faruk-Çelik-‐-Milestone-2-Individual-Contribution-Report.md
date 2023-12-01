@@ -4,7 +4,7 @@
 - I held a significant position in crafting the mobile application, especially taking full responsibility for API integrations and ensuring functionality.
 - Within our weekly lab sessions, I played an important role in determining the tasks and sharing them among my teammates. I also took part in the creation of our lab report.
 - I provided assistance to my peers wherever necessary and conducted reviews of many of their developments.
-- Additionally, I contributed to outlining our Milestone presentation scenario and took charge of preparing both the application and the database for it.
+- Additionally, I contributed to outlining our Milestone presentation scenario and took part of preparing both the application and the database for it.
 
 **Main contributions:**
 1. [Mobile - Create Custom App Bar Widget](https://github.com/bounswe/bounswe2023group8/issues/341) 
