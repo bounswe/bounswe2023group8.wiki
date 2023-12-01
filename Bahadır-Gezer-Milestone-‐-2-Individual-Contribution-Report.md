@@ -15,22 +15,17 @@ I was not able to provide useful contributions to the project for this milestone
 
 ### Code Related Issues
 
-* [#373](https://github.com/bounswe/bounswe2023group8/issues/373) 
-* [#337](https://github.com/bounswe/bounswe2023group8/issues/337) 
-* [#334](https://github.com/bounswe/bounswe2023group8/issues/334) 
+* [#373](https://github.com/bounswe/bounswe2023group8/issues/373) - Backend - Add Access Level Management (Not Completed)
+* [#337](https://github.com/bounswe/bounswe2023group8/issues/337) - Backend - Create Comment Model and CRUD APIs (Reassigned)
+* [#334](https://github.com/bounswe/bounswe2023group8/issues/334) - Backend - Create Post CRUD APIs (Reassigned and Completed Thanks to Baki) 
 
 
 ### Management Related Issues
 
-* [#509](https://github.com/bounswe/bounswe2023group8/issues/509) Individual Contribution Report for Milestone 2
+* [#509](https://github.com/bounswe/bounswe2023group8/issues/509) - Individual Contribution Report for Milestone 2
 
 
 ### Pull Requests
-
-* [#370](https://github.com/bounswe/bounswe2023group8/pull/370) 
-* [#371](https://github.com/bounswe/bounswe2023group8/pull/371)
-* [#372](https://github.com/bounswe/bounswe2023group8/pull/372)
-
 
 ### Additional Information
 
