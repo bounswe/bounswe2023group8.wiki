@@ -156,11 +156,15 @@ https://documenter.getpostman.com/view/30817138/2s9YRGy9fA
 
 ### 7. Generated unit test reports (for backend, frontend, and mobile).
 
+
 ### 8. Testing Strategy
 
 1. Unit Testing
 
-Web Unit Testing: We will use [Trailblu](https://www.trailblu.com/) to test our web app. Trailblu is a test automation service which allows developers to test their application by using it just like a normal user would do. Developers install a desktop application, configure it and then start using their application. Trailblu will record their actions and create automated tests according to them.
+Web Unit Testing: We will use [Trailblu](https://www.trailblu.com/) to test our web app. Trailblu is a test automation service which allows developers to test their application by using it just like a normal user would do. Developers install a desktop application, configure it and then start using their application. Trailblu will record their actions and create automated tests according to them. Here are some screenshots of how it tracks our tests:
+![image](https://github.com/bounswe/bounswe2023group8/assets/22966868/25106e16-8044-4091-946a-05b3590720e4)
+![image](https://github.com/bounswe/bounswe2023group8/assets/22966868/92bfaed2-3984-4500-8288-180a6211b192)
+
 
 Backend Unit Testing: We will use JUnit and other built in spring features like MockMVC and Mockito to do unit testing. Our unit testing mechanism may have some delay since backend team is only one person.
 
