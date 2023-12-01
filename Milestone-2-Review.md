@@ -56,7 +56,7 @@ We were not be able to show anything regarding annotations yet because annotatio
   - [Egemen Kaplan]()
   - [Enes Yıldız]()
   - [Hasan Baki Küçükçakıroğlu]()
-  - [İbrahim Furkan Özçelik]()
+  - [İbrahim Furkan Özçelik](https://github.com/bounswe/bounswe2023group8/wiki/%C4%B0brahim-Furkan-%C3%96z%C3%A7elik-%E2%80%90-Milestone-2-Individual-Contributions-Report)
   - [Meriç Keskin]()
   - [Miraç Öztürk]()
   - [Sude Konyalıoğlu](https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-Milestone-2-Individual-Contributions-Report)
