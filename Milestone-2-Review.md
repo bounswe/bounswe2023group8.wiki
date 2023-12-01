@@ -14,6 +14,9 @@ Currently, source links are displayed in their entirety, including all character
 
 We directly use Wikidata for labeling, but users should have the option to customize these labels. This flexibility is crucial since our platform should be open to clickbait-like strategies to facilitate finding content. Users might want to use specific, memorable labels for easy retrieval of spots, which could also aid others in discovering the same content. Allowing label customization will enhance user experience and content discoverability.
 
+**Consistency in Terminology Across the Application**
+
+In certain sections of the application, there appears to be inconsistency in the usage of terminology. The terms "interest area," "bunch," "spot," and "post" are interchangeably employed in different contexts. Establishing a uniform and consistent terminology throughout the application would enhance clarity and user understanding.
 
 ### 3. Changes that are Planned for Moving Forward
 We made changes in [mock-ups](https://github.com/bounswe/bounswe2023group8/wiki/Mock-ups) according to feedback we got in the first milestone. We solved some issues with colors and added more images to UI. We will implement these changes in the software. Also, we will make changes to fulfill customer feedbacks which we talked about in section 2.
