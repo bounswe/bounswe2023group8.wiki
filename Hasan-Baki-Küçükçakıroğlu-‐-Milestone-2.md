@@ -1,3 +1,10 @@
+**Member:** Hasan Baki Küçükçakıroğlu - Backend Team
+
+**Responsibilities:**
+
+I was the only backend developer of the group after Milestone 1. I have completed so many issues, and wrote more than 4000 lines of code in around 2 weeks. I completed uncompleted issues of my retired team member. I also tried to organize the group by texting and calling the ones who didn't finish their responsibility. Even thought there is no issue for those, I also helped front end team integrating APIs to front end thanks to my professional front end experience. Other than backend related API issues, I'm also the DevOps engineer of the group. I created docker and docker-compose files to create images and containers, ensure they are communicating, and deploy them to EC2 instance. I want other group members not to build backend code on their local so I always created a working machine that is up to date with the latest backend changes on cloud. I created a well-shaped, easy-to-understand API documentation and published it online. The only thing the other group members should do was using Postman collection to see how API calls are done and see the response by sending a request without doing any local build or smt. I created milestone-2 release, but I couldn't add .apk since it was not given to me and I was the only one awake at 7 a.m. trying to create milestone-2 release even if my issues completed 2 days before the milestone. Again there is no issue related to that but I was the one who created most of the well-looking data that are shown in presentation. I created 2-3 different interest areas along with 3-4 detailed real posts for each. Other than that I couldn't manage to write unit tests for backend since I genuinely had not time. Also I created Web tests using the TRAILBLU's software. 
+
+
 **Main Contributions:**
 
 1. **Backend - Create Post CRUD APIs**: Developed complete Create, Read, Update, Delete (CRUD) APIs for Post management, enhancing the application's content interaction capabilities. ([Issue #334](https://github.com/bounswe/bounswe2023group8/issues/334))
@@ -100,3 +107,9 @@ We haven't had any conflict issues since we divided tasks into small independent
 3. [Post Create and View CRUDs implemented #480](https://github.com/bounswe/bounswe2023group8/pull/480)
 4. [Web master #481](https://github.com/bounswe/bounswe2023group8/pull/481)
 </details>
+
+**Additional information.**
+
+There are so many things to say but sometimes silence tells more. Ömer Faruk from mobile team is a hardworking guy with a strong work ethic, he managed the mobile group by himself. Bahri and Egemen also put a good effort implementing web front end. Miraç Öztürk really tried and put a good effort compared to old. Meriç Keskin always show intent to help, try to do something and stick the team together. These are the only people this group managed to show a good piece of software to our potential users. 
+
+As a technical detail, front end team was not able to finish their work before the release but they put a hard effort to complete all tasks until presentation. This [commit](https://github.com/bounswe/bounswe2023group8/commit/3432017d6cff172552d7d92d8c75ef9552e6c122) includes the version in the presentation.
