@@ -42,7 +42,8 @@
 16. [Mobile - ReImplement Post Widget](https://github.com/bounswe/bounswe2023group8/issues/465)
 
 **Management Related Issues:**
-I attended all lab sessions and took an active role in determining the mobile tasks to be done that week and distributing the tasks among my teammates.
+
+I attended all lab sessions and took an active role in determining the mobile tasks to be done that week and distributing the tasks among my teammates. I also took part in the creation of our lab report.
 I provided support in the planning of the milestone presentation scenario and the preparation of the application & database for the scenario, as well as issues such as term change and design change in our application in line with previous milestone feedback.
 I was in constant communication with my friends during the decision-making and development phase.
 
