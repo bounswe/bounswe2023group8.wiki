@@ -168,7 +168,7 @@ We were not be able to show anything regarding annotations yet because annotatio
 
 ### 10. Individual contributions.
   - [Bahadır Gezer]()
-  - [Bahri Alabey]()
+  - [Bahri Alabey](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-Milestone-%E2%80%90-2-Individual-Contribution-Report)
   - [Begüm Yivli](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-%E2%80%90-Milestone-2-Individual-Contributions-Report)
   - [Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-Milestone-2-Individual-Contributions-Report)
   - [Enes Yıldız]()
