@@ -169,7 +169,7 @@ Ensured that the mock data covers a wide range of possible scenarios.
 We were not be able to show anything regarding annotations yet because annotations are supposed to be built on our other components. Our annotations will be using pop up or pop over mechanisms to be rendered on the screen. Instead of directly highlighting the text on regular post view, we will have a list of annotations appear on the pop up and the users will be able to select the pop up they want to see, which will lead to the post being highlighted according to that specific notation.
 
 ### 10. Individual contributions.
-  - [Bahadır Gezer]()
+  - [Bahadır Gezer](https://github.com/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-Milestone-%E2%80%90-2-Individual-Contribution-Report)
   - [Bahri Alabey](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-Milestone-%E2%80%90-2-Individual-Contribution-Report)
   - [Begüm Yivli](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-%E2%80%90-Milestone-2-Individual-Contributions-Report)
   - [Egemen Kaplan](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-Milestone-2-Individual-Contributions-Report)
