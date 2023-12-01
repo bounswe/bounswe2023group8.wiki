@@ -52,7 +52,7 @@
   <details open>
   <summary> Milestone 2</summary>
 
-  - [Bahadır Gezer - Milestone 2]()
+  - [Bahadır Gezer - Milestone 2](https://github.com/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-Milestone-%E2%80%90-2-Individual-Contribution-Report)
   - [Bahri Alabey - Milestone 2](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-Milestone-%E2%80%90-2-Individual-Contribution-Report)
   - [Begüm Yivli - Milestone 2](https://github.com/bounswe/bounswe2023group8/wiki/Beg%C3%BCm-Yivli-%E2%80%90-Milestone-2-Individual-Contributions-Report)
   - [Egemen Kaplan - Milestone 2](https://github.com/bounswe/bounswe2023group8/wiki/Egemen-Kaplan-Milestone-2-Individual-Contributions-Report)
