@@ -79,8 +79,7 @@
   - [5th Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-5)
   - [6th Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-6)
   - [7th Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-7)
-
-
+  - [9th Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-9)
 
 </details>
 
