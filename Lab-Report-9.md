@@ -34,6 +34,7 @@ We will change our overall design according to the new mockups and start impleme
 
 ****************On the Mobile Side,****************
 
+The designs will be implemented according to updated mock-ups. It requires a week of work as they are detailed and rest of the features are getting ready.
 
 | Description | Issue | Assignee | Due | Artifact | Estimated Duration | Actual Duration |
 | --- | --- | --- | --- | --- | --- | --- |
