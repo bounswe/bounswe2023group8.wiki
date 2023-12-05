@@ -2,7 +2,7 @@
 
 **Team Name:** Web Info Aggregator
 
-**Date:** 21.11.2023
+**Date:** 05.12.2023
 
 ## Progress Summary
 
