@@ -36,6 +36,9 @@ We will change our overall design according to the new mockups and start impleme
 
 The designs will be implemented according to updated mock-ups. It requires a week of work as they are detailed and rest of the features are getting ready.
 
+
+## What was planned for the week? How did it go?
+
 | Description | Issue | Assignee | Due | Artifact | Estimated Duration | Actual Duration |
 | --- | --- | --- | --- | --- | --- | --- |
 | Web - Integrate create IA with wiki endpoint | [#407](https://github.com/bounswe/bounswe2023group8/issues/407) | Bahri | 27.11.2023 | [PR #439](https://github.com/bounswe/bounswe2023group8/pull/439) | 1hr | 2hr |
