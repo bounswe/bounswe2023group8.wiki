@@ -76,10 +76,11 @@
   - [2nd Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-2)
   - [3rd Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-3)
   - [4th Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-4)
-  - [5th Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-5)
-  - [6th Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-6)
-  - [7th Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-7)
-  - [9th Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-9)
+  - [6th Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-5)
+  - [7th Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-6)
+  - [8th Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-7)
+  - [10th Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-9)
+  - [11th Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-11)
 
 </details>
 
