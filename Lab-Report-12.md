@@ -64,12 +64,12 @@ For the last week, we will complete our design implementations. Settings pages, 
 | Web - Annotations - Create Annotation | [Issue #528](https://github.com/bounswe/bounswe2023group8/issues/528) | Furkan | 16.12.2023 | [Pull #619](https://github.com/bounswe/bounswe2023group8/pull/619) | 2hr | 1.5hr |
 | Web - Annotations - Sidebar view | [Issue #531](https://github.com/bounswe/bounswe2023group8/issues/531) | Furkan | 16.12.2023 | [Pull #619](https://github.com/bounswe/bounswe2023group8/pull/619) | 2hr | 1hr |
 | Add Annotation Mock-ups | [Issue #517](https://github.com/bounswe/bounswe2023group8/issues/517) | Meriç | 16.12.2023 | - | 3hr | Canceled |
-| Add Edit View Mock-up to Bunch Page | [Issue #521](https://github.com/bounswe/bounswe2023group8/issues/521) | Meriç | 16.12.2023 |  | 1hr | 2h |
+| Add Edit View Mock-up to Bunch Page | [Issue #521](https://github.com/bounswe/bounswe2023group8/issues/521) | Meriç | 16.12.2023 | [Edit Bunch](https://github.com/bounswe/bounswe2023group8/wiki/Mock-ups#edit-bunch) | 1hr | 2h |
 | Implementing Home Page Design to Mobile | [Issue #522](https://github.com/bounswe/bounswe2023group8/issues/522) | Meriç | 19.12.2023 | [Pull #596](https://github.com/bounswe/bounswe2023group8/pull/596) | 2hr | 4hr |
 | Implementing Search Page Design to Mobile | [Issue #523](https://github.com/bounswe/bounswe2023group8/issues/523) | Meriç | 19.12.2023 | [Pull #608](https://github.com/bounswe/bounswe2023group8/pull/608) | 2hr | 3hr |
 | Implementing Explore Page Design to Mobile | [Issue #525](https://github.com/bounswe/bounswe2023group8/issues/525) | Meriç | 19.12.2023 | [Pull #607](https://github.com/bounswe/bounswe2023group8/pull/607) | 2hr | 2hr |
 | Mobile - Sort and Filter Functionalities for Spots | [Issue #583](https://github.com/bounswe/bounswe2023group8/issues/583) | Meriç | 19.12.2023 | [Issue #631](https://github.com/bounswe/bounswe2023group8/issues/631) | 3hr | Transferred |
-| Updating Spot Detail, Create Spot and Edit Spot Mock-ups for Web | [Issue #585](https://github.com/bounswe/bounswe2023group8/issues/585) | Meriç | 16.12.2023 |  | 2hr | 6hr |
+| Updating Spot Detail, Create Spot and Edit Spot Mock-ups for Web | [Issue #585](https://github.com/bounswe/bounswe2023group8/issues/585) | Meriç | 16.12.2023 | [Spot Pages](https://github.com/bounswe/bounswe2023group8/wiki/Mock-ups#spot) | 2hr | 6hr |
 | Mobile - Profile Page and Pop-up modification | [Issue #518](https://github.com/bounswe/bounswe2023group8/issues/518) | Enes | 19.12.2023 | [Pull #611](https://github.com/bounswe/bounswe2023group8/pull/611) | 3hr | 4hr |
 
 ## Completed tasks that were not planned for the week
