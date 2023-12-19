@@ -83,6 +83,8 @@ For the last week, we will complete our design implementations. Settings pages, 
 
 ## Planned vs. Actual
 
+We were planning to complete redesigning our app according to the mockups by now but it was a much larger task than we thought. We hope to at least complete it in a satisfactory way before the final milestone.
+
 ## Your plans for the next week
 
 | Description | Issue | Assignee | Due | Estimated Duration |
