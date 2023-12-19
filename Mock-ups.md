@@ -148,6 +148,8 @@
 * #### Create Bunch
   ![Create Bunch](https://github.com/bounswe/bounswe2023group8/assets/110811440/8f1ef689-0b6b-480b-87e6-0b278ff142b8)
 
+* #### Edit Bunch
+
 
 ### Search
 
