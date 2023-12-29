@@ -37,6 +37,9 @@
       5. [Adding Annotations](#adding-annotations)
          1. [Mobile](#mobile-adding-annotations)
          2. [Web](#web-adding-annotations)
+      6. [Suggesting Tags](#suggesting-tags)
+         1. [Mobile](#mobile-suggesting-tags)
+         2. [Web](#web-suggesting-tags)
    2. [Bunches](#bunches)
       1. [Creating](#creating-bunches)
          1. [Mobile](#mobile-creating-bunches)
@@ -213,6 +216,11 @@ You can add annotations by clicking first button, then highlighting the word or 
 You can add annotations by clicking "Hide Highlights", then highlighting the word or word group you want to annotate, then writing your annotation and finally clicking "Add Annotation".
 <img width="1415" alt="annotation-1" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/613d5f8d-64a0-435e-b067-ee619a9e5cc7">
 <img width="1415" alt="annotation-2" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/03faaa39-2509-4969-953c-c98f1e302204">
+
+### Suggesting Tags <a name="suggesting-tags"></a>
+#### Mobile <a name="mobile-suggesting-tags"></a>
+
+#### Web <a name="web-suggesting-tags"></a>
 
 
 ## Bunches <a name="bunches"></a>
