@@ -178,6 +178,7 @@ You can delete your spots by clicking the "Delete Spot" button.
 
 #### Web <a name="web-creating-bunches"></a>
 You can create a spot by clicking the "Create Bunch" button in the left bar, filling in the boxes and clicking the "Create Bunch" button.
+
 <img width="304" alt="create-bunch-1" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/a700641b-02ea-4755-8de3-6802103b7bd6">
 <img width="1709" alt="create-bunch" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/0757484e-9a5f-44d1-abc5-1b835ecd5f77">
 
