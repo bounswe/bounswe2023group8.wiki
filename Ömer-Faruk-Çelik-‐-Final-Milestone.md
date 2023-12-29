@@ -1,12 +1,10 @@
 **Member:** Ömer Faruk Çelik - Mobile Team
 
-**Responsibilities:**
+**Responsibilities and Main contributions:**
 - I held a significant position in crafting the mobile application, especially taking full responsibility for API integrations and ensuring functionality.
 - Within our weekly lab sessions, I played an important role in determining the tasks and sharing them among my teammates. I also took part in the creation of our lab report.
 - I provided assistance to my peers wherever necessary and conducted reviews of many of their developments.
 - Additionally, I contributed to outlining our Milestone presentation scenarios and took part of preparing both the application and the database for it.
-
-**Main contributions:**
 
 **Code-related significant issues:** 
 1. [Mobile - Modify Spot Details View](https://github.com/bounswe/bounswe2023group8/issues/519) 
@@ -28,9 +26,8 @@
 - I attended all lab sessions but one and took an active role in determining the mobile tasks to be done that week and distributing the tasks among my teammates. I also took part in the creation of our lab report.
 - I provided support in the planning of the milestone presentation scenario and the preparation of the application & database for the scenario, as well as issues such as term change and design change in our application in line with previous milestone feedback.
 - I was in constant communication with my friends during the decision-making and development phase.
-
-1. [Project - Use and Maintanence - Mobile](https://github.com/bounswe/bounswe2023group8/issues/639) 
-2. [Project - System Manual](https://github.com/bounswe/bounswe2023group8/issues/649)
+- [Project - Use and Maintanence - Mobile](https://github.com/bounswe/bounswe2023group8/issues/639) 
+- [Project - System Manual](https://github.com/bounswe/bounswe2023group8/issues/649)
 
 **Pull requests.**
 <details open><summary>Author</summary>
@@ -66,10 +63,12 @@
 8. [Wa/mobile/fix/708 finalize bunch](https://github.com/bounswe/bounswe2023group8/pull/720)
 9. [Wa/mobile/fix/699 revise spot detail](https://github.com/bounswe/bounswe2023group8/pull/732)
 10. [Revert "Merge pull request #732](https://github.com/bounswe/bounswe2023group8/pull/733)
-10. [Revert "Merge pull request #732](https://github.com/bounswe/bounswe2023group8/pull/733)
+11. [Wa/mobile/fix/699 revise spot detail ](https://github.com/bounswe/bounswe2023group8/pull/734)
+12. [Wa/mobile/fix/698 revise visitor bottom nav](https://github.com/bounswe/bounswe2023group8/pull/735)
+
 
 
 </details>
 
 **Additional information:**
-I actively participated in all lab sessions and presentation. I tried to take as much responsibility as I could, especially on the mobile side.
+I actively participated in all lab sessions but one and all presentations. I tried to take as much responsibility as I could, especially on the mobile side.
