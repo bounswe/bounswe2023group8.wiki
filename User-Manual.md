@@ -88,7 +88,8 @@ Bunches are where you aggregate related spots together. You can nest bunches by 
 ## Creating an account <a name="creating-an-account"></a>
 
 ### Mobile <a name="mobile-account-creation"></a>
-
+You can signup to create an account by filling in the boxes: email, username, name, date box with your birthday, password and confirm password with your information. And you have to check the box and accept the Terms of Service. After you click Sign up, a mail will be sent to you. After confirming your email by clicking the link in your mail your account will be successfully created.
+SS EKLE
 
 ### Web <a name="web-account-creation"></a>
 You can signup to create an account by filling in the boxes: email, username, name, date box with your birthday, password and confirm password with your information. And you have to check the box and accept the Terms of Service. After you click Sign up, a mail will be sent to you. After confirming your email by clicking the link in your mail your account will be successfully created.
@@ -110,8 +111,8 @@ You can login to your account by filling in the boxes: username/email and passwo
 ### Changing Password <a name="changing-password"></a>
 
 #### Mobile <a name="mobile-change-password"></a>
-
-...
+You can change your password by typing your new password and clicking change password.
+SS EKLE
 
 #### Web <a name="web-change-password"></a>
 You can change your password by typing your new password and clicking change password.
@@ -131,7 +132,8 @@ You can change your password by typing your new password and clicking change pas
 
 ### Creating <a name="creating-spots"></a>
 #### Mobile <a name="mobile-creating-spots"></a>
-...
+You can create a spot by entering a bunch, clicking the "Create Spot" button, filling in the boxes and clicking the "Create Spot" button.
+SS EKLE
 
 #### Web <a name="web-creating-spots"></a>
 You can create a spot by entering a bunch, clicking the "Create Spot" button, filling in the boxes and clicking the "Create Spot" button.
@@ -141,7 +143,8 @@ You can create a spot by entering a bunch, clicking the "Create Spot" button, fi
 
 ### Editing <a name="editing-spots"></a>
 #### Mobile <a name="mobile-editing-spots"></a>
-...
+You can update your spot by clicking the "Edit Spot" button, applying the changes and clicking the "Update Spot" button.
+SS EKLE
 
 #### Web <a name="web-editing-spots"></a>
 You can update your spot by clicking the "Edit Spot" button, applying the changes and clicking the "Update Spot" button.
@@ -151,7 +154,8 @@ You can update your spot by clicking the "Edit Spot" button, applying the change
 
 ### Deleting <a name="deleting-spots"></a>
 #### Mobile <a name="mobile-deleting-spots"></a>
-...
+You can delete your spots by clicking the "Delete Spot" button.
+SS EKLE
 
 #### Web <a name="web-deleting-spots"></a>
 You can delete your spots by clicking the "Delete Spot" button.
