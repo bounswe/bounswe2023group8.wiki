@@ -23,16 +23,34 @@
 4. [Interaction](#interaction)
    1. [Spots](#spots)
       1. [Creating](#creating-spots)
+         1. [Mobile](#mobile-creating-spots)
+         2. [Web](#web-creating-spots)
       2. [Editing](#editing-spots)
+         1. [Mobile](#mobile-editing-spots)
+         2. [Web](#web-editing-spots)
       3. [Deleting](#deleting-spots)
+         1. [Mobile](#mobile-deleting-spots)
+         2. [Web](#web-deleting-spots)
       4. [Commenting](#commenting-spots)
+         1. [Mobile](#mobile-commenting-spots)
+         2. [Web](#web-commenting-spots)
    2. [Bunches](#bunches)
       1. [Creating](#creating-bunches)
+         1. [Mobile](#mobile-creating-bunches)
+         2. [Web](#web-creating-bunches)
       2. [Editing](#editing-bunches)
+         1. [Mobile](#mobile-editing-bunches)
+         2. [Web](#web-editing-bunches)
       3. [Deleting](#deleting-bunches)
+         1. [Mobile](#mobile-deleting-bunches)
+         2. [Web](#web-deleting-bunches)
    3. [Following/Unfollowing Users](#following-unfollowing-users)
       1. [Following](#following-users)
+         1. [Mobile](#mobile-following-users)
+         2. [Web](#web-following-users)
       2. [Unfollowing](#unfollowing-users)
+         1. [Mobile](#mobile-unfollowing-users)
+         2. [Web](#web-unfollowing-users)
 5. [Pages](#pages)
    1. [Profile](#profile)
       1. [Mobile](#mobile-profile)
@@ -71,8 +89,8 @@ Bunches are where you aggregate related spots together. You can nest bunches by 
 
 
 ### Web <a name="web-account-creation"></a>
-You can signup to create an account
-
+You can signup to create an account by filling in the boxes: email, username, name, date box with your birthday, password and confirm password with your information. And you have to check the box and accept the Terms of Service. After you click Sign up, a mail will be sent to you. After confirming your email by clicking the link in your mail your account will be successfully created.
+<img width="1709" alt="signup" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/7dbe52fc-415c-4299-a4fa-3d27b4395ec5">
 
 ## Signing in <a name="signing-in"></a>
 
@@ -94,8 +112,9 @@ You can login to your account by filling in the boxes: username/email and passwo
 ...
 
 #### Web <a name="web-change-password"></a>
+You can change your password by typing your new password and clicking change password.
+<img width="1709" alt="settings" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/95240dcc-2bf0-4ecd-b873-cca3a88bdda3">
 
-...
 
 ### Deleting Account <a name="deleting-account"></a>
 
@@ -103,53 +122,82 @@ You can login to your account by filling in the boxes: username/email and passwo
 
 ...
 
-#### Web <a name="web-delete-account"></a>
-
-...
 
 # Interaction <a name="interaction"></a>
 
 ## Spots <a name="spots"></a>
 
 ### Creating <a name="creating-spots"></a>
+#### Mobile <a name="mobile-creating-spots"></a>
+...
 
+#### Web <a name="web-creating-spots"></a>
 ...
 
 ### Editing <a name="editing-spots"></a>
-
+#### Mobile <a name="mobile-editing-spots"></a>
 ...
+
+#### Web <a name="web-editing-spots"></a>
+...
+
 
 ### Deleting <a name="deleting-spots"></a>
-
+#### Mobile <a name="mobile-deleting-spots"></a>
 ...
+
+#### Web <a name="web-deleting-spots"></a>
+...
+
 
 ### Commenting <a name="commenting-spots"></a>
-
+#### Mobile <a name="mobile-commenting-spots"></a>
 ...
+
+#### Web <a name="web-commenting-spots"></a>
+...
+
 
 ## Bunches <a name="bunches"></a>
 
 ### Creating <a name="creating-bunches"></a>
-
+#### Mobile <a name="mobile-creating-bunches"></a>
 ...
 
-### Editing <a name="editing-bunches"></a>
+#### Web <a name="web-creating-bunches"></a>
+...
 
+
+### Editing <a name="editing-bunches"></a>
+#### Mobile <a name="mobile-editing-bunches"></a>
+...
+
+#### Web <a name="web-editing-bunches"></a>
 ...
 
 ### Deleting <a name="deleting-bunches"></a>
+#### Mobile <a name="mobile-deleting-bunches"></a>
+...
 
+#### Web <a name="web-deleting-bunches"></a>
 ...
 
 ## Following/Unfollowing Users <a name="following-unfollowing-users"></a>
 
 ### Following <a name="following-users"></a>
+#### Mobile <a name="mobile-following-users"></a>
+...
 
+#### Web <a name="web-following-users"></a>
 ...
 
 ### Unfollowing <a name="unfollowing-users"></a>
-
+#### Mobile <a name="mobile-unfollowing-users"></a>
 ...
+
+#### Web <a name="web-unfollowing-users"></a>
+...
+
 
 # Pages <a name="pages"></a>
 
