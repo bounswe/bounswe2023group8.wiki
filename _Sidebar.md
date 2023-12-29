@@ -66,7 +66,21 @@
   - [Ömer Faruk Çelik - Milestone 2](https://github.com/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-%E2%80%90-Milestone-2-Individual-Contribution-Report)
 
 </details>
+  <details open>
+  <summary> Final Milestone</summary>
 
+  - [Bahadır Gezer - Final Milestone]()
+  - [Bahri Alabey - Final Milestone]()
+  - [Begüm Yivli - Final Milestone]()
+  - [Egemen Kaplan - Final Milestone]()
+  - [Enes Yıldız - Final Milestone]()
+  - [Hasan Baki Küçükçakıroğlu - Final Milestone]()
+  - [İbrahim Furkan Özçelik - Final Milestone]()
+  - [Meriç Keskin - Final Milestone]()
+  - [Sude Konyalıoğlu - Final Milestone]()
+  - [Ömer Faruk Çelik - Final Milestone]()
+
+  </details>
 
 </details>
 
