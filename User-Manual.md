@@ -44,6 +44,10 @@
       2. [Editing](#editing-bunches)
          1. [Mobile](#mobile-editing-bunches)
          2. [Web](#web-editing-bunches)
+      3. [Viewing About Bunch](#viewing-about-bunch)
+         1. [Mobile](#mobile-viewing-about-bunch)
+         2. [Web](#web-viewing-about-bunch)
+
    3. [Following/Unfollowing Users](#following-unfollowing-users)
       1. [Following](#following-users)
          1. [Mobile](#mobile-following-users)
@@ -51,13 +55,20 @@
       2. [Unfollowing](#unfollowing-users)
          1. [Mobile](#mobile-unfollowing-users)
          2. [Web](#web-unfollowing-users)
+   4. [Searching](#searching)
+      1. [Mobile](#mobile-searching)
+      2. [Web](#web-searching)
+
 5. [Pages](#pages)
    1. [Profile](#profile)
       1. [Mobile](#mobile-profile)
       2. [Web](#web-profile)
    2. [Timeline](#timeline)
-      1. [Mobile](#mobile-timeline)
-      2. [Web](#web-timeline)
+      1. [Member](#member-timeline)
+         1. [Mobile](#mobile-member-timeline)
+         2. [Web](#web-member-timeline)
+      2. [Visitor](#visitor-timeline)
+         1. [Mobile](#mobile-visitor-timeline)
    3. [Settings](#settings)
       1. [Mobile](#mobile-settings)
       2. [Web](#web-settings)
@@ -227,11 +238,14 @@ You can update your bunch by clicking the "Edit" icon, applying the changes and 
 
 <img width="311" alt="bunch-view edit" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/facb15f1-9af0-44cc-b3b0-848c715db1b7">
 
-
 #### Web <a name="web-editing-bunches"></a>
 You can update your bunch by clicking the "Edit Bunch" button, applying the changes and clicking the "Update Bunch" button.
 <img width="1381" alt="edit-bunch1" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/8a19a31d-abc8-43ef-b892-be3573372a9c">
 <img width="1709" alt="edit-bunch" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/27155e3a-53ac-44ca-bfea-056d2032e1cf">
+
+### Viewing About Bunch <a name="viewing-about-bunch"></a>
+#### Mobile <a name="mobile-viewing-about-bunch"></a>
+#### Web <a name="web-viewing-about-bunch"></a>
 
 
 ## Following/Unfollowing Users <a name="following-unfollowing-users"></a>
@@ -258,6 +272,11 @@ You can unfollow a user by opening your profile, clicking to "Following" and the
 <img width="1710" alt="unfollow-1" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/726a4502-1eb9-4561-aebb-da225d7b5733">
 <img width="1325" alt="unfollow-2" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/7d079f58-0e07-4a0b-9480-b1d8339c3c61">
 
+##Searching <a name="searching"></a>
+###Mobile <a name="mobile-searching"></a>
+###Web <a name="web-searching"></a>
+
+
 # Pages <a name="pages"></a>
 
 ## Profile <a name="profile"></a>
@@ -272,14 +291,19 @@ You can unfollow a user by opening your profile, clicking to "Following" and the
 
 ## Timeline <a name="timeline"></a>
 
-### Mobile <a name="mobile-timeline"></a>
+### Member
+#### Mobile <a name="mobile-member-timeline"></a>
 You can see spots from the bunches you follow, also you can use top and new sorting functionality.
 
 <img width="313" alt="home-page" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/a01f9fcc-9813-402c-b58c-a78981fed8f3">
 
-### Web <a name="web-timeline"></a>
+#### Web <a name="web-member-timeline"></a>
 You can see spots from the bunches you follow.
 <img width="1709" alt="home-page" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/23a89f36-3f8f-46cf-9571-a615a040439d">
+
+### Visitor
+#### Mobile <a name="mobile-visitor-timeline"></a>
+
 
 
 ## Settings <a name="settings"></a>
