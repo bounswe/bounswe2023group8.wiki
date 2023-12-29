@@ -1,7 +1,3 @@
-Thank you for providing the updated information. Let's create the new report with the provided data:
-
----
-
 **Member:** Hasan Baki Küçükçakıroğlu - Backend Team
 
 **Responsibilities:**
@@ -68,7 +64,3 @@ During this phase, I completed various backend development tasks. These tasks in
 2. [Fix Existing Enigma Tests For Signin, Signup and Logout #679](https://github.com/bounswe/bounswe2023group8/pull/679)
 3. [Final Profile Touches #736](https://github.com/bounswe/bounswe2023group8/pull/736)
 4. [Web master to Main #737](https://github.com/bounswe/bounswe2023group8/pull/737)
-
----
-
-Please let me know if you would like any additional information or if there are any specific details you would like to include in the report.
