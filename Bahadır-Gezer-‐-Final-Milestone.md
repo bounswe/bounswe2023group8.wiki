@@ -14,37 +14,29 @@ My biggest contribution in this milestone is the Annotation Web Server. Our anno
 
 These are the significant ones. 
 
-1. **Backend - User Account Deletion**: ([#515](https://github.com/bounswe/bounswe2023group8/issues/515))
+1. **Backend - User Account Deletion**: [#515](https://github.com/bounswe/bounswe2023group8/issues/515)
 
-2. **Backend - Add The Reputation System**: ([#516](https://github.com/bounswe/bounswe2023group8/issues/516))
+2. **Backend - Add The Reputation System**: [#516](https://github.com/bounswe/bounswe2023group8/issues/516)
 
-3. **Backend - Implement Reporting and Moderation Core Function - Moderation Dashboard** ([#526](https://github.com/bounswe/bounswe2023group8/issues/526))
+3. **Backend - Implement Reporting and Moderation Core Function - Moderation Dashboard** [#526](https://github.com/bounswe/bounswe2023group8/issues/526)
 
-4. **Backend - Annotations**: ([#566](https://github.com/bounswe/bounswe2023group8/issues/566))
+4. **Backend - Annotations**: [#566](https://github.com/bounswe/bounswe2023group8/issues/566)
 
 
 **Management-related issues:**
 
 These are the significant ones. 
 
-1. **Project - Annotations**: ([#630](https://github.com/bounswe/bounswe2023group8/issues/630))
+1. **Project - Annotations**: [#630](https://github.com/bounswe/bounswe2023group8/issues/630)
 
-2. **Project - Unit Tests and Reports**: ([#628](https://github.com/bounswe/bounswe2023group8/issues/628))
+2. **Project - Unit Tests and Reports**: [#628](https://github.com/bounswe/bounswe2023group8/issues/628)
 
 **Pull requests.**
- 
-Author:
 
-1. ([#556](https://github.com/bounswe/bounswe2023group8/pull/556))
-2. ([#557](https://github.com/bounswe/bounswe2023group8/pull/557))
-3. ([#558](https://github.com/bounswe/bounswe2023group8/pull/558))
-4. ([#667](https://github.com/bounswe/bounswe2023group8/pull/667))
-5. ([#679](https://github.com/bounswe/bounswe2023group8/pull/579))
-6. ([#706](https://github.com/bounswe/bounswe2023group8/pull/706))
-
-
-Reviewer:
-
-
-
+1. **Reporting and Moderation**: [#556](https://github.com/bounswe/bounswe2023group8/pull/556)
+2. **Reputation**: [#557](https://github.com/bounswe/bounswe2023group8/pull/557)
+3. **User Account Deletion**: [#558](https://github.com/bounswe/bounswe2023group8/pull/558)
+4. **Annotation Server**: [#667](https://github.com/bounswe/bounswe2023group8/pull/667)
+5. **Fix Unit Tests**: [#679](https://github.com/bounswe/bounswe2023group8/pull/579)
+6. **Moderation Ban Status And Profile**: [#706](https://github.com/bounswe/bounswe2023group8/pull/706)
 
