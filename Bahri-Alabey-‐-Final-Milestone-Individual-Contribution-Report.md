@@ -34,11 +34,10 @@ In my role, I actively participated in weekly lab meetings, playing a key role i
 
 I've participated in deciding and distributing tasks for the web team each week and maintained a constant communication with my teammates. 
 
-* [#652](https://github.com/bounswe/bounswe2023group8/issues/652) - Assure that the user and system manuals are correct.
 * [#653](https://github.com/bounswe/bounswe2023group8/issues/653) - Update the software design documents.
 
 
-### Assigned pull requests 
+## My Pull Requests
 
 * [#555](https://github.com/bounswe/bounswe2023group8/pull/555) - Modify the view Bunch page.
 * [#567](https://github.com/bounswe/bounswe2023group8/pull/567) - Modify the create/update Bunch page.
@@ -57,6 +56,10 @@ I've participated in deciding and distributing tasks for the web team each week 
 * [#726](https://github.com/bounswe/bounswe2023group8/pull/726) - Add toast for unfollowing a bunch.
 * [#741](https://github.com/bounswe/bounswe2023group8/pull/741) - Fix wrong text in settings.
 
+
+## Unit Tests
+
+- I didn’t create any unit test.
 
 ### Additional Information
 
