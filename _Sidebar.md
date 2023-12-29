@@ -71,7 +71,7 @@
 
   - [Bahadır Gezer - Final Milestone]()
   - [Bahri Alabey - Final Milestone]()
-  - [Begüm Yivli - Final Milestone]()
+  - [Begüm Yivli - Final Milestone](https://github.com/bounswe/bounswe2023group8/wiki/Begüm-Yivli-%E2%80%90-Individual-Final-Milestone-Report)
   - [Egemen Kaplan - Final Milestone]()
   - [Enes Yıldız - Final Milestone](https://github.com/bounswe/bounswe2023group8/wiki/Enes-Yıldız-%E2%80%90-Final-Milestone)
   - [Hasan Baki Küçükçakıroğlu - Final Milestone](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-%E2%80%90-Final-Milestone)
