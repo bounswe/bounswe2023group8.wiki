@@ -39,6 +39,13 @@
 
 
 4. ***Pull Requests:***
+   1. Creating Opening Page [#260](https://github.com/bounswe/bounswe2023group8/pull/260)
+   2. Creating Followings/Followers Pop Up [#293](https://github.com/bounswe/bounswe2023group8/pull/293)
+   3. Creating Explore Page [#358](https://github.com/bounswe/bounswe2023group8/pull/358)
+   4. Creating Interest Area(Old name of Bunch) Page [#395](https://github.com/bounswe/bounswe2023group8/pull/3395)
+   5. Updating Bunch Page [#559](https://github.com/bounswe/bounswe2023group8/pull/559)
+   6. Settings Member and Privacy Page [#598](https://github.com/bounswe/bounswe2023group8/pull/598)
+   7. Adding Sort Functionality [#682](https://github.com/bounswe/bounswe2023group8/pull/682)
 
 
 5. **Additional Information:** *to be filled*
