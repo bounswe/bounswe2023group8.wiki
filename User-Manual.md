@@ -126,8 +126,6 @@ You can login to your account by filling in the boxes: username/email and passwo
 
 
 ## Account Settings <a name="account-settings"></a>
-**Mobile**
-
 ### Changing Password <a name="changing-password"></a>
 
 #### Mobile <a name="mobile-change-password"></a>
@@ -245,7 +243,11 @@ You can update your bunch by clicking the "Edit Bunch" button, applying the chan
 
 ### Viewing About Bunch <a name="viewing-about-bunch"></a>
 #### Mobile <a name="mobile-viewing-about-bunch"></a>
+
 #### Web <a name="web-viewing-about-bunch"></a>
+You can view "About Bunch" by clicking the button.
+
+<img width="1412" alt="about-bunch" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/64399956-af68-4620-88e1-4caf1bcbe71d">
 
 
 ## Following/Unfollowing Users <a name="following-unfollowing-users"></a>
@@ -274,7 +276,10 @@ You can unfollow a user by opening your profile, clicking to "Following" and the
 
 ## Searching <a name="searching"></a>
 ### Mobile <a name="mobile-searching"></a>
+
 ### Web <a name="web-searching"></a>
+You can search bunches, spots and users using the search bar on top.
+<img width="1710" alt="search" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/e45484e8-bf7c-4ab0-8bc6-2e4a198f7164">
 
 
 # Pages <a name="pages"></a>
@@ -288,6 +293,8 @@ You can unfollow a user by opening your profile, clicking to "Following" and the
 
 ### Web <a name="web-profile"></a>
 <img width="1709" alt="profile-page" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/eeaa1149-b6a9-4a11-8397-feef52a5e788">
+<img width="1710" alt="Screenshot 2023-12-29 at 18 34 41" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/6902f98c-407f-4a82-b06b-b147313fd2d9">
+<img width="1710" alt="Screenshot 2023-12-29 at 18 35 03" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/9384f926-6823-4c56-a4d2-553b7cd03612">
 
 ## Timeline <a name="timeline"></a>
 
@@ -304,7 +311,7 @@ You can see spots from the bunches you follow.
 ### Visitor <a name="visitor-timeline"></a>
 #### Mobile <a name="mobile-visitor-timeline"></a>
 
-##vSettings <a name="settings"></a>
+## Settings <a name="settings"></a>
 ### Mobile <a name="mobile-settings"></a>
 
 <img width="310" alt="settings" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/5876bf30-007d-41b0-9982-b949dd274f65">
