@@ -94,7 +94,7 @@ We used wiki tags on our platform, this is a semantic labeling mechanism and the
 
 ### Mobile <a name="mobile-account-creation"></a>
 You can signup to create an account by filling in the boxes: email, username, name, date box with your birthday, password and confirm password with your information. And you have to check the box and accept the Terms of Service. After you click Sign up, a mail will be sent to you. After confirming your email by clicking the link in your mail your account will be successfully created.
-SS EKLE
+<img width="309" alt="sign-up" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/dc2b472a-e836-4312-b8b9-1768a92d3aca">
 
 ### Web <a name="web-account-creation"></a>
 You can signup to create an account by filling in the boxes: email, username, name, date box with your birthday, password and confirm password with your information. And you have to check the box and accept the Terms of Service. After you click Sign up, a mail will be sent to you. After confirming your email by clicking the link in your mail your account will be successfully created.
@@ -104,7 +104,8 @@ You can signup to create an account by filling in the boxes: email, username, na
 
 ### Mobile <a name="mobile-sign-in"></a>
 You can login to your account by filling in the boxes: username/email and password.
-SS EKLE
+<img width="310" alt="login" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/57d90c4a-4fc7-43e8-8017-ab63a2c2e4ed">
+
 
 ### Web <a name="web-sign-in"></a>
 You can login to your account by filling in the boxes: username/email and password.
@@ -112,6 +113,7 @@ You can login to your account by filling in the boxes: username/email and passwo
 
 
 ## Account Settings <a name="account-settings"></a>
+
 
 ### Changing Password <a name="changing-password"></a>
 
