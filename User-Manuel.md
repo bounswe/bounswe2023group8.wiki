@@ -41,9 +41,6 @@
       2. [Editing](#editing-bunches)
          1. [Mobile](#mobile-editing-bunches)
          2. [Web](#web-editing-bunches)
-      3. [Deleting](#deleting-bunches)
-         1. [Mobile](#mobile-deleting-bunches)
-         2. [Web](#web-deleting-bunches)
    3. [Following/Unfollowing Users](#following-unfollowing-users)
       1. [Following](#following-users)
          1. [Mobile](#mobile-following-users)
@@ -137,6 +134,8 @@ You can change your password by typing your new password and clicking change pas
 ...
 
 #### Web <a name="web-creating-spots"></a>
+You can create a spot by entering a bunch, clicking the "Create Spot" button, filling in the boxes and clicking the "Create Spot" button.
+<img width="1381" alt="create-spot-1" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/2174d0ee-4e5f-4803-8342-3e7addbb29aa">
 <img width="1709" alt="create-spot" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/55c2fcad-a49c-4705-b183-32b80a5df802">
 
 
@@ -174,6 +173,8 @@ You can delete your spots by clicking the "Delete Spot" button.
 ...
 
 #### Web <a name="web-creating-bunches"></a>
+You can create a spot by clicking the "Create Bunch" button in the left bar, filling in the boxes and clicking the "Create Bunch" button.
+<img width="304" alt="create-bunch-1" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/a700641b-02ea-4755-8de3-6802103b7bd6">
 <img width="1709" alt="create-bunch" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/0757484e-9a5f-44d1-abc5-1b835ecd5f77">
 
 
@@ -186,13 +187,6 @@ You can update your bunch by clicking the "Edit Bunch" button, applying the chan
 <img width="1381" alt="edit-bunch1" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/8a19a31d-abc8-43ef-b892-be3573372a9c">
 <img width="1709" alt="edit-bunch" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/27155e3a-53ac-44ca-bfea-056d2032e1cf">
 
-
-### Deleting <a name="deleting-bunches"></a>
-#### Mobile <a name="mobile-deleting-bunches"></a>
-...
-
-#### Web <a name="web-deleting-bunches"></a>
-...
 
 ## Following/Unfollowing Users <a name="following-unfollowing-users"></a>
 
