@@ -70,6 +70,7 @@ Web Info Aggregator is a platform that you use by creating bunch and spotlights 
 Spot is the name of posts in our platform. When you find a website/resource you like to share or save for yourself, you spot a spot!
 
 ## Bunch <a name="bunch"></a>
+<img width="1709" alt="bunch-view" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/444bbeca-a5f1-4b09-9074-5456fb73a193">
 
 Bunches are where you aggregate related spots together. You can nest bunches by adding sub-bunches.
 
@@ -132,7 +133,8 @@ You can change your password by typing your new password and clicking change pas
 ...
 
 #### Web <a name="web-creating-spots"></a>
-...
+<img width="1709" alt="create-spot" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/55c2fcad-a49c-4705-b183-32b80a5df802">
+
 
 ### Editing <a name="editing-spots"></a>
 #### Mobile <a name="mobile-editing-spots"></a>
@@ -165,7 +167,7 @@ You can change your password by typing your new password and clicking change pas
 ...
 
 #### Web <a name="web-creating-bunches"></a>
-...
+<img width="1709" alt="create-bunch" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/0757484e-9a5f-44d1-abc5-1b835ecd5f77">
 
 
 ### Editing <a name="editing-bunches"></a>
@@ -208,8 +210,7 @@ You can change your password by typing your new password and clicking change pas
 ...
 
 ### Web <a name="web-profile"></a>
-
-...
+<img width="1709" alt="profile-page" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/eeaa1149-b6a9-4a11-8397-feef52a5e788">
 
 ## Timeline <a name="timeline"></a>
 
@@ -218,8 +219,8 @@ You can change your password by typing your new password and clicking change pas
 ...
 
 ### Web <a name="web-timeline"></a>
+<img width="1709" alt="home-page" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/23a89f36-3f8f-46cf-9571-a615a040439d">
 
-...
 
 ## Settings <a name="settings"></a>
 
