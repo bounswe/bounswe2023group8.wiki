@@ -34,6 +34,9 @@
       4. [Commenting](#commenting-spots)
          1. [Mobile](#mobile-commenting-spots)
          2. [Web](#web-commenting-spots)
+      5. [Adding Annotations](#adding-annotations)
+         1. [Mobile](#mobile-adding-annotations)
+         2. [Web](#web-adding-annotations)
    2. [Bunches](#bunches)
       1. [Creating](#creating-bunches)
          1. [Mobile](#mobile-creating-bunches)
@@ -56,7 +59,8 @@
       1. [Mobile](#mobile-timeline)
       2. [Web](#web-timeline)
    3. [Settings](#settings)
-6. [Tips or FAQ](#tips-or-faq)
+      1. [Mobile](#mobile-settings)
+      2. [Web](#web-settings)
 
 # Preface <a name="preface"></a>
 Web Info Aggregator is a platform that you use by creating bunch and spotlights with links you find on the web. You can use this platform like a notebook if you've ever lost a post you found while browsing the web and can't find it. While creating a description for the link you find, you can use it as a note to yourself in the future. In this way, you can make documentation. Or you can inform other people with this link or open a discussion. You can open a bunch for a topic of your interest and add it as a sub-bunch to more general bunches. You can choose between public if you want to allow others to share about it, private or personal if you want it to be open only to yourself.
@@ -164,6 +168,12 @@ You can delete your spots by clicking the "Delete Spot" button.
 You can comment on spots by clicking the icon, writing the comment and clicking the "Comment" button.
 <img width="954" alt="comment" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/d034d0bf-6ec8-4346-979d-04c7438506e9">
 
+### Adding Annotations <a name="adding-annotations"></a>
+#### Mobile <a name="mobile-adding-annotations"></a>
+You can add annotations by...
+
+#### Web <a name="web-adding-annotations"></a>
+You can add annotations by...
 
 ## Bunches <a name="bunches"></a>
 
@@ -230,9 +240,12 @@ You can unfollow a user by opening your profile, clicking to "Following" and the
 
 
 ## Settings <a name="settings"></a>
+### Mobile <a name="mobile-settings"></a>
 
 ...
 
-# Tips or FAQ <a name="tips-or-faq"></a>
+### Web <a name="web-settings"></a>
+<img width="1709" alt="settings" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/5b80b8e7-6f84-4592-b5a1-23066c571f42">
 
-...
+
+
