@@ -70,9 +70,10 @@ Web Info Aggregator is a platform that you use by creating bunch and spotlights 
 Spot is the name of posts in our platform. When you find a website/resource you like to share or save for yourself, you spot a spot!
 
 ## Bunch <a name="bunch"></a>
+Bunches are where you aggregate related spots together. You can nest bunches by adding sub-bunches.
+
 <img width="1709" alt="bunch-view" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/444bbeca-a5f1-4b09-9074-5456fb73a193">
 
-Bunches are where you aggregate related spots together. You can nest bunches by adding sub-bunches.
 
 ## Tags <a name="tags"></a>
 
