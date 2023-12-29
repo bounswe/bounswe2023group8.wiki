@@ -49,11 +49,11 @@ Web Info Aggregator is a platform that you use by creating bunch and spotlights 
 
 ## Spot <a name="spot"></a>
 
-...
+Spot is the name of posts in our platform. When you find a website/resource you like to share or save for yourself, you spot a spot!
 
 ## Bunch <a name="bunch"></a>
 
-...
+Bunches are where you aggregate related spots together. You can nest bunches by adding sub-bunches.
 
 ## Tags <a name="tags"></a>
 
@@ -69,21 +69,21 @@ Web Info Aggregator is a platform that you use by creating bunch and spotlights 
 
 ### Mobile <a name="mobile-account-creation"></a>
 
-...
 
 ### Web <a name="web-account-creation"></a>
+You can signup to create an account
 
-...
 
 ## Signing in <a name="signing-in"></a>
 
 ### Mobile <a name="mobile-sign-in"></a>
-
-...
+You can login to your account by filling in the boxes: username/email and password.
+SS EKLE
 
 ### Web <a name="web-sign-in"></a>
+You can login to your account by filling in the boxes: username/email and password.
+<img width="1709" alt="login" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/5647368e-0216-4be2-af8d-81a0c26d732b">
 
-...
 
 ## Account Settings <a name="account-settings"></a>
 
