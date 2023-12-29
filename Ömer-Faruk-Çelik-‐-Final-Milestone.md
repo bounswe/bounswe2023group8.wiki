@@ -47,6 +47,7 @@
 13. [Wa/mobile/annotations](https://github.com/bounswe/bounswe2023group8/pull/715)
 14. [final fixes made](https://github.com/bounswe/bounswe2023group8/pull/728)
 15. [Updated mobile instructions](https://github.com/bounswe/bounswe2023group8/pull/745)
+16. [url change](https://github.com/bounswe/bounswe2023group8/pull/746)
 
 
 
