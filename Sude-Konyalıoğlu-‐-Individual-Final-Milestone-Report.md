@@ -4,7 +4,7 @@
 
 2. **Responsibilities:** As the Front-end Team, each week we planned what to implement and each member selected tasks and did them. My main responsibility was completing my tasks for each week. I also attended all lab sessions, mostly in person but sometimes online due to my ankle injury. In these lab sessions, I helped evaluate completed tasks and plan what to do next week.
 
-3. **Main Contributions:** *to be filled*
+3. **Main Contributions:** 
 
    **Code-related Significant Issues:**
    1. Created Login Page for Web App [#228](https://github.com/bounswe/bounswe2023group8/issues/228)
@@ -46,4 +46,4 @@
    10. Fixed Sign-up Flow [#704](https://github.com/bounswe/bounswe2023group8/pull/704)
    11. Added Settings Page [#725](https://github.com/bounswe/bounswe2023group8/pull/725)
 
-5. **Additional Information:** *to be filled*
+5. **Additional Information:** Even though I wasn't able to come to school for 4 weeks due to my injury, I always stayed in contact with my teammates and did my tasks. 
