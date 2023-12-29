@@ -61,6 +61,13 @@
    3. [Settings](#settings)
       1. [Mobile](#mobile-settings)
       2. [Web](#web-settings)
+6. [Moderation]
+   1. [Reporting Spots](#reporting-spots)
+      1. [Mobile](#mobile-reporting-spots)
+      2. [Web](#web-reporting-spots)
+   2. [Reporting Users](#reporting-users)
+      1. [Mobile](#mobile-reporting-users)
+      2. [Web](#web-reporting-users)
 
 # Preface <a name="preface"></a>
 Web Info Aggregator is a platform that you use by creating bunch and spotlights with links you find on the web. You can use this platform like a notebook if you've ever lost a post you found while browsing the web and can't find it. While creating a description for the link you find, you can use it as a note to yourself in the future. In this way, you can make documentation. Or you can inform other people with this link or open a discussion. You can open a bunch for a topic of your interest and add it as a sub-bunch to more general bunches. You can choose between public if you want to allow others to share about it, private or personal if you want it to be open only to yourself.
@@ -247,5 +254,22 @@ You can unfollow a user by opening your profile, clicking to "Following" and the
 ### Web <a name="web-settings"></a>
 <img width="1709" alt="settings" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/5b80b8e7-6f84-4592-b5a1-23066c571f42">
 
+# Moderation <a name="moderation"></a>
 
+## Reporting Spots <a name="reporting-spots"></a>
+
+### Mobile <a name="mobile-reporting-spots"></a>
+
+...
+
+### Web <a name="web-reporting-spots"></a>
+...
+## Reporting Users <a name="reporting-users"></a>
+
+### Mobile <a name="mobile-reporting-users"></a>
+
+...
+
+### Web <a name="web-reporting-users"></a>
+...
 
