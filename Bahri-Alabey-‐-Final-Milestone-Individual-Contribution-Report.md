@@ -32,7 +32,11 @@ In my role, I actively participated in weekly lab meetings, playing a key role i
 
 ### Management Related Issues
 
-I've participated in deciding and distributing tasks for the web team each week and maintained a constant communication with my teammates but there is no management related issue.
+I've participated in deciding and distributing tasks for the web team each week and maintained a constant communication with my teammates. 
+
+* [#652](https://github.com/bounswe/bounswe2023group8/issues/652) - Assure that the user and system manuals are correct.
+* [#653](https://github.com/bounswe/bounswe2023group8/issues/653) - Update the software design documents.
+
 
 ### All my pull requests
 #### Assigned pull requests 
