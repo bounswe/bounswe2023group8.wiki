@@ -31,6 +31,7 @@ These are the significant ones.
 
 2. **Project - Unit Tests and Reports**: [#628](https://github.com/bounswe/bounswe2023group8/issues/628)
 
+
 **Pull requests:**
 
 1. **Reporting and Moderation**: [#556](https://github.com/bounswe/bounswe2023group8/pull/556)
@@ -39,4 +40,9 @@ These are the significant ones.
 4. **Annotation Server**: [#667](https://github.com/bounswe/bounswe2023group8/pull/667)
 5. **Fix Unit Tests**: [#679](https://github.com/bounswe/bounswe2023group8/pull/579)
 6. **Moderation Ban Status And Profile**: [#706](https://github.com/bounswe/bounswe2023group8/pull/706)
+
+
+**Additional Information:**
+
+Thank god it's over. 
 
