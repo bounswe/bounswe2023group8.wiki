@@ -1,11 +1,11 @@
 
 1. [Preface](#Preface)
-2. [Responsibilities](#responsibilities)
-3. [Main Contributions](#main-contributions)
-   - [Code-related Significant Issues](#code-related-significant-issues)
-   - [Management-related Significant Issues](#management-related-significant-issues)
-4. [Pull Requests](#pull-requests)
-5. [Additional Information](#additional-information)
+2. [Responsibilities](#)
+3. [Main Contributions](#)
+   - [Code-related Significant Issues](#)
+   - [Management-related Significant Issues](#)
+4. [Pull Requests](#)
+5. [Additional Information](#)
 
 1. Preface (brief explanation of WA)
 
