@@ -38,8 +38,7 @@ I've participated in deciding and distributing tasks for the web team each week 
 * [#653](https://github.com/bounswe/bounswe2023group8/issues/653) - Update the software design documents.
 
 
-### All my pull requests
-#### Assigned pull requests 
+### Assigned pull requests 
 
 * [#555](https://github.com/bounswe/bounswe2023group8/pull/555) - Modify the view Bunch page.
 * [#567](https://github.com/bounswe/bounswe2023group8/pull/567) - Modify the create/update Bunch page.
@@ -58,15 +57,6 @@ I've participated in deciding and distributing tasks for the web team each week 
 * [#726](https://github.com/bounswe/bounswe2023group8/pull/726) - Add toast for unfollowing a bunch.
 * [#741](https://github.com/bounswe/bounswe2023group8/pull/741) - Fix wrong text in settings.
 
-#### Reviewed pull requests 
-* [#546](https://github.com/bounswe/bounswe2023group8/pull/546) - Creating CSS for new mockups.
-* [#554](https://github.com/bounswe/bounswe2023group8/pull/554) - Styling the spot preview.
-* [#565](https://github.com/bounswe/bounswe2023group8/pull/565) - Styling profile page.
-* [#619](https://github.com/bounswe/bounswe2023group8/pull/619) - Annotations filter.
-* [#680](https://github.com/bounswe/bounswe2023group8/pull/680) - Implementing comments.
-* [#692](https://github.com/bounswe/bounswe2023group8/pull/692) - Fix for report input.
-* [#725](https://github.com/bounswe/bounswe2023group8/pull/725) - Add settings page.
-* [#729](https://github.com/bounswe/bounswe2023group8/pull/729) - Accept suggestions.
 
 ### Additional Information
 
