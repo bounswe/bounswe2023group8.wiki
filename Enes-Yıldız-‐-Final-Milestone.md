@@ -12,7 +12,7 @@
    3. Mobile - Add adult content and date settings to spot create and edit pages [#684](https://github.com/bounswe/bounswe2023group8/issues/684)
    4. Mobile - Modify profile follower and following pop-ups [#685](https://github.com/bounswe/bounswe2023group8/issues/685)
 
-   **Management-related Significant Issues (Beginning from Milestone 2 end):**
+   **Management-related Significant Issues:**
    1. Contributed to the Project Plan [#644](https://github.com/bounswe/bounswe2023group8/issues/644)
    2. Contributed to the User Scenarios [#646](https://github.com/bounswe/bounswe2023group8/issues/646)
 
@@ -21,6 +21,6 @@
    2. Create and edit spot page [#681](https://github.com/bounswe/bounswe2023group8/pull/681)
    3. added date and adult content widgets [#687](https://github.com/bounswe/bounswe2023group8/pull/687)
 
-5. **Additional Information:**
+5. **Additional Information (Beginning from Milestone 2 end):**
    1. Creating data for at least 100 realistic posts with Begüm [#634](https://github.com/bounswe/bounswe2023group8/issues/634)
 
