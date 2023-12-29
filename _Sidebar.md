@@ -3,7 +3,7 @@
 [:house: Home](https://github.com/bounswe/bounswe2023group8/wiki) 
 
 
-<details>
+<details open>
   <summary>🗄️ Project</summary>
 
 
@@ -22,7 +22,7 @@
 
 </details> 
 
-<details>
+<details open>
   <summary>Milestones</summary>
   
   - [🚀 Customer Milestone 1 Deliverables](https://github.com/bounswe/bounswe2023group8/wiki/Customer-Milestone-1-Deliverables)
