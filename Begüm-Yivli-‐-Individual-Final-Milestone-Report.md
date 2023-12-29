@@ -48,4 +48,4 @@
    7. Adding Sort Functionality [#682](https://github.com/bounswe/bounswe2023group8/pull/682)
 
 
-5. **Additional Information:** *to be filled*
+5. **Additional Information:** I attended all lab sessions and actively participated. Even that I do not know much about mobile/Flutter development I learned as much as I can do and every week, I took at least 1 task and did it in time.
