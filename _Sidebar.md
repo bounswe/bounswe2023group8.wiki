@@ -77,7 +77,7 @@
   - [Hasan Baki Küçükçakıroğlu - Final Milestone]()
   - [İbrahim Furkan Özçelik - Final Milestone]()
   - [Meriç Keskin - Final Milestone]()
-  - [Sude Konyalıoğlu - Final Milestone]()
+  - [Sude Konyalıoğlu - Final Milestone](https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-%E2%80%90-Individual-Final-Milestone-Report)
   - [Ömer Faruk Çelik - Final Milestone]()
 
   </details>
