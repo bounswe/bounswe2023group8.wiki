@@ -94,6 +94,7 @@ We used wiki tags on our platform, this is a semantic labeling mechanism and the
 
 ### Mobile <a name="mobile-account-creation"></a>
 You can signup to create an account by filling in the boxes: email, username, name, date box with your birthday, password and confirm password with your information. And you have to check the box and accept the Terms of Service. After you click Sign up, a mail will be sent to you. After confirming your email by clicking the link in your mail your account will be successfully created.
+
 <img width="309" alt="sign-up" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/dc2b472a-e836-4312-b8b9-1768a92d3aca">
 
 ### Web <a name="web-account-creation"></a>
@@ -104,6 +105,7 @@ You can signup to create an account by filling in the boxes: email, username, na
 
 ### Mobile <a name="mobile-sign-in"></a>
 You can login to your account by filling in the boxes: username/email and password.
+
 <img width="310" alt="login" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/57d90c4a-4fc7-43e8-8017-ab63a2c2e4ed">
 
 
@@ -113,13 +115,18 @@ You can login to your account by filling in the boxes: username/email and passwo
 
 
 ## Account Settings <a name="account-settings"></a>
+**Mobile**
+
+<img width="310" alt="settings" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/22797646-170d-4eb5-9bcc-bcbabac623de">
 
 
 ### Changing Password <a name="changing-password"></a>
 
 #### Mobile <a name="mobile-change-password"></a>
 You can change your password by typing your new password and clicking change password.
-SS EKLE
+
+<img width="309" alt="change-password" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/1bab9d37-d2cb-40cb-9750-af4f2b956505">
+
 
 #### Web <a name="web-change-password"></a>
 You can change your password by typing your new password and clicking change password.
@@ -130,7 +137,7 @@ You can change your password by typing your new password and clicking change pas
 
 #### Mobile <a name="mobile-delete-account"></a>
 
-...
+<img width="310" alt="settings del acc" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/9c62c7a1-806e-4436-935c-4be88578b0cf">
 
 
 # Interaction <a name="interaction"></a>
@@ -140,7 +147,10 @@ You can change your password by typing your new password and clicking change pas
 ### Creating <a name="creating-spots"></a>
 #### Mobile <a name="mobile-creating-spots"></a>
 You can create a spot by entering a bunch, clicking the "Create Spot" button, filling in the boxes and clicking the "Create Spot" button.
-SS EKLE
+
+<img width="313" alt="create-spot1" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/3d3db54c-4a75-4526-98fd-9782c3f6a026">
+<img width="309" alt="create-spot2" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/60d10d00-9f55-4ee5-8f26-2c58bf534ce5">
+
 
 #### Web <a name="web-creating-spots"></a>
 You can create a spot by entering a bunch, clicking the "Create Spot" button, filling in the boxes and clicking the "Create Spot" button.
@@ -151,7 +161,10 @@ You can create a spot by entering a bunch, clicking the "Create Spot" button, fi
 ### Editing <a name="editing-spots"></a>
 #### Mobile <a name="mobile-editing-spots"></a>
 You can update your spot by clicking the "Edit Spot" button, applying the changes and clicking the "Update Spot" button.
-SS EKLE
+
+<img width="310" alt="spot-view-edit" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/0e2b1a8d-185a-49dd-ba92-f05e99013f61">
+<img width="308" alt="edit-spot" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/caf27b9f-ea1e-4777-892b-f44da4b61c0b">
+
 
 #### Web <a name="web-editing-spots"></a>
 You can update your spot by clicking the "Edit Spot" button, applying the changes and clicking the "Update Spot" button.
@@ -162,7 +175,9 @@ You can update your spot by clicking the "Edit Spot" button, applying the change
 ### Deleting <a name="deleting-spots"></a>
 #### Mobile <a name="mobile-deleting-spots"></a>
 You can delete your spots by clicking the "Delete Spot" button.
-SS EKLE
+
+<img width="308" alt="edit-spot-delete" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/25b3c480-2dfb-475b-b9c2-5d453eab26cd">
+
 
 #### Web <a name="web-deleting-spots"></a>
 You can delete your spots by clicking the "Delete Spot" button.
@@ -171,7 +186,9 @@ You can delete your spots by clicking the "Delete Spot" button.
 
 ### Commenting <a name="commenting-spots"></a>
 #### Mobile <a name="mobile-commenting-spots"></a>
-...
+You can comment on spots by opening full spot view and writing what you want to comment bar. 
+
+<img width="307" alt="comment-spot" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/6e88aada-0111-4299-af74-d2e86036030f">
 
 #### Web <a name="web-commenting-spots"></a>
 You can comment on spots by clicking the icon, writing the comment and clicking the "Comment" button.
@@ -179,7 +196,11 @@ You can comment on spots by clicking the icon, writing the comment and clicking 
 
 ### Adding Annotations <a name="adding-annotations"></a>
 #### Mobile <a name="mobile-adding-annotations"></a>
-You can add annotations by...
+You can add annotations by clicking first button, then highlighting the word or word group you want to annotate, then writing your annotation and finally clicking "Annotate". By clicking first button again, you can see all annotations.
+
+<img width="312" alt="annotate" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/da30a1c8-2bb7-46f9-9de8-f0944c7ce1c7">
+<img width="306" alt="annotated" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/7e5f04e5-bae3-4a74-a9c6-41e81c52a00b">
+
 
 #### Web <a name="web-adding-annotations"></a>
 You can add annotations by clicking "Hide Highlights", then highlighting the word or word group you want to annotate, then writing your annotation and finally clicking "Add Annotation".
@@ -191,7 +212,8 @@ You can add annotations by clicking "Hide Highlights", then highlighting the wor
 
 ### Creating <a name="creating-bunches"></a>
 #### Mobile <a name="mobile-creating-bunches"></a>
-...
+
+<img width="310" alt="create-bunch" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/bc6818a1-58ab-4f70-bd36-55dd6a62e535">
 
 #### Web <a name="web-creating-bunches"></a>
 You can create a spot by clicking the "Create Bunch" button in the left bar, filling in the boxes and clicking the "Create Bunch" button.
