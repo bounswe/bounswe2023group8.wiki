@@ -3,7 +3,7 @@
 [:house: Home](https://github.com/bounswe/bounswe2023group8/wiki) 
 
 
-<details open>
+<details>
   <summary>🗄️ Project</summary>
 
 
@@ -22,7 +22,7 @@
 
 </details> 
 
-<details open>
+<details>
   <summary>Milestones</summary>
   
   - [🚀 Customer Milestone 1 Deliverables](https://github.com/bounswe/bounswe2023group8/wiki/Customer-Milestone-1-Deliverables)
@@ -32,9 +32,9 @@
 
 </details>
 
-<details open>
+<details>
   <summary> 👤 Individual Contribution Reports </summary>
-  <details open>
+  <details>
   <summary> Milestone 1</summary>
 
   - [Bahadır Gezer - Milestone 1]()
@@ -50,7 +50,7 @@
   - [Ömer Faruk Çelik - Milestone 1](https://github.com/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-%E2%80%90-Milestone-1-Individual-Contributions-Report)
   </details>
 
-  <details open>
+  <details>
   <summary> Milestone 2</summary>
 
   - [Bahadır Gezer - Milestone 2](https://github.com/bounswe/bounswe2023group8/wiki/Bahadır-Gezer-Milestone-%E2%80%90-2-Individual-Contribution-Report)
@@ -66,7 +66,7 @@
   - [Ömer Faruk Çelik - Milestone 2](https://github.com/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-%E2%80%90-Milestone-2-Individual-Contribution-Report)
 
 </details>
-  <details open>
+  <details>
   <summary> Final Milestone</summary>
 
   - [Bahadır Gezer - Final Milestone]()
@@ -84,7 +84,7 @@
 
 </details>
 
-<details open>
+<details>
   <summary> 🖇️ Lab Reports </summary>
   
   - [1st Week](https://github.com/bounswe/bounswe2023group8/wiki/Lab-Report-Week-1)
@@ -100,7 +100,7 @@
 
 </details>
 
-<details open>
+<details>
   <summary>📑 Templates</summary>
 
   - [Meetings Template](https://github.com/bounswe/bounswe2023group8/wiki/Template-for-Meetings)
@@ -112,7 +112,7 @@
 </details>
 
 
-<details open>
+<details>
   <summary>👥 Team Members</summary>
 
   - [Miraç Öztürk](https://github.com/bounswe/bounswe2023group8/wiki/Mira%C3%A7-%C3%96zt%C3%BCrk-About)
@@ -132,7 +132,7 @@
 <details closed> 
   <summary>CmpE 352</summary>
 
-<details open>
+<details>
   <summary>Old Project Files</summary>
 
   - [**Milestone 1 Report❗** ](https://github.com/bounswe/bounswe2023group8/wiki/Milestone-1-Report) 
@@ -144,7 +144,7 @@
 </details>
 
 
-<details open>
+<details>
   <summary>📅 Meetings</summary>
 
   - [Meeting 1](https://github.com/bounswe/bounswe2023group8/wiki/Meeting-%231)
@@ -162,13 +162,13 @@
 </details>
 
 
-<details open>
+<details>
   <summary>🔬 Researches</summary>
 
   - [Repository Research](/bounswe/bounswe2023group8/wiki/Research)
 </details>
 
-<details open>
+<details>
   <summary>👤 Individual Contribution Reports</summary>
 
 - [Bahri Alabey - Milestone 1](https://github.com/bounswe/bounswe2023group8/wiki/Bahri-Alabey-Individual-Contribution-Report)
