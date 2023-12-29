@@ -69,6 +69,9 @@ Web Info Aggregator is a platform that you use by creating bunch and spotlights 
 
 Spot is the name of posts in our platform. When you find a website/resource you like to share or save for yourself, you spot a spot!
 
+<img width="1709" alt="spot-view" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/5af82cbf-0b76-42fe-856c-2e8f148707f3">
+
+
 ## Bunch <a name="bunch"></a>
 Bunches are where you aggregate related spots together. You can nest bunches by adding sub-bunches.
 
@@ -142,7 +145,9 @@ You can change your password by typing your new password and clicking change pas
 ...
 
 #### Web <a name="web-editing-spots"></a>
-...
+You can update your spot by clicking the "Edit Spot" button, applying the changes and clicking the "Update Spot" button.
+<img width="943" alt="update-spot1" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/6fea93ac-e90e-43e4-8950-2b8499746f77">
+<img width="1710" alt="update-spot2" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/c449a47c-bd52-4f40-a5de-659a2cdae366">
 
 
 ### Deleting <a name="deleting-spots"></a>
@@ -150,7 +155,8 @@ You can change your password by typing your new password and clicking change pas
 ...
 
 #### Web <a name="web-deleting-spots"></a>
-...
+You can delete your spots by clicking the "Delete Spot" button.
+<img width="943" alt="delete-spot" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/36d386a1-aaf5-4af3-a32e-852260899574">
 
 
 ### Commenting <a name="commenting-spots"></a>
@@ -176,7 +182,10 @@ You can change your password by typing your new password and clicking change pas
 ...
 
 #### Web <a name="web-editing-bunches"></a>
-...
+You can update your bunch by clicking the "Edit Bunch" button, applying the changes and clicking the "Update Bunch" button.
+<img width="1381" alt="edit-bunch1" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/8a19a31d-abc8-43ef-b892-be3573372a9c">
+<img width="1709" alt="edit-bunch" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/27155e3a-53ac-44ca-bfea-056d2032e1cf">
+
 
 ### Deleting <a name="deleting-bunches"></a>
 #### Mobile <a name="mobile-deleting-bunches"></a>
