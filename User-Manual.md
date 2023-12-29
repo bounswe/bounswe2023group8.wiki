@@ -61,7 +61,7 @@
    3. [Settings](#settings)
       1. [Mobile](#mobile-settings)
       2. [Web](#web-settings)
-6. [Moderation]
+6. [Moderation](#moderation)
    1. [Reporting Spots](#reporting-spots)
       1. [Mobile](#mobile-reporting-spots)
       2. [Web](#web-reporting-spots)
