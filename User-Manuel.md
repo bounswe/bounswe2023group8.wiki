@@ -107,4 +107,76 @@ Web Info Aggregator is a platform that you use by creating bunch and spotlights 
 
 ...
 
+# Interaction <a name="interaction"></a>
 
+## Spots <a name="spots"></a>
+
+### Creating <a name="creating-spots"></a>
+
+...
+
+### Editing <a name="editing-spots"></a>
+
+...
+
+### Deleting <a name="deleting-spots"></a>
+
+...
+
+### Commenting <a name="commenting-spots"></a>
+
+...
+
+## Bunches <a name="bunches"></a>
+
+### Creating <a name="creating-bunches"></a>
+
+...
+
+### Editing <a name="editing-bunches"></a>
+
+...
+
+### Deleting <a name="deleting-bunches"></a>
+
+...
+
+## Following/Unfollowing Users <a name="following-unfollowing-users"></a>
+
+### Following <a name="following-users"></a>
+
+...
+
+### Unfollowing <a name="unfollowing-users"></a>
+
+...
+
+# Pages <a name="pages"></a>
+
+## Profile <a name="profile"></a>
+
+### Mobile <a name="mobile-profile"></a>
+
+...
+
+### Web <a name="web-profile"></a>
+
+...
+
+## Timeline <a name="timeline"></a>
+
+### Mobile <a name="mobile-timeline"></a>
+
+...
+
+### Web <a name="web-timeline"></a>
+
+...
+
+## Settings <a name="settings"></a>
+
+...
+
+# Tips or FAQ <a name="tips-or-faq"></a>
+
+...
