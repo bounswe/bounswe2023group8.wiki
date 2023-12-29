@@ -66,14 +66,8 @@ Web Info Aggregator is a platform that you use by creating bunch and spotlights 
 
 Spot is the name of posts in our platform. When you find a website/resource you like to share or save for yourself, you spot a spot!
 
-<img width="1709" alt="spot-view" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/5af82cbf-0b76-42fe-856c-2e8f148707f3">
-
-
 ## Bunch <a name="bunch"></a>
 Bunches are where you aggregate related spots together. You can nest bunches by adding sub-bunches.
-
-<img width="1709" alt="bunch-view" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/444bbeca-a5f1-4b09-9074-5456fb73a193">
-
 
 ## Tags <a name="tags"></a>
 
@@ -167,7 +161,8 @@ You can delete your spots by clicking the "Delete Spot" button.
 ...
 
 #### Web <a name="web-commenting-spots"></a>
-...
+You can comment on spots by clicking the icon, writing the comment and clicking the "Comment" button.
+<img width="954" alt="comment" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/d034d0bf-6ec8-4346-979d-04c7438506e9">
 
 
 ## Bunches <a name="bunches"></a>
@@ -200,15 +195,18 @@ You can update your bunch by clicking the "Edit Bunch" button, applying the chan
 ...
 
 #### Web <a name="web-following-users"></a>
-...
+You can follow users by opening their profiles and clicking "Follow" button.
+<img width="1710" alt="follow-a-user" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/92d022fc-6791-4022-ac5a-1ca57740661a">
+
 
 ### Unfollowing <a name="unfollowing-users"></a>
 #### Mobile <a name="mobile-unfollowing-users"></a>
 ...
 
 #### Web <a name="web-unfollowing-users"></a>
-...
-
+You can unfollow a user by opening your profile, clicking to "Following" and then clicking unfollow.
+<img width="1710" alt="unfollow-1" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/726a4502-1eb9-4561-aebb-da225d7b5733">
+<img width="1325" alt="unfollow-2" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/7d079f58-0e07-4a0b-9480-b1d8339c3c61">
 
 # Pages <a name="pages"></a>
 
