@@ -36,6 +36,8 @@
    14. Research Artifact for final deliverables [#654](https://github.com/bounswe/bounswe2023group8/issues/654)
    15. Creating Privacy Policy Content for Our Platform [#686](https://github.com/bounswe/bounswe2023group8/issues/686)
    16. Creating Individual Contribution Report for Final Milestone [#742](https://github.com/bounswe/bounswe2023group8/issues/742)
+   17. Creating Management Part for Final Milestone [#747](https://github.com/bounswe/bounswe2023group8/issues/747)
+
 
 
 4. ***Pull Requests:***
