@@ -77,11 +77,11 @@ Bunches are where you aggregate related spots together. You can nest bunches by 
 
 ## Tags <a name="tags"></a>
 
-...
+We used wiki tags on our platform, this is a semantic labeling mechanism and these tags are used to categorize content on the platform and help users find content more easily.
 
 ## Annotation <a name="annotation"></a>
 
-...
+"Annotation" refers to additional information or descriptions that users or content providers add to spots. This mechanism is used to make the content presented in spots more understandable and informative. Through annotation, spots become more detailed and provide context to the content, allowing users to better understand it.
 
 # Account <a name="account"></a>
 
