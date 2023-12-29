@@ -272,9 +272,9 @@ You can unfollow a user by opening your profile, clicking to "Following" and the
 <img width="1710" alt="unfollow-1" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/726a4502-1eb9-4561-aebb-da225d7b5733">
 <img width="1325" alt="unfollow-2" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/7d079f58-0e07-4a0b-9480-b1d8339c3c61">
 
-##Searching <a name="searching"></a>
-###Mobile <a name="mobile-searching"></a>
-###Web <a name="web-searching"></a>
+## Searching <a name="searching"></a>
+### Mobile <a name="mobile-searching"></a>
+### Web <a name="web-searching"></a>
 
 
 # Pages <a name="pages"></a>
@@ -301,12 +301,10 @@ You can see spots from the bunches you follow, also you can use top and new sort
 You can see spots from the bunches you follow.
 <img width="1709" alt="home-page" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/23a89f36-3f8f-46cf-9571-a615a040439d">
 
-### Visitor
+### Visitor <a name="visitor-timeline"></a>
 #### Mobile <a name="mobile-visitor-timeline"></a>
 
-
-
-## Settings <a name="settings"></a>
+##vSettings <a name="settings"></a>
 ### Mobile <a name="mobile-settings"></a>
 
 <img width="310" alt="settings" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/5876bf30-007d-41b0-9982-b949dd274f65">
