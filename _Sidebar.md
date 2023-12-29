@@ -74,7 +74,7 @@
   - [Begüm Yivli - Final Milestone]()
   - [Egemen Kaplan - Final Milestone]()
   - [Enes Yıldız - Final Milestone]()
-  - [Hasan Baki Küçükçakıroğlu - Final Milestone]()
+  - [Hasan Baki Küçükçakıroğlu - Final Milestone](https://github.com/bounswe/bounswe2023group8/wiki/Hasan-Baki-K%C3%BC%C3%A7%C3%BCk%C3%A7ak%C4%B1ro%C4%9Flu-%E2%80%90-Final-Milestone)
   - [İbrahim Furkan Özçelik - Final Milestone]()
   - [Meriç Keskin - Final Milestone]()
   - [Sude Konyalıoğlu - Final Milestone](https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-%E2%80%90-Individual-Final-Milestone-Report)
