@@ -1,4 +1,4 @@
-# Sude Konyalıoğlu - Individual Report
+# Begüm Yivli - Individual Report
 
 1. **Member:** I'm Begüm Yivli from Group 8. Throughout this semester I worked to develop our project Web Info Aggregator as a member of the Mobile Team.
 
@@ -9,6 +9,8 @@
    **Code-related Significant Issues:**
 
    **Management-related Significant Issues:**
+   1. Revised Mockups[#194](https://github.com/bounswe/bounswe2023group8/issues/194) 
+   2. Revised Sequence Diagrams[#196](https://github.com/bounswe/bounswe2023group8/issues/196)
 
 
 4. ***Pull Requests:***
