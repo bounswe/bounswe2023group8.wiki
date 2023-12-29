@@ -223,8 +223,11 @@ When you click someone else's bunch, about part, you will see "Suggest Tags" but
 <img width="308" alt="suggest-tag-bunch" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/cad2f17a-b997-4535-9090-15881d847a31">
 <img width="307" alt="verify-tag-bunch" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/03e4fb96-9ddc-4b15-90fe-e458ee65ae24">
 
-
 #### Web <a name="web-suggesting-tags"></a>
+When you click someone else's bunch, about part, you will see "Suggest Tags" button. Fill the blank and click the "Suggest" button. Then, owner of that bunch can click the "notification" icon and see suggested tags and verify if (s)he approves the relevance of the tag.
+<img width="1710" alt="suggest-tag-1" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/c931fc1d-d0ef-424b-909e-5d6c241b6109">
+<img width="1710" alt="suggest-tag-2" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/4f7b260c-7fcd-4b93-ac83-0a05c3f968f1">
+<img width="1710" alt="suggest-tag-3" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/8f911c47-545d-4238-8741-f98075da2600">
 
 
 ## Bunches <a name="bunches"></a>
