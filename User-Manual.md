@@ -180,7 +180,10 @@ You can comment on spots by clicking the icon, writing the comment and clicking 
 You can add annotations by...
 
 #### Web <a name="web-adding-annotations"></a>
-You can add annotations by...
+You can add annotations by clicking "Hide Highlights", then highlighting the word or word group you want to annotate, then writing your annotation and finally clicking "Add Annotation".
+<img width="1415" alt="annotation-1" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/613d5f8d-64a0-435e-b067-ee619a9e5cc7">
+<img width="1415" alt="annotation-2" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/03faaa39-2509-4969-953c-c98f1e302204">
+
 
 ## Bunches <a name="bunches"></a>
 
