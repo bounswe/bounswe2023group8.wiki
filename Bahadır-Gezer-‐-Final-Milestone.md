@@ -31,7 +31,7 @@ These are the significant ones.
 
 2. **Project - Unit Tests and Reports**: [#628](https://github.com/bounswe/bounswe2023group8/issues/628)
 
-**Pull requests.**
+**Pull requests:**
 
 1. **Reporting and Moderation**: [#556](https://github.com/bounswe/bounswe2023group8/pull/556)
 2. **Reputation**: [#557](https://github.com/bounswe/bounswe2023group8/pull/557)
