@@ -8,11 +8,16 @@
 
    **Code-related Significant Issues:**
    1. Initializing Mobile Flutter Project [#212](https://github.com/bounswe/bounswe2023group8/issues/212)
-   2. Completing Mobile Opening Page [#222](https://github.com/bounswe/bounswe2023group8/issues/222)
-   3. Completing Mobile Follower Pop-up [#266](https://github.com/bounswe/bounswe2023group8/issues/266)
-   4. Completing Mobile Following Pop-up [#273](https://github.com/bounswe/bounswe2023group8/issues/273)
-   5. Completing Mobile Visitor Explore Page [#346](https://github.com/bounswe/bounswe2023group8/issues/346)
-   6. Completing Mobile Bunch Member Page [#392](https://github.com/bounswe/bounswe2023group8/issues/392)
+   2. Creating Mobile Opening Page [#222](https://github.com/bounswe/bounswe2023group8/issues/222)
+   3. Creating Mobile Follower Pop-up [#266](https://github.com/bounswe/bounswe2023group8/issues/266)
+   4. Creating Mobile Following Pop-up [#273](https://github.com/bounswe/bounswe2023group8/issues/273)
+   5. Creating Mobile Visitor Explore Page [#346](https://github.com/bounswe/bounswe2023group8/issues/346)
+   6. Creating Mobile Bunch Member Page [#392](https://github.com/bounswe/bounswe2023group8/issues/392)
+   7. Updating Mobile Bunch Member Page according to new Mock-Up Design [#470](https://github.com/bounswe/bounswe2023group8/issues/470)
+   8. Creating Mobile Member Settings Page [#561](https://github.com/bounswe/bounswe2023group8/issues/561)
+   9. Creating Mobile Member Privacy and Safety Pages [#593](https://github.com/bounswe/bounswe2023group8/issues/593)
+   10. Creating Sorting Functionalities for Spots for Home Page and Bunch Page [#631](https://github.com/bounswe/bounswe2023group8/issues/631)
+   11. Creating data for at least 100 realistic posts [#634](https://github.com/bounswe/bounswe2023group8/issues/634)
 
    **Management-related Significant Issues:**
    1. Revised Mockups [#194](https://github.com/bounswe/bounswe2023group8/issues/194) 
@@ -22,8 +27,15 @@
    5. Creating Individual Contribution Report for Milestone 1 [#312](https://github.com/bounswe/bounswe2023group8/issues/312)
    6. Making evaluation of deliverables and its impact on the project plan [#325](https://github.com/bounswe/bounswe2023group8/issues/325)
    7. Making User Scenario [#427](https://github.com/bounswe/bounswe2023group8/issues/427)
-
-   
+   8. Creating Individual Contribution Report for Milestone 2 [#493](https://github.com/bounswe/bounswe2023group8/issues/493)
+   9. Creating Summary of Customer Feedback [#494](https://github.com/bounswe/bounswe2023group8/issues/494)
+   10. Describing any Changes that Our Team Made [#495](https://github.com/bounswe/bounswe2023group8/issues/495)
+   11. Creating List and Status of Deliverables [#497](https://github.com/bounswe/bounswe2023group8/issues/497)
+   12. Creating the General Test Plan for Project [#499](https://github.com/bounswe/bounswe2023group8/issues/499)
+   13. Creating User Manual for Our Platform [#635](https://github.com/bounswe/bounswe2023group8/issues/635)
+   14. Research Artifact for final deliverables [#654](https://github.com/bounswe/bounswe2023group8/issues/654)
+   15. Creating Privacy Policy Content for Our Platform [#686](https://github.com/bounswe/bounswe2023group8/issues/686)
+   16. Creating Individual Contribution Report for Final Milestone [#742](https://github.com/bounswe/bounswe2023group8/issues/742)
 
 
 4. ***Pull Requests:***
