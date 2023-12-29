@@ -78,7 +78,7 @@
   - [İbrahim Furkan Özçelik - Final Milestone]()
   - [Meriç Keskin - Final Milestone](https://github.com/bounswe/bounswe2023group8/wiki/Meri%C3%A7-Keskin-Individual-Contribution-Report-for-Final-Milestone)
   - [Sude Konyalıoğlu - Final Milestone](https://github.com/bounswe/bounswe2023group8/wiki/Sude-Konyalıoğlu-%E2%80%90-Individual-Final-Milestone-Report)
-  - [Ömer Faruk Çelik - Final Milestone]()
+  - [Ömer Faruk Çelik - Final Milestone](https://github.com/bounswe/bounswe2023group8/wiki/Ömer-Faruk-Çelik-%E2%80%90-Final-Milestone)
 
   </details>
 
