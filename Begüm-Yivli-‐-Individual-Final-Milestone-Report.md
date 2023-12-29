@@ -9,8 +9,8 @@
    **Code-related Significant Issues:**
 
    **Management-related Significant Issues:**
-   1. Revised Mockups[#194](https://github.com/bounswe/bounswe2023group8/issues/194) 
-   2. Revised Sequence Diagrams[#196](https://github.com/bounswe/bounswe2023group8/issues/196)
+   1. Revised Mockups [#194](https://github.com/bounswe/bounswe2023group8/issues/194) 
+   2. Revised Sequence Diagrams [#196](https://github.com/bounswe/bounswe2023group8/issues/196)
 
 
 4. ***Pull Requests:***
