@@ -117,12 +117,11 @@ You can login to your account by filling in the boxes: username/email and passwo
 ## Account Settings <a name="account-settings"></a>
 **Mobile**
 
-
-
 ### Changing Password <a name="changing-password"></a>
 
 #### Mobile <a name="mobile-change-password"></a>
 You can change your password by clicking the typing icon in the Password line, typing your old and new passwords and clicking "Change Password".
+
 <img width="310" alt="settings" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/22797646-170d-4eb5-9bcc-bcbabac623de">
 <img width="309" alt="change-password" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/1bab9d37-d2cb-40cb-9750-af4f2b956505">
 
