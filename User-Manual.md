@@ -144,7 +144,7 @@ You can change your password by typing your new password and clicking change pas
 
 ### Creating <a name="creating-spots"></a>
 #### Mobile <a name="mobile-creating-spots"></a>
-You can create a spot by entering a bunch, clicking the "Create Spot" button, filling in the boxes and clicking the "Create Spot" button.
+You can create a spot by clickin the plus sign at the bottom navigation bar, filling the boxes, and finally clicking "Spot" button.
 
 <img width="313" alt="create-spot1" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/3d3db54c-4a75-4526-98fd-9782c3f6a026">
 <img width="309" alt="create-spot2" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/60d10d00-9f55-4ee5-8f26-2c58bf534ce5">
@@ -158,7 +158,7 @@ You can create a spot by entering a bunch, clicking the "Create Spot" button, fi
 
 ### Editing <a name="editing-spots"></a>
 #### Mobile <a name="mobile-editing-spots"></a>
-You can update your spot by clicking the "Edit Spot" button, applying the changes and clicking the "Update Spot" button.
+You can update your spot by clicking the "Edit" icon, applying the changes and clicking the "Save" button.
 
 <img width="310" alt="spot-view-edit" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/0e2b1a8d-185a-49dd-ba92-f05e99013f61">
 <img width="308" alt="edit-spot" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/caf27b9f-ea1e-4777-892b-f44da4b61c0b">
@@ -172,7 +172,7 @@ You can update your spot by clicking the "Edit Spot" button, applying the change
 
 ### Deleting <a name="deleting-spots"></a>
 #### Mobile <a name="mobile-deleting-spots"></a>
-You can delete your spots by clicking the "Delete Spot" button.
+You can delete your spots by clicking the "Delete" icon at the top-right corner.
 
 <img width="308" alt="edit-spot-delete" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/25b3c480-2dfb-475b-b9c2-5d453eab26cd">
 
@@ -184,7 +184,7 @@ You can delete your spots by clicking the "Delete Spot" button.
 
 ### Commenting <a name="commenting-spots"></a>
 #### Mobile <a name="mobile-commenting-spots"></a>
-You can comment on spots by opening full spot view and writing what you want to comment bar. 
+You can comment on spots by opening full spot view and writing what you want to comment bar and click send icon.
 
 <img width="307" alt="comment-spot" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/6e88aada-0111-4299-af74-d2e86036030f">
 
@@ -210,11 +210,12 @@ You can add annotations by clicking "Hide Highlights", then highlighting the wor
 
 ### Creating <a name="creating-bunches"></a>
 #### Mobile <a name="mobile-creating-bunches"></a>
+You can create a bunch by clicking the "Create Bunch" icon in the bottom navigation bar, filling in the boxes and clicking the "Create" button.
 
 <img width="310" alt="create-bunch" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/bc6818a1-58ab-4f70-bd36-55dd6a62e535">
 
 #### Web <a name="web-creating-bunches"></a>
-You can create a spot by clicking the "Create Bunch" button in the left bar, filling in the boxes and clicking the "Create Bunch" button.
+You can create a bunch by clicking the "Create Bunch" button in the left bar, filling in the boxes and clicking the "Create Bunch" button.
 
 <img width="304" alt="create-bunch-1" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/a700641b-02ea-4755-8de3-6802103b7bd6">
 <img width="1709" alt="create-bunch" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/0757484e-9a5f-44d1-abc5-1b835ecd5f77">
@@ -222,7 +223,10 @@ You can create a spot by clicking the "Create Bunch" button in the left bar, fil
 
 ### Editing <a name="editing-bunches"></a>
 #### Mobile <a name="mobile-editing-bunches"></a>
-...
+You can update your bunch by clicking the "Edit" icon, applying the changes and clicking the "Update" button.
+
+<img width="311" alt="bunch-view edit" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/facb15f1-9af0-44cc-b3b0-848c715db1b7">
+
 
 #### Web <a name="web-editing-bunches"></a>
 You can update your bunch by clicking the "Edit Bunch" button, applying the changes and clicking the "Update Bunch" button.
@@ -234,7 +238,9 @@ You can update your bunch by clicking the "Edit Bunch" button, applying the chan
 
 ### Following <a name="following-users"></a>
 #### Mobile <a name="mobile-following-users"></a>
-...
+You can follow users by opening their profiles and clicking "Follow" button.
+
+<img width="309" alt="follow" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/89671b07-7631-4135-8bb8-7d057eb90446">
 
 #### Web <a name="web-following-users"></a>
 You can follow users by opening their profiles and clicking "Follow" button.
@@ -243,7 +249,9 @@ You can follow users by opening their profiles and clicking "Follow" button.
 
 ### Unfollowing <a name="unfollowing-users"></a>
 #### Mobile <a name="mobile-unfollowing-users"></a>
-...
+You can unfollow users by opening their profiles and clicking "Unfollow" button.
+
+<img width="306" alt="unfollow" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/57cc5951-f74c-4e69-947c-57374b67c0e9">
 
 #### Web <a name="web-unfollowing-users"></a>
 You can unfollow a user by opening your profile, clicking to "Following" and then clicking unfollow.
@@ -256,7 +264,8 @@ You can unfollow a user by opening your profile, clicking to "Following" and the
 
 ### Mobile <a name="mobile-profile"></a>
 
-...
+<img width="310" alt="profile-page" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/62665a5c-02b2-44e5-abbd-4247fc4aa956">
+
 
 ### Web <a name="web-profile"></a>
 <img width="1709" alt="profile-page" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/eeaa1149-b6a9-4a11-8397-feef52a5e788">
@@ -264,17 +273,20 @@ You can unfollow a user by opening your profile, clicking to "Following" and the
 ## Timeline <a name="timeline"></a>
 
 ### Mobile <a name="mobile-timeline"></a>
+You can see spots from the bunches you follow, also you can use top and new sorting functionality.
 
-...
+<img width="313" alt="home-page" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/a01f9fcc-9813-402c-b58c-a78981fed8f3">
 
 ### Web <a name="web-timeline"></a>
+You can see spots from the bunches you follow.
 <img width="1709" alt="home-page" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/23a89f36-3f8f-46cf-9571-a615a040439d">
 
 
 ## Settings <a name="settings"></a>
 ### Mobile <a name="mobile-settings"></a>
 
-...
+<img width="310" alt="settings" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/5876bf30-007d-41b0-9982-b949dd274f65">
+
 
 ### Web <a name="web-settings"></a>
 <img width="1709" alt="settings" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/5b80b8e7-6f84-4592-b5a1-23066c571f42">
@@ -284,8 +296,11 @@ You can unfollow a user by opening your profile, clicking to "Following" and the
 ## Reporting Spots <a name="reporting-spots"></a>
 
 ### Mobile <a name="mobile-reporting-spots"></a>
+You can report spots by opening them and clicking "Report" icon, writing a reason and then clicking "Report".
 
-...
+<img width="310" alt="report view" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/8a6f61c4-dd51-4be2-a6f3-ccb807d6c230">
+<img width="314" alt="report" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/766e3a42-3c29-4d35-a2ea-9a0783f1dde7">
+
 
 ### Web <a name="web-reporting-spots"></a>
 You can report spots by opening them and clicking "Report" button, writing a reason and then clicking "Submit".
@@ -295,8 +310,10 @@ You can report spots by opening them and clicking "Report" button, writing a rea
 ## Reporting Users <a name="reporting-users"></a>
 
 ### Mobile <a name="mobile-reporting-users"></a>
+You can report spots by opening them and clicking "Report" icon, writing a reason and then clicking "Submit".
 
-...
+<img width="306" alt="report user" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/d8136452-0303-441d-a6c1-ec6191da2216">
+
 
 ### Web <a name="web-reporting-users"></a>
 You can report users by opening their profiles and clicking "Report" button, writing a reason and then clicking "Submit".
