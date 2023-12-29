@@ -263,7 +263,10 @@ You can unfollow a user by opening your profile, clicking to "Following" and the
 ...
 
 ### Web <a name="web-reporting-spots"></a>
-...
+You can report spots by opening them and clicking "Report" button, writing a reason and then clicking "Submit".
+<img width="957" alt="report-spot-1" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/7e35c594-eff2-41ef-b895-365d5daa248d">
+<img width="957" alt="report-spot-2" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/3ac75f62-c9ad-44c4-b63a-61b5d602db8b">
+
 ## Reporting Users <a name="reporting-users"></a>
 
 ### Mobile <a name="mobile-reporting-users"></a>
@@ -271,5 +274,8 @@ You can unfollow a user by opening your profile, clicking to "Following" and the
 ...
 
 ### Web <a name="web-reporting-users"></a>
-...
+You can report users by opening their profiles and clicking "Report" button, writing a reason and then clicking "Submit".
+<img width="1431" alt="report-user-1" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/36ededb8-98b0-434d-8696-623552422d0f">
+<img width="1431" alt="report-user-2" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/dc28619f-5226-4f6e-b3b7-0b82b826144f">
+
 
