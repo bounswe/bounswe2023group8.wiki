@@ -188,7 +188,6 @@ You can delete your spots by clicking the "Delete" icon at the top-right corner.
 
 <img width="308" alt="edit-spot-delete" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/25b3c480-2dfb-475b-b9c2-5d453eab26cd">
 
-
 #### Web <a name="web-deleting-spots"></a>
 You can delete your spots by clicking the "Delete Spot" button.
 <img width="943" alt="delete-spot" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/36d386a1-aaf5-4af3-a32e-852260899574">
@@ -211,7 +210,6 @@ You can add annotations by clicking first button, then highlighting the word or 
 <img width="312" alt="annotate" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/da30a1c8-2bb7-46f9-9de8-f0944c7ce1c7">
 <img width="306" alt="annotated" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/7e5f04e5-bae3-4a74-a9c6-41e81c52a00b">
 
-
 #### Web <a name="web-adding-annotations"></a>
 You can add annotations by clicking "Hide Highlights", then highlighting the word or word group you want to annotate, then writing your annotation and finally clicking "Add Annotation".
 <img width="1415" alt="annotation-1" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/613d5f8d-64a0-435e-b067-ee619a9e5cc7">
@@ -219,6 +217,12 @@ You can add annotations by clicking "Hide Highlights", then highlighting the wor
 
 ### Suggesting Tags <a name="suggesting-tags"></a>
 #### Mobile <a name="mobile-suggesting-tags"></a>
+When you click someone else's bunch, about part, you will see "Suggest Tags" button. Fill the blank and click the "Suggest" button. Then, owner of that bunch can click the "notification" icon and see suggested tags and verify if (s)he approves the relevance of the tag.
+
+<img width="309" alt="about-bunch suggest" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/9bf1de50-396f-4f33-b593-2f3e2eec24de">
+<img width="308" alt="suggest-tag-bunch" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/cad2f17a-b997-4535-9090-15881d847a31">
+<img width="307" alt="verify-tag-bunch" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/03e4fb96-9ddc-4b15-90fe-e458ee65ae24">
+
 
 #### Web <a name="web-suggesting-tags"></a>
 
@@ -284,19 +288,23 @@ You can unfollow a user by opening your profile, clicking to "Following" and the
 
 ## Searching <a name="searching"></a>
 ### Mobile <a name="mobile-searching"></a>
+You can search bunches, spots and users using the search bar on top.
+
+<img width="316" alt="search" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/05481cb7-f050-4c3c-a02a-862c23cfaf35">
 
 ### Web <a name="web-searching"></a>
 You can search bunches, spots and users using the search bar on top.
 <img width="1710" alt="search" src="https://github.com/bounswe/bounswe2023group8/assets/110811440/e45484e8-bf7c-4ab0-8bc6-2e4a198f7164">
-
 
 # Pages <a name="pages"></a>
 
 ## Profile <a name="profile"></a>
 
 ### Mobile <a name="mobile-profile"></a>
+You can see your followings and followers pop-up, your followed bunches, created spots and your votes from your profile page.
 
 <img width="310" alt="profile-page" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/62665a5c-02b2-44e5-abbd-4247fc4aa956">
+<img width="309" alt="follower-popup" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/d0f59409-dcc7-4c4c-bcc6-d6656a66e801">
 
 
 ### Web <a name="web-profile"></a>
@@ -318,6 +326,10 @@ You can see spots from the bunches you follow.
 
 ### Visitor <a name="visitor-timeline"></a>
 #### Mobile <a name="mobile-visitor-timeline"></a>
+
+There is also visitor mode, when a visitor click a user or bunch, sign-up page will be opened.
+<img width="310" alt="visitor" src="https://github.com/bounswe/bounswe2023group8/assets/88006241/8f8b403f-de34-4496-8b27-117324f07ee1">
+
 
 ## Settings <a name="settings"></a>
 ### Mobile <a name="mobile-settings"></a>
